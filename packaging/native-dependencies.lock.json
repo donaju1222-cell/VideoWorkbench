@@ -12,8 +12,8 @@
   },
   "archive": {
     "relative_hint": "VideoWorkbench-0.5.0-win-x64.zip",
-    "sha256": "b19e75f07eca9ea547416a556e155202d6a64f23696317892de9934d9ff5b643",
-    "bytes": 435988428,
+    "sha256": "9d1e328da7b0fd0bd0d200a267bddcb6ffe26c7e350c373adabcb50162758ee2",
+    "bytes": 403194907,
     "policy": "Download the matching runtime ZIP from this version release; validate before restoring."
   },
   "files": [

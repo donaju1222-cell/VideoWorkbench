@@ -1,36 +1,89 @@
 # VideoWorkbench
 
-Windows 视频素材管理、播放、比较与压缩工作台。
+[中文](#中文) · [English](#english)
 
-由 **JUN** 以个人身份维护，免费、非盈利开源发布。联系：[donaju1222@gmail.com](mailto:donaju1222@gmail.com)。
+## 中文
 
-## 下载与运行
+**从扫描、观看、压缩、对比，到保留与删除，管理视频素材的完整生命周期。**
 
-在 [GitHub Releases](https://github.com/donaju1222-cell/VideoWorkbench/releases) 下载 `VideoWorkbench-0.5.0-win-x64.zip`，完整解压后运行 `VideoWorkbench.exe`。
+VideoWorkbench 是一款面向 Windows 的本地视频素材管理工具，把分散在不同文件夹中的视频集中到同一个工作台，连续完成浏览、筛选、批量压缩、效果检查和素材清理。
 
-保留同目录的 `_internal` 和 `tools`。普通使用无需安装 Python、FFmpeg 或 .NET SDK，也无需手填 FFmpeg 路径。源码和第三方源码归档供开发者使用，普通用户只需运行包。
+### 不用跨文件夹翻找，集中浏览所有视频
 
-## 主要功能
+添加素材目录后，递归扫描子文件夹，通过视频墙或列表集中浏览、筛选并播放视频。无论素材按日期、游戏名称还是录制批次存放，都可以放在统一视图中管理。
 
-- 视频/文件夹导入、分析、缩略图及持久资料库。
-- 列表与视频墙浏览、播放和画质比较。
-- 手动编码、自动省空间压缩、队列及任务历史。
-- 工具路径迁移恢复，以及失败素材重新分析。
+### 压缩前后直接对比，再决定如何保存
 
-## 数据与问题反馈
+直接比较原视频与压缩结果：播放检查整体观感，暂停、放大或逐帧查看细节，再结合文件体积决定保留原片、保留压缩版本，或删除不再需要的素材。
 
-默认资料库位于 `%LOCALAPPDATA%/VideoWorkbench/library-v1`。关闭软件后再备份资料库。旧实验库不自动迁移，首次使用需要重新导入媒体目录。
+### 同一个素材的多个版本，放在一起比较
 
-本版主要验证导入分析、播放、手动/自动编码、输出回读和重启恢复。其他功能通过社区反馈迭代；视频墙在部分窗口尺寸下可能有列数或留白偏差，可切换列表视图。
+同一段视频经过多次压缩、使用不同参数或留下多个输出版本时，围绕同一个素材查看与比较，选出需要保存的版本，清理重复和冗余文件。
 
-请在 [Issues](https://github.com/donaju1222-cell/VideoWorkbench/issues) 提供版本、操作步骤、预期/实际结果及错误文字，避免公开私人媒体和数据库。
+### 批量压缩整批素材
 
-## 从源码运行与构建
+将目录中的视频集中加入压缩队列，统一处理整批素材，查看处理进度和任务历史，减少逐个打开文件、设置参数和提交任务的重复操作。
 
-Windows x64、Python 3.11。创建虚拟环境后安装 `packaging/requirements-release-lock.txt`，再安装本项目：`pip install -e . --no-deps`。
+### 同类视频，使用平均 CRF 自动批量压缩
 
-下载同一版本的完整运行 ZIP，执行 `python scripts/restore_dependencies.py --bundle <运行包.zip>` 恢复原生工具。使用 `run-dev.cmd` 启动独立开发资料库；执行 `python scripts/prepare_release.py` 构建运行目录。修改原生 VidCoder 时使用其源码和 .NET 10 SDK，见 `vendor/VidCoder/WORKBENCH-MODIFICATIONS.md`。
+例如一批同款游戏的录像：先选取参照素材评估压缩参数，再使用这些参照结果的平均 CRF／共享 CRF 批量处理整组视频，减少每段视频单独寻优的重复工作。当前共享方案使用软件 x265，适合内容特征接近、格式兼容的素材；平均参数不保证每段视频具有相同画质，最终效果仍可在工作台中比较取舍。
 
-## 许可证与致谢
+**递归扫描 → 集中观看 → 筛选素材 → 批量压缩 → 多版本对比 → 决定保留或删除**
 
-项目自有源码采用 [MIT](LICENSE)。VidCoder、HandBrake、FFmpeg、mpv、Qt 等第三方组件保留各自许可与版权，见 [第三方声明](docs/release/THIRD_PARTY_NOTICES.md)；运行包中同名声明位于根目录，原始许可文件在 `tools/licenses`。发布页同时提供项目源码及已整理的第三方源码归档。
+资料库保存导入记录、任务历史与输出结果，关闭软件后仍可继续整理。
+
+### 下载与使用
+
+在 [Releases](https://github.com/donaju1222-cell/VideoWorkbench/releases) 下载 `VideoWorkbench-0.5.0-win-x64.zip`，完整解压并打开 `VideoWorkbench.exe`。保留 `_internal` 和 `tools` 文件夹，无需另装 Python、FFmpeg 或 .NET SDK。普通用户只需运行包。
+
+默认资料库：`%LOCALAPPDATA%/VideoWorkbench/library-v1`。关闭软件后再备份资料库。旧实验库不自动迁移，首次使用需重新导入媒体目录。视频墙在部分窗口尺寸下可能有列数或留白偏差，可切换列表视图。
+
+由 **JUN** 个人维护，免费、非盈利开源发布。素材在本地处理，无需上传私人视频。反馈请使用 [Issues](https://github.com/donaju1222-cell/VideoWorkbench/issues)。联系：donaju1222@gmail.com。
+
+## English
+
+**Manage the full lifecycle of your video footage—from discovery and playback to compression, comparison, and deciding what to keep or delete.**
+
+VideoWorkbench is a local video asset manager for Windows. It brings videos scattered across folders into one workspace, connecting browsing, selection, batch compression, quality checks, and cleanup.
+
+### Browse your videos without jumping between folders
+
+Add your footage folders and scan their subfolders recursively. Browse, filter, and play videos in a unified video wall or list, whether your files are organized by date, game, or recording session.
+
+### Compare before and after compression, then decide what to keep
+
+Compare an original video with its compressed output. Play them to judge the overall result, or pause, zoom in, and inspect individual frames. Consider both visual quality and file size before keeping the original, retaining a compressed version, or deleting footage you no longer need.
+
+### Compare multiple versions of the same video
+
+Keep track of repeated encodes and alternative settings around the same source footage. Compare the resulting versions, choose the ones you want to retain, and clean up redundant copies.
+
+### Compress an entire batch
+
+Queue videos from your folders for batch processing, track progress, and review task history—without opening and configuring each file separately.
+
+### Use an average CRF for similar footage
+
+For a batch of recordings from the same game, select reference videos, evaluate their compression settings, and apply the average reference CRF as a shared setting across the batch. This reduces repeated per-video quality searches. The current shared-CRF workflow uses software x265 and is intended for similar footage with compatible formats. A shared CRF does not guarantee identical quality for every video; compare the results and decide which versions to retain.
+
+**Scan recursively → Watch in one place → Select footage → Compress in batches → Compare versions → Keep or delete**
+
+The library retains imported records, task history, and output records so you can resume organizing your footage after restarting the app.
+
+### Download and run
+
+Download `VideoWorkbench-0.5.0-win-x64.zip` from [Releases](https://github.com/donaju1222-cell/VideoWorkbench/releases), extract the complete archive, and run `VideoWorkbench.exe`. Keep the `_internal` and `tools` folders. No separate Python, FFmpeg, or .NET SDK installation is required. Regular users only need the Windows runtime archive.
+
+Library location: `%LOCALAPPDATA%/VideoWorkbench/library-v1`. Close the app before backing up the library. Old experimental databases are not migrated automatically; reimport your media folders on first use. Some window sizes may produce imperfect video-wall column spacing; list view is available as an alternative.
+
+Maintained independently by **JUN**, released free of charge as a non-profit open-source project. Your footage is processed locally and does not need to be uploaded. Report problems through [Issues](https://github.com/donaju1222-cell/VideoWorkbench/issues). Contact: donaju1222@gmail.com.
+
+## Build / 构建
+
+Windows x64, Python 3.11. Install `packaging/requirements-release-lock.txt` in a virtual environment, then `pip install -e . --no-deps`. Restore native tools from the matching runtime ZIP with `python scripts/restore_dependencies.py --bundle <runtime.zip>`. Run `run-dev.cmd` for an isolated development library; build with `python scripts/prepare_release.py`.
+
+## License / 许可证
+
+Self-authored project code is MIT. Third-party components retain their own licenses and copyrights. See `LICENSE`, `docs/release/THIRD_PARTY_NOTICES.md` in the source tree, and `THIRD_PARTY_NOTICES.md` / `tools/licenses` in the runtime bundle. Modified VidCoder source and modification notes are included under `vendor/VidCoder/`. Project source and collected third-party source materials accompany the release.
+
+项目自有源码采用 MIT；第三方组件保留原有许可和版权。许可说明见上述文件，修改版 VidCoder 源码及修改说明位于 `vendor/VidCoder/`。发布页同时提供项目源码和已整理的第三方源码材料。
