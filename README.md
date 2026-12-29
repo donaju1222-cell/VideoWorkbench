@@ -1,12 +1,22 @@
-# VideoWorkbench
+# VideoWorkbench — 视频素材管理与批量压缩 / Video Asset Manager & Batch Compressor
 
 [中文](#中文) · [English](#english)
+
+Windows 本地视频素材管理：递归浏览、游戏录像整理、批量视频压缩与多版本画质对比。
+
+A local video organizer for Windows: browse your video library, manage gameplay recordings, batch compress videos, and compare versions.
+
+[下载 Windows 版 / Download for Windows](https://github.com/donaju1222-cell/VideoWorkbench/releases/latest) · [反馈问题 / Report an issue](https://github.com/donaju1222-cell/VideoWorkbench/issues)
 
 ## 中文
 
 **从扫描、观看、压缩、对比，到保留与删除，管理视频素材的完整生命周期。**
 
 VideoWorkbench 是一款面向 Windows 的本地视频素材管理工具，把分散在不同文件夹中的视频集中到同一个工作台，连续完成浏览、筛选、批量压缩、效果检查和素材清理。
+
+### 适合哪些素材？
+
+适合整理游戏录像、屏幕录制、剪辑素材和个人视频存档：从多个文件夹集中找片，批量压缩节省存储空间，对比原片与压缩版本后再决定保留或删除。
 
 ### 不用跨文件夹翻找，集中浏览所有视频
 
@@ -45,6 +55,10 @@ VideoWorkbench 是一款面向 Windows 的本地视频素材管理工具，把�
 **Manage the full lifecycle of your video footage—from discovery and playback to compression, comparison, and deciding what to keep or delete.**
 
 VideoWorkbench is a local video asset manager for Windows. It brings videos scattered across folders into one workspace, connecting browsing, selection, batch compression, quality checks, and cleanup.
+
+### Who is it for?
+
+Organize gameplay recordings, screen recordings, editing footage, and personal video archives. Find clips across folders, reduce storage use with batch video compression, and compare original and compressed versions before choosing what to keep.
 
 ### Browse your videos without jumping between folders
 
