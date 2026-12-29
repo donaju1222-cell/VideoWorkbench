@@ -1,0 +1,17 @@
+{
+  "version": "0.5.0",
+  "application_name": "VideoWorkbench",
+  "app_user_model_id": "VideoWorkbench.Desktop",
+  "icon_source": "src/video_workbench/ui/icons/app.ico",
+  "files": {
+    "ffmpeg.exe": "download/ffmpeg-9.0.2-full_build/bin/ffmpeg.exe",
+    "ffprobe.exe": "download/ffmpeg-9.0.2-full_build/bin/ffprobe.exe",
+    "ab-av1.exe": "tools/ab-av1.exe"
+  },
+  "directories": {
+    "dotnet": "tools/dotnet",
+    "mpv": "tools/mpv",
+    "vidcoder-taskflow-delivery": "tools/vidcoder-taskflow-delivery",
+    "licenses": "tools/licenses"
+  }
+}

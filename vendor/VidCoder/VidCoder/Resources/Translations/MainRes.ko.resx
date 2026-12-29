@@ -1,0 +1,760 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string"/>
+              <xsd:attribute name="type" type="xsd:string"/>
+              <xsd:attribute name="mimetype" type="xsd:string"/>
+              <xsd:attribute ref="xml:space"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string"/>
+              <xsd:attribute name="name" type="xsd:string"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
+              <xsd:attribute ref="xml:space"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required"/>
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="TitleLabel" xml:space="preserve">
+    <value>제목:</value>
+  </data>
+  <data name="AddToQueueLabel" xml:space="preserve">
+    <value>대기열에 추가</value>
+  </data>
+  <data name="AddMultipleTitlesToQueueLabel" xml:space="preserve">
+    <value>대기열에 여러 타이틀 추가하기...</value>
+  </data>
+  <data name="OpenVideoFile" xml:space="preserve">
+    <value>비디오 파일 열기...</value>
+  </data>
+  <data name="OpenDiscFolder" xml:space="preserve">
+    <value>DVD/블루레이 폴더 일기...</value>
+  </data>
+  <data name="EnqueueMultipleFiles" xml:space="preserve">
+    <value>여러 파일 대기열에 넣기...</value>
+  </data>
+  <data name="ToolsMenu" xml:space="preserve">
+    <value>도구</value>
+  </data>
+  <data name="ImportPreset" xml:space="preserve">
+    <value>프리셋 가져오기...</value>
+  </data>
+  <data name="ExportPreset" xml:space="preserve">
+    <value>프리셋 내보내기...</value>
+  </data>
+  <data name="Play" xml:space="preserve">
+    <value>재생</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>편집</value>
+  </data>
+  <data name="OpenContainingFolder" xml:space="preserve">
+    <value>포함하는 폴더 열기</value>
+  </data>
+  <data name="ClearCompleted" xml:space="preserve">
+    <value>완료항목 지우기</value>
+  </data>
+  <data name="WindowsMenu" xml:space="preserve">
+    <value>윈도우</value>
+    <comment>The label for the "Windows" menu that lists all the windows that can be opened (encoding, preview, log, etc)</comment>
+  </data>
+  <data name="EncodingSettingsMenuItem" xml:space="preserve">
+    <value>인코딩 설정</value>
+  </data>
+  <data name="PreviewMenuItem" xml:space="preserve">
+    <value>미리보기</value>
+  </data>
+  <data name="LogMenuItem" xml:space="preserve">
+    <value>로그</value>
+  </data>
+  <data name="HelpMenu" xml:space="preserve">
+    <value>도움말</value>
+  </data>
+  <data name="VidCoderHomepageMenuItem" xml:space="preserve">
+    <value>VidCoder 홈페이지</value>
+  </data>
+  <data name="ReportABugMenuItem" xml:space="preserve">
+    <value>버그 보고하기</value>
+  </data>
+  <data name="AboutVidCoderMenuItem" xml:space="preserve">
+    <value>정보...</value>
+  </data>
+  <data name="Recent" xml:space="preserve">
+    <value>최근</value>
+  </data>
+  <data name="DragFilesHereLabel" xml:space="preserve">
+    <value>(여기에 비디오 파일/폴더를 끌어오세요)</value>
+  </data>
+  <data name="ScanErrorLabel" xml:space="preserve">
+    <value>검색하는 동안 오류가 발생했습니다.</value>
+  </data>
+  <data name="ChapterMarkersLabel" xml:space="preserve">
+    <value>챕터 표시:</value>
+  </data>
+  <data name="EditButton" xml:space="preserve">
+    <value>편집...</value>
+  </data>
+  <data name="DestinationLabel" xml:space="preserve">
+    <value>대상:</value>
+  </data>
+  <data name="DestinationToolTip" xml:space="preserve">
+    <value>인코딩 대상을 수정하려면 클릭하세요.</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>중지</value>
+  </data>
+  <data name="Pause" xml:space="preserve">
+    <value>일시정지</value>
+  </data>
+  <data name="MoveToTopMenuItem" xml:space="preserve">
+    <value>맨 위로 이동</value>
+  </data>
+  <data name="MoveToBottomMenuItem" xml:space="preserve">
+    <value>아래로 이동</value>
+  </data>
+  <data name="CustomizeColumnsMenuItem" xml:space="preserve">
+    <value>사용자 열 지정...</value>
+  </data>
+  <data name="CurrentFpsLabel" xml:space="preserve">
+    <value>현재 FPS:</value>
+  </data>
+  <data name="AverageFpsLabel" xml:space="preserve">
+    <value>평균 FPS:</value>
+  </data>
+  <data name="PickDiscFolderHelpText" xml:space="preserve">
+    <value>DVD나 블루레이 폴더를 선택하세요.</value>
+  </data>
+  <data name="EncodesInProgressExitWarning" xml:space="preserve">
+    <value>인코딩 작업 중입니다. 그래도 종료할까요?</value>
+  </data>
+  <data name="EncodesInProgressExitWarningTitle" xml:space="preserve">
+    <value>진행 중인 인코딩</value>
+  </data>
+  <data name="NoneParen" xml:space="preserve">
+    <value>(없음)</value>
+  </data>
+  <data name="SaveChangesPresetMessage" xml:space="preserve">
+    <value>변경한 내용을 현재 프리셋에 저장할까요?</value>
+  </data>
+  <data name="SaveChangesPresetTitle" xml:space="preserve">
+    <value>현재 프리셋을 저장할까요?</value>
+  </data>
+  <data name="DiscNotInDriveError" xml:space="preserve">
+    <value>편집을 위해 불러올 수 없습니다. 디스크가 드라이브에 없습니다.</value>
+  </data>
+  <data name="PresetNameRestoredFromQueue" xml:space="preserve">
+    <value>대기열에서 복원됨</value>
+  </data>
+  <data name="PresetNameRestoredFromCompleted" xml:space="preserve">
+    <value>완료 항목에서 복원됨</value>
+  </data>
+  <data name="DestinationColumnHeader" xml:space="preserve">
+    <value>대상</value>
+  </data>
+  <data name="StatusColumnHeader" xml:space="preserve">
+    <value>상태</value>
+  </data>
+  <data name="ElapsedTimeColumnHeader" xml:space="preserve">
+    <value>진행 시간</value>
+  </data>
+  <data name="PlayingVideoMessage" xml:space="preserve">
+    <value>비디오 재생...</value>
+  </data>
+  <data name="FileDoesNotExist" xml:space="preserve">
+    <value>{0} 이 없습니다.</value>
+  </data>
+  <data name="AngleLabel" xml:space="preserve">
+    <value>각도:</value>
+  </data>
+  <data name="ChaptersSummary" xml:space="preserve">
+    <value>/ {0}</value>
+  </data>
+  <data name="Queued" xml:space="preserve">
+    <value>대기</value>
+  </data>
+  <data name="QueuedWithTotal" xml:space="preserve">
+    <value>대기: ({0})</value>
+  </data>
+  <data name="CompletedWithTotal" xml:space="preserve">
+    <value>완료: ({0})</value>
+  </data>
+  <data name="StoppedEncoding" xml:space="preserve">
+    <value>인코딩 중단.</value>
+  </data>
+  <data name="DeleteSourceFilesConfirmationMessage" xml:space="preserve">
+    <value>{0} {1} 소스 파일/폴더를 사용하시겠습니까?</value>
+    <comment>{0} is the verb, can be "recycle" or "delete"
+{1} is the number of files that will be removed</comment>
+  </data>
+  <data name="DeleteSourceFilesConfirmationTitle" xml:space="preserve">
+    <value>삭제 확인</value>
+  </data>
+  <data name="QueueMultipleScanErrorTitle" xml:space="preserve">
+    <value>비디오 파일 스캔 중 오류</value>
+  </data>
+  <data name="StartedEncoding" xml:space="preserve">
+    <value>인코딩을 시작했습니다.</value>
+  </data>
+  <data name="DirectoryCreateErrorMessage" xml:space="preserve">
+    <value>출력 폴더를 만들 수 없습니다. 오류 상세 내역:
+
+{0}</value>
+  </data>
+  <data name="EncodeCompleted" xml:space="preserve">
+    <value>인코드 완료.</value>
+  </data>
+  <data name="EncodeCompleteBalloonTitle" xml:space="preserve">
+    <value>인코딩 완료</value>
+  </data>
+  <data name="EncodeCompleteBalloonMessage" xml:space="preserve">
+    <value>VidCoder는 대기열의 모든 인코드 작업을 끝냈습니다.</value>
+  </data>
+  <data name="OutputPathNotValidMessage" xml:space="preserve">
+    <value>출력 경로가 맞지 않습니다.</value>
+  </data>
+  <data name="OutputPathNotValidTitle" xml:space="preserve">
+    <value>잘못된 경로</value>
+  </data>
+  <data name="Encode" xml:space="preserve">
+    <value>인코드</value>
+  </data>
+  <data name="Resume" xml:space="preserve">
+    <value>다시 시작</value>
+  </data>
+  <data name="EtaLabel" xml:space="preserve">
+    <value>남은 시간:</value>
+  </data>
+  <data name="WhenDoneLabel" xml:space="preserve">
+    <value>완료 시:</value>
+  </data>
+  <data name="SourceOption_VideoFile" xml:space="preserve">
+    <value>비디오 파일...</value>
+  </data>
+  <data name="SourceOption_DiscFolder" xml:space="preserve">
+    <value>DVD/블루레이 폴더...</value>
+  </data>
+  <data name="NewVersionDownloadStartedStatus" xml:space="preserve">
+    <value>새 버전 {0}이 나왔습니다. 업데이트 다운로드를 시작했습니다.</value>
+  </data>
+  <data name="UpdateNotAppliedError" xml:space="preserve">
+    <value>업데이트가 적용되지 않았습니다. 직접 취소한 것이 아니면, 수동으로 설치해 보세요.</value>
+  </data>
+  <data name="CouldNotLoadPresetMessage" xml:space="preserve">
+    <value>프리셋을 불러올 수 없음: </value>
+  </data>
+  <data name="CouldNotSavePresetMessage" xml:space="preserve">
+    <value>'{0}':{1}{2} 프리셋을 저장하지 못했습니다</value>
+  </data>
+  <data name="CouldNotCopyTextError" xml:space="preserve">
+    <value>텍스트를 복사할 수 없습니다.</value>
+  </data>
+  <data name="LaunchUrlError" xml:space="preserve">
+    <value>URL 시작하는 중 오류: {0}</value>
+  </data>
+  <data name="PresetImportErrorMessage" xml:space="preserve">
+    <value>프리셋 가져오기 실패. 자세한 내용은 로그를 확인하세요.</value>
+  </data>
+  <data name="ImportErrorTitle" xml:space="preserve">
+    <value>가져오기 오류</value>
+  </data>
+  <data name="PresetImportSuccessMessage" xml:space="preserve">
+    <value>성공적으로 {0} 프리셋을 가져왔습니다</value>
+  </data>
+  <data name="PresetExportSuccessMessage" xml:space="preserve">
+    <value>성공적으로 프리셋을 {0}으로 내보냈습니다</value>
+  </data>
+  <data name="ExportPresetFilePickerText" xml:space="preserve">
+    <value>프리셋 내보내기</value>
+  </data>
+  <data name="SaveChangesPickerMessage" xml:space="preserve">
+    <value>변경 사항을 현재 선택기에 저장할까요?</value>
+  </data>
+  <data name="SaveChangesPickerTitle" xml:space="preserve">
+    <value>현재 선택기를 저장할까요?</value>
+  </data>
+  <data name="RevertConfirmMessage" xml:space="preserve">
+    <value>정말로 저장되지 않은 모든 변경 사항을 되돌릴까요?</value>
+  </data>
+  <data name="RevertConfirmTitle" xml:space="preserve">
+    <value>되돌리기</value>
+  </data>
+  <data name="RemoveConfirmMessage" xml:space="preserve">
+    <value>정말로 이것을 삭제할까요?</value>
+  </data>
+  <data name="RemoveConfirmTitle" xml:space="preserve">
+    <value>삭제하기</value>
+  </data>
+  <data name="OutputDirectoryPickerText" xml:space="preserve">
+    <value>인코드된 비디오 파일의 출력 폴더를 선택하세요.</value>
+  </data>
+  <data name="LengthPreviewLabel" xml:space="preserve">
+    <value>({0})</value>
+  </data>
+  <data name="ModifiedAffix" xml:space="preserve">
+    <value>(변경됨)</value>
+  </data>
+  <data name="PlayingVideoStatus" xml:space="preserve">
+    <value>비디오 재생 중...</value>
+  </data>
+  <data name="OpeningFolderStatus" xml:space="preserve">
+    <value>폴더 여는 중...</value>
+  </data>
+  <data name="CloseVideoSourceToolTip" xml:space="preserve">
+    <value>비디오 소스 닫기</value>
+  </data>
+  <data name="UpdatesMenuItem" xml:space="preserve">
+    <value>업데이트...</value>
+  </data>
+  <data name="CbrAuto" xml:space="preserve">
+    <value>CBR 자동</value>
+  </data>
+  <data name="RangeBarToolTip" xml:space="preserve">
+    <value>시작 시작 설정은 왼쪽 클릭, 종료 시간 설정은 오른쪽 클릭입니다.</value>
+  </data>
+  <data name="QueueFormat_Chapters" xml:space="preserve">
+    <value>Ch {0}</value>
+  </data>
+  <data name="QueueFormat_Frames" xml:space="preserve">
+    <value>Fr {0}-{1}</value>
+  </data>
+  <data name="QueueRangeAll" xml:space="preserve">
+    <value>전체</value>
+  </data>
+  <data name="CouldNotCopyLogError" xml:space="preserve">
+    <value>로그를 복사할 수 없음:{0}{0}{1}</value>
+  </data>
+  <data name="OpenLog" xml:space="preserve">
+    <value>로그 열기</value>
+  </data>
+  <data name="CopyLog" xml:space="preserve">
+    <value>로그 복사</value>
+  </data>
+  <data name="PresetDiscardConfirmMessage" xml:space="preserve">
+    <value>저장되지 않은 변경 사항이 있습니다. 다른 프리셋으로 전환해서 이 변경 사항을 정말 취소할까요?</value>
+  </data>
+  <data name="PresetDiscardConfirmTitle" xml:space="preserve">
+    <value>변경 사항을 취소할까요?</value>
+  </data>
+  <data name="RemoveFromQueueToolTip" xml:space="preserve">
+    <value>대기열에서 제거하기</value>
+  </data>
+  <data name="CouldNotSaveQueueMessage" xml:space="preserve">
+    <value>대기열을 저장하지 못함:{0}{1}</value>
+  </data>
+  <data name="ExportQueue" xml:space="preserve">
+    <value>대기열 내보내기...</value>
+  </data>
+  <data name="ExportQueueFilePickerText" xml:space="preserve">
+    <value>대기열 내보내기</value>
+  </data>
+  <data name="QueueImportErrorMessage" xml:space="preserve">
+    <value>대기열 가져오기 실패. 자세한 내용은 로그를 확인하세요.</value>
+  </data>
+  <data name="ImportPresetFilePickerTitle" xml:space="preserve">
+    <value>프리셋 파일 가져오기</value>
+  </data>
+  <data name="ImportQueueFilePickerTitle" xml:space="preserve">
+    <value>대기열 파일 가져오기</value>
+  </data>
+  <data name="ImportQueue" xml:space="preserve">
+    <value>대기열 가져오기...</value>
+  </data>
+  <data name="QueueExportSuccessMessage" xml:space="preserve">
+    <value>성공적으로 대기열을 {0}으로 내보냈습니다.</value>
+  </data>
+  <data name="QueueImportSuccessMessage" xml:space="preserve">
+    <value>성공적으로 대기열을 가져왔습니다.</value>
+  </data>
+  <data name="StopEncodeConfirmationTitle" xml:space="preserve">
+    <value>인코드를 중단할까요?</value>
+  </data>
+  <data name="StopEncodeConfirmationMessage" xml:space="preserve">
+    <value>정말로 인코드를 중단할까요?</value>
+  </data>
+  <data name="AutoplayDiscConfirmationMessage" xml:space="preserve">
+    <value>현재 파일을 닫고 디스크를 열까요?</value>
+  </data>
+  <data name="EncodeDetailsMenuItem" xml:space="preserve">
+    <value>인코드 세부 사항</value>
+  </data>
+  <data name="RenameDatabaseFileLine2" xml:space="preserve">
+    <value>기존 파일의 이름을 바꾸고 새 이름으로 시작할까요?</value>
+  </data>
+  <data name="RenameDatabaseFileLine1" xml:space="preserve">
+    <value>버전 {0} 데이터베이스 파일을 읽을 수 없습니다. VidCoder {1}이 인식하는 가장 높은 버전은 {2}입니다</value>
+    <comment>{0} is the version of the incompatible database file. {1} is the current version of VidCoder. {2} is the highest database version that is supported.</comment>
+  </data>
+  <data name="IncompatibleDatabaseFileTitle" xml:space="preserve">
+    <value>비호환 데이터베이스 파일</value>
+    <comment>Dialog title for a message explaining that the current database file is unsupported.</comment>
+  </data>
+  <data name="PickerMenuItem" xml:space="preserve">
+    <value>선택기</value>
+  </data>
+  <data name="CouldNotLoadPickerMessage" xml:space="preserve">
+    <value>선택기를 불러올 수 없음: </value>
+  </data>
+  <data name="SimilarTitlesToolTip" xml:space="preserve">
+    <value>{0}개의 다른 타이틀은 이 타이틀과 지속 시간이 비슷합니다.</value>
+    <comment>{0} is the number of titles that have a similar duration.</comment>
+  </data>
+  <data name="UseBackupDatabaseLine" xml:space="preserve">
+    <value>버전 {0} 의 백업 파일이 있습니다. 그것을 사용할까요?</value>
+    <comment>{0} is the version of the database file you have a backup for.</comment>
+  </data>
+  <data name="VideoPlayError" xml:space="preserve">
+    <value>비디오 재생 오류.</value>
+  </data>
+  <data name="CustomVideoPlayerError" xml:space="preserve">
+    <value>사용자 정의한 비디오 재생기를 {0}에서 찾을 수 없습니다.</value>
+    <comment>{0} is the path to the custom video player.</comment>
+  </data>
+  <data name="EnqueueFolderOfVideoFiles" xml:space="preserve">
+    <value>비디오 파일의 폴더를 대기열에 넣기...</value>
+  </data>
+  <data name="QueueMultipleScanErrorMessage" xml:space="preserve">
+    <value>몇몇 파일 검사 중에 오류가 있었는데 이것들은 대기열에 추가되지 않았습니다:
+
+{0}</value>
+  </data>
+  <data name="FileSizeColumnHeader" xml:space="preserve">
+    <value>크기</value>
+    <comment>Used on the "completed encodes" tab, to label the column that shows the final output file size.</comment>
+  </data>
+  <data name="OpenAppDataFolder" xml:space="preserve">
+    <value>앱 데이터 폴더 열기</value>
+    <comment>Menu choice for opening the application data folder (that holds the VidCoder database file, logs, etc)</comment>
+  </data>
+  <data name="RibbonEncodingGroupLabel" xml:space="preserve">
+    <value>인코딩</value>
+  </data>
+  <data name="RibbonSettingsGroupLabel" xml:space="preserve">
+    <value>설정</value>
+  </data>
+  <data name="GlobalOptionsLabel" xml:space="preserve">
+    <value>전역 옵션:</value>
+  </data>
+  <data name="EncodingSettingsButton" xml:space="preserve">
+    <value>인코딩 설정: {0}</value>
+    <comment>{0} is a placeholder for the name of the encoding preset currently selected.</comment>
+  </data>
+  <data name="EncodingSettingsButtonToolTip" xml:space="preserve">
+    <value>비디오 및 오디오 코덱, 크기 조정, 필터, 컨테이너</value>
+  </data>
+  <data name="OpenSourceRibbonButton" xml:space="preserve">
+    <value>소스 열기</value>
+  </data>
+  <data name="ImportExportRibbonButton" xml:space="preserve">
+    <value>가져오기/내보내기</value>
+    <comment>Label for ribbon button to import or export presets or queues</comment>
+  </data>
+  <data name="AddedSubtitleFromFile" xml:space="preserve">
+    <value>파일 {0}에서 자막을 성공적으로 추가했습니다.</value>
+  </data>
+  <data name="OpenFormat" xml:space="preserve">
+    <value>열기 {0}</value>
+    <comment>Format for opening a source. For example: "Open E:\ - THE_INCREDIBLES"</comment>
+  </data>
+  <data name="NoAudioDescription" xml:space="preserve">
+    <value>소스에서 오디오를 찾을 수 없습니다.</value>
+  </data>
+  <data name="NoAudioSummary" xml:space="preserve">
+    <value>오디오 없음</value>
+    <comment>Summary text for when no audio tracks are found on the source</comment>
+  </data>
+  <data name="NoSubtitlesSummary" xml:space="preserve">
+    <value>자막 없음</value>
+    <comment>Summary text for when no subtitle tracks are found on the source and no external subtitles have been added</comment>
+  </data>
+  <data name="DataTooOldRunVidCoderVersion" xml:space="preserve">
+    <value>데이터가 너무 오래되어 업그레이드할 수 없습니다. VidCoder {0}을 한 번 실행하여 호환되는 버전으로 업그레이드한 다음 이 버전을 다시 시도하세요.</value>
+    <comment>This is shown on app start when old data is detected.</comment>
+  </data>
+  <data name="BitrateColumn" xml:space="preserve">
+    <value>비트레이트</value>
+  </data>
+  <data name="SampleRateColumn" xml:space="preserve">
+    <value>샘플 레이트</value>
+  </data>
+  <data name="ClearRecentFilesButtonToolTip" xml:space="preserve">
+    <value>최근 파일 지우기</value>
+  </data>
+  <data name="OpenSourceLabel" xml:space="preserve">
+    <value>열기</value>
+    <comment>Label on top of the different options for opening video source on the startup screen.</comment>
+  </data>
+  <data name="ScanningSourceLabelFormat" xml:space="preserve">
+    <value>{0} 검색 중...</value>
+    <comment>{0} is the name of the source being scanned.</comment>
+  </data>
+  <data name="RetryFailedItemsMenuItem" xml:space="preserve">
+    <value>실패한 모든 작업 재시도</value>
+  </data>
+  <data name="StartChapterAutomationName" xml:space="preserve">
+    <value>시작 챕터</value>
+    <comment>Narrator label for the chapter start combo box</comment>
+  </data>
+  <data name="EndChapterAutomationName" xml:space="preserve">
+    <value>끝 챕터</value>
+    <comment>Narrator label for the end chapter combo box</comment>
+  </data>
+  <data name="EditChaptersButtonAutomationName" xml:space="preserve">
+    <value>챕터 편집</value>
+    <comment>Help text for screen readers for the Edit chapters button</comment>
+  </data>
+  <data name="ApplyCurrentEncodingSettings" xml:space="preserve">
+    <value>현재 인코딩 설정 적용</value>
+  </data>
+  <data name="OpenSourceFolderOption" xml:space="preserve">
+    <value>소스 폴더 열기</value>
+    <comment>Menu option to open the folder of the source file in the queue</comment>
+  </data>
+  <data name="WithCurrentJobsFormat" xml:space="preserve">
+    <value>현재 작업: {0}</value>
+    <comment>Shown as options for the "When done" combo box for actions that trigger when currently encoding job(s) complete. This string is only used when there are multiple items queued.
+{0} is the encode complete action, ex "Shut down"</comment>
+  </data>
+  <data name="WithQueueFormat" xml:space="preserve">
+    <value>대기열에: {0}</value>
+    <comment>Shown as options for the "When done" combo box for actions that trigger on queue completion. This string is only used when there are multiple items queued.
+{0} is the encode complete action, ex "Shut down"</comment>
+  </data>
+  <data name="VideoEncodingOptionsToolTip" xml:space="preserve">
+    <value>비디오 인코딩 옵션</value>
+  </data>
+  <data name="AudioEncodingOptionsToolTip" xml:space="preserve">
+    <value>오디오 인코딩 옵션</value>
+  </data>
+  <data name="RemoveFromQueueMenuItem" xml:space="preserve">
+    <value>대기열에서 제거</value>
+  </data>
+  <data name="ClearSucceededMenuItem" xml:space="preserve">
+    <value>지우기 성공</value>
+  </data>
+  <data name="ClearFailedMenuItem" xml:space="preserve">
+    <value>지우기 실패</value>
+  </data>
+  <data name="ClearQueueConfirmationMessage" xml:space="preserve">
+    <value>대기열에서 모든 항목을 제거하시겠습니까?</value>
+  </data>
+  <data name="RemoveAllFomQueueMenuItem" xml:space="preserve">
+    <value>대기열에서 모두 제거</value>
+  </data>
+  <data name="EncodeCompleteActionAbortedDueToErrorsMessage" xml:space="preserve">
+    <value>인코딩 결과 목록의 오류로 인해 인코딩 완료 작업이 실행되지 않았습니다.</value>
+  </data>
+  <data name="AudioPickerButtonToolTip" xml:space="preserve">
+    <value>오디오 트랙 자동 선택...</value>
+  </data>
+  <data name="SubtitlePickerButtonToolTip" xml:space="preserve">
+    <value>자막 트랙 자동 선택...</value>
+  </data>
+  <data name="AudioSubtitleTrackColumnHeader" xml:space="preserve">
+    <value>트랙</value>
+    <comment>Column header for the audio or subtitle track summary. This is an an auto-generated summary that includes language, format, etc.</comment>
+  </data>
+  <data name="AudioTrackNameAutomationName" xml:space="preserve">
+    <value>오디오 트랙 이름</value>
+    <comment>Narrator label for the audio track name text box.</comment>
+  </data>
+  <data name="SubtitleNameAutomationName" xml:space="preserve">
+    <value>자막 이름</value>
+    <comment>Narrator label for the subtitle name text box.</comment>
+  </data>
+  <data name="CouldNotRecycleFile" xml:space="preserve">
+    <value>휴지통으로 파일을 보내는 중 오류가 발생했습니다.</value>
+  </data>
+  <data name="DestinationAutomaticToolTip" xml:space="preserve">
+    <value>대상은 자동으로 설정됩니다. 설정을 편집하려면 클릭합니다.</value>
+  </data>
+  <data name="DestinationManualToolTip" xml:space="preserve">
+    <value>대상이 수동으로 설정되었습니다. 클릭하여 자동으로 되돌리려면 클릭합니다.</value>
+  </data>
+  <data name="CompareAgainstOriginal" xml:space="preserve">
+    <value>원본과 비교</value>
+  </data>
+  <data name="CompareEncodedLabel" xml:space="preserve">
+    <value>인코딩됨</value>
+    <comment>Label for the encoded video when comparing original vs encoded</comment>
+  </data>
+  <data name="CompareOriginalLabel" xml:space="preserve">
+    <value>원본</value>
+    <comment>Label for the original video when comparing original vs encoded</comment>
+  </data>
+  <data name="CompareWindowHelpText" xml:space="preserve">
+    <value>Ctrl을 클릭하거나 길게 누르면 인코딩된 버전이 표시됩니다.</value>
+  </data>
+  <data name="CompareWindowTitleFormat" xml:space="preserve">
+    <value>비디오 비교: {0} - {1}</value>
+    <comment>Title for the Video compare window.
+{0} is a string indicating if it's original or encoded.
+{1} is the file name, e.g. MyFile.mkv</comment>
+  </data>
+  <data name="MuteAutomationName" xml:space="preserve">
+    <value>음소거</value>
+    <comment>Text for screen readers for the mute button on video playback</comment>
+  </data>
+  <data name="UnmuteAutomationName" xml:space="preserve">
+    <value>음소거 해제</value>
+    <comment>Text for screen readers for the unmute button on video playback</comment>
+  </data>
+  <data name="AutoPauseLowBattery" xml:space="preserve">
+    <value>배터리 부족으로 인해 자동으로 일시 정지합니다.</value>
+  </data>
+  <data name="AutoPauseLowDiskSpace" xml:space="preserve">
+    <value>{0}GB 미만의 사용 가능한 디스크 공간으로 인해 자동으로 일시 중지됩니다.</value>
+    <comment>{0} is the disk space threshold for auto-pause in GB</comment>
+  </data>
+  <data name="AutoPauseProcessDetected" xml:space="preserve">
+    <value>자동 일시 중지, 프로세스 감지됨: {0}</value>
+    <comment>{0} is the name of the process we were waiting for to pause</comment>
+  </data>
+  <data name="AutoPauseResumeBattery" xml:space="preserve">
+    <value>자동으로 재개되며 AC 전원에 연결됩니다.</value>
+  </data>
+  <data name="AutoPauseResumeDiskSpace" xml:space="preserve">
+    <value>자동으로 재개되며 디스크에 여유 공간이 있습니다.</value>
+  </data>
+  <data name="AutoPauseResumeProcess" xml:space="preserve">
+    <value>자동으로 재개되고 프로세스가 사라집니다.</value>
+  </data>
+  <data name="Win7DeprecationWarning" xml:space="preserve">
+    <value>VidCoder는 Windows 7 또는 8에서 더 이상 지원되지 않습니다.
+
+VidCoder를 계속 사용할 수 있습니다. 일부 기능은 작동하지 않으며 알 수 없는 다른 문제가 있을 수 있습니다. 이러한 문제가 발생하면 지원되지 않습니다.
+
+v5는 Windows 7/8용으로 테스트된 마지막 버전이었습니다.
+
+이 경고는 두 번만 표시됩니다.</value>
+  </data>
+  <data name="RemoveSourceFiles_Delete" xml:space="preserve">
+    <value>삭제</value>
+    <comment>Plugged into DeleteSourceFilesConfirmationMessage when talking about deleting or recycling files.</comment>
+  </data>
+  <data name="RemoveSourceFiles_Recycle" xml:space="preserve">
+    <value>휴지통</value>
+    <comment>Plugged into DeleteSourceFilesConfirmationMessage when talking about deleting or recycling files.</comment>
+  </data>
+  <data name="RequestFeatureMenuItem" xml:space="preserve">
+    <value>기능 요청</value>
+  </data>
+  <data name="CopyLogAndReportMenuItem" xml:space="preserve">
+    <value>로그 복사 및 문제 보고</value>
+  </data>
+  <data name="WatcherMenuItem" xml:space="preserve">
+    <value>관찰자</value>
+  </data>
+  <data name="QueueProgressLabel" xml:space="preserve">
+    <value>대기 중 {0}/{1}:</value>
+    <comment>{0} is the current job number for scanning and adding an item to the queue
+{1} is the total number of scanned items this session</comment>
+  </data>
+  <data name="NewVersionDownloadFinishedSilentStatus" xml:space="preserve">
+    <value>버전 {0} 다운로드가 완료되었으며 다음 실행 시 적용됩니다.</value>
+  </data>
+  <data name="AddToTopOfQueueLabel" xml:space="preserve">
+    <value>대기열 상단에 추가</value>
+  </data>
+</root>

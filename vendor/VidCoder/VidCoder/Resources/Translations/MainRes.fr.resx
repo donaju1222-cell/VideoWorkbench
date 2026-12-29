@@ -1,0 +1,756 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string"/>
+              <xsd:attribute name="type" type="xsd:string"/>
+              <xsd:attribute name="mimetype" type="xsd:string"/>
+              <xsd:attribute ref="xml:space"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string"/>
+              <xsd:attribute name="name" type="xsd:string"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
+              <xsd:attribute ref="xml:space"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required"/>
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="TitleLabel" xml:space="preserve">
+    <value>Titre:</value>
+  </data>
+  <data name="AddToQueueLabel" xml:space="preserve">
+    <value>Ajouter à la file d'attente</value>
+  </data>
+  <data name="AddMultipleTitlesToQueueLabel" xml:space="preserve">
+    <value>Ajouter plusieurs titres à la file d'attente...</value>
+  </data>
+  <data name="OpenVideoFile" xml:space="preserve">
+    <value>Ouvrir un fichier vidéo...</value>
+  </data>
+  <data name="OpenDiscFolder" xml:space="preserve">
+    <value>Ouvrir le dossier DVD/Blu-ray...</value>
+  </data>
+  <data name="EnqueueMultipleFiles" xml:space="preserve">
+    <value>Ajouter plusieurs fichiers...</value>
+  </data>
+  <data name="ToolsMenu" xml:space="preserve">
+    <value>Outils</value>
+  </data>
+  <data name="ImportPreset" xml:space="preserve">
+    <value>Importer un Pré-réglage...</value>
+  </data>
+  <data name="ExportPreset" xml:space="preserve">
+    <value>Exporter un Pré-réglage...</value>
+  </data>
+  <data name="Play" xml:space="preserve">
+    <value>Lire</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Modifier</value>
+  </data>
+  <data name="OpenContainingFolder" xml:space="preserve">
+    <value>Ouvrir le dossier</value>
+  </data>
+  <data name="ClearCompleted" xml:space="preserve">
+    <value>Effacement terminé</value>
+  </data>
+  <data name="WindowsMenu" xml:space="preserve">
+    <value>Fenêtres</value>
+    <comment>The label for the "Windows" menu that lists all the windows that can be opened (encoding, preview, log, etc)</comment>
+  </data>
+  <data name="EncodingSettingsMenuItem" xml:space="preserve">
+    <value>Paramètres d'encodage</value>
+  </data>
+  <data name="PreviewMenuItem" xml:space="preserve">
+    <value>Aperçu</value>
+  </data>
+  <data name="LogMenuItem" xml:space="preserve">
+    <value>Journal</value>
+  </data>
+  <data name="HelpMenu" xml:space="preserve">
+    <value>Aide</value>
+  </data>
+  <data name="VidCoderHomepageMenuItem" xml:space="preserve">
+    <value>Page d'accueil de VidCoder</value>
+  </data>
+  <data name="ReportABugMenuItem" xml:space="preserve">
+    <value>Signaler un Bug</value>
+  </data>
+  <data name="AboutVidCoderMenuItem" xml:space="preserve">
+    <value>A propos de VidCoder...</value>
+  </data>
+  <data name="Recent" xml:space="preserve">
+    <value>Récents</value>
+  </data>
+  <data name="DragFilesHereLabel" xml:space="preserve">
+    <value>(Ou faites glisser les dossiers ou fichiers vidéo ici)</value>
+  </data>
+  <data name="ScanErrorLabel" xml:space="preserve">
+    <value>Une erreur s'est produite pendant l'analyse.</value>
+  </data>
+  <data name="ChapterMarkersLabel" xml:space="preserve">
+    <value>Marqueurs de chapitre :</value>
+  </data>
+  <data name="EditButton" xml:space="preserve">
+    <value>Modifier...</value>
+  </data>
+  <data name="DestinationLabel" xml:space="preserve">
+    <value>Destination :</value>
+  </data>
+  <data name="DestinationToolTip" xml:space="preserve">
+    <value>Cliquer pour modifier la destination de l'encodage.</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>Stop</value>
+  </data>
+  <data name="Pause" xml:space="preserve">
+    <value>Pause</value>
+  </data>
+  <data name="MoveToTopMenuItem" xml:space="preserve">
+    <value>Déplacer vers le haut</value>
+  </data>
+  <data name="MoveToBottomMenuItem" xml:space="preserve">
+    <value>Déplacer vers le bas</value>
+  </data>
+  <data name="CustomizeColumnsMenuItem" xml:space="preserve">
+    <value>Personnaliser les colonnes...</value>
+  </data>
+  <data name="CurrentFpsLabel" xml:space="preserve">
+    <value>IPS actuelles :</value>
+  </data>
+  <data name="AverageFpsLabel" xml:space="preserve">
+    <value>Moyenne IPS :</value>
+  </data>
+  <data name="PickDiscFolderHelpText" xml:space="preserve">
+    <value>Choisir un dossier DVD/Blu-ray.</value>
+  </data>
+  <data name="EncodesInProgressExitWarning" xml:space="preserve">
+    <value>Il y a un encodage en cours. Êtes-vous certain de que vouloir quitter ?</value>
+  </data>
+  <data name="EncodesInProgressExitWarningTitle" xml:space="preserve">
+    <value>Encodage en cours</value>
+  </data>
+  <data name="NoneParen" xml:space="preserve">
+    <value>(Aucune)</value>
+  </data>
+  <data name="SaveChangesPresetMessage" xml:space="preserve">
+    <value>Voulez-vous enregistrer les modifications apportées à votre pré-réglage en cours ?</value>
+  </data>
+  <data name="SaveChangesPresetTitle" xml:space="preserve">
+    <value>Enregistrer le pré-réglage actuel ?</value>
+  </data>
+  <data name="DiscNotInDriveError" xml:space="preserve">
+    <value>Impossible de charger pour l'édition. Le disque n'est plus dans le lecteur.</value>
+  </data>
+  <data name="PresetNameRestoredFromQueue" xml:space="preserve">
+    <value>Restauré de file d'attente</value>
+  </data>
+  <data name="PresetNameRestoredFromCompleted" xml:space="preserve">
+    <value>Restauré à partir du terminé</value>
+  </data>
+  <data name="DestinationColumnHeader" xml:space="preserve">
+    <value>Destination</value>
+  </data>
+  <data name="StatusColumnHeader" xml:space="preserve">
+    <value>État</value>
+  </data>
+  <data name="ElapsedTimeColumnHeader" xml:space="preserve">
+    <value>Temps écoulé</value>
+  </data>
+  <data name="PlayingVideoMessage" xml:space="preserve">
+    <value>Lecture vidéo...</value>
+  </data>
+  <data name="FileDoesNotExist" xml:space="preserve">
+    <value>{0} n'existe pas.</value>
+  </data>
+  <data name="AngleLabel" xml:space="preserve">
+    <value>Angle :</value>
+  </data>
+  <data name="ChaptersSummary" xml:space="preserve">
+    <value>sur {0}</value>
+  </data>
+  <data name="Queued" xml:space="preserve">
+    <value>En file d'attente</value>
+  </data>
+  <data name="QueuedWithTotal" xml:space="preserve">
+    <value>En file d'attente ({0})</value>
+  </data>
+  <data name="CompletedWithTotal" xml:space="preserve">
+    <value>Terminé ({0})</value>
+  </data>
+  <data name="StoppedEncoding" xml:space="preserve">
+    <value>Arrêter l'encodage.</value>
+  </data>
+  <data name="DeleteSourceFilesConfirmationMessage" xml:space="preserve">
+    <value>Êtes-vous certain de vouloir {0} {1} fichier(s) source/dossier(s) ?</value>
+    <comment>{0} is the verb, can be "recycle" or "delete"
+{1} is the number of files that will be removed</comment>
+  </data>
+  <data name="DeleteSourceFilesConfirmationTitle" xml:space="preserve">
+    <value>Confirmer la suppression</value>
+  </data>
+  <data name="QueueMultipleScanErrorTitle" xml:space="preserve">
+    <value>Erreur d'analyse du/des fichier(s) vidéo</value>
+  </data>
+  <data name="StartedEncoding" xml:space="preserve">
+    <value>Encodage démarré.</value>
+  </data>
+  <data name="DirectoryCreateErrorMessage" xml:space="preserve">
+    <value>Ne peut pas créer le répertoire de sortie. Détails de l'erreur :
+
+{0}</value>
+  </data>
+  <data name="EncodeCompleted" xml:space="preserve">
+    <value>Encodage terminé.</value>
+  </data>
+  <data name="EncodeCompleteBalloonTitle" xml:space="preserve">
+    <value>Encodage terminé</value>
+  </data>
+  <data name="EncodeCompleteBalloonMessage" xml:space="preserve">
+    <value>VidCoder a fini d'encoder les travaux de la file d'attente.</value>
+  </data>
+  <data name="OutputPathNotValidMessage" xml:space="preserve">
+    <value>Le chemin de sortie n'est pas valide.</value>
+  </data>
+  <data name="OutputPathNotValidTitle" xml:space="preserve">
+    <value>Chemin non valide</value>
+  </data>
+  <data name="Encode" xml:space="preserve">
+    <value>Encoder</value>
+  </data>
+  <data name="Resume" xml:space="preserve">
+    <value>Reprendre</value>
+  </data>
+  <data name="EtaLabel" xml:space="preserve">
+    <value>ETA:</value>
+  </data>
+  <data name="WhenDoneLabel" xml:space="preserve">
+    <value>Une fois terminé</value>
+  </data>
+  <data name="SourceOption_VideoFile" xml:space="preserve">
+    <value>Fichier vidéo...</value>
+  </data>
+  <data name="SourceOption_DiscFolder" xml:space="preserve">
+    <value>Dossier de DVD/Blu-ray...</value>
+  </data>
+  <data name="NewVersionDownloadStartedStatus" xml:space="preserve">
+    <value>La version {0} est disponible. Le téléchargement de la mise à jour a commencé.</value>
+  </data>
+  <data name="UpdateNotAppliedError" xml:space="preserve">
+    <value>La mise à jour n'a pas été appliquée. Si vous n'annulez pas, essayez de l'installer manuellement.</value>
+  </data>
+  <data name="CouldNotLoadPresetMessage" xml:space="preserve">
+    <value>Impossible de charger le pré-réglage : </value>
+  </data>
+  <data name="CouldNotSavePresetMessage" xml:space="preserve">
+    <value>Ne peut pas enregistrer le pré-réglage « {0} »: ' {1} {2}</value>
+  </data>
+  <data name="CouldNotCopyTextError" xml:space="preserve">
+    <value>Ne peut pas copier le texte.</value>
+  </data>
+  <data name="LaunchUrlError" xml:space="preserve">
+    <value>Erreur de lancement de l'URL : {0}</value>
+  </data>
+  <data name="PresetImportErrorMessage" xml:space="preserve">
+    <value>Impossible d’importer la préconfiguration. Consultez le journal pour plus de détails.</value>
+  </data>
+  <data name="ImportErrorTitle" xml:space="preserve">
+    <value>Erreur d'importation</value>
+  </data>
+  <data name="PresetImportSuccessMessage" xml:space="preserve">
+    <value>Importation du pré-réglage {0} réussi.</value>
+  </data>
+  <data name="PresetExportSuccessMessage" xml:space="preserve">
+    <value>Exportation du pré-réglage vers {0} réussi</value>
+  </data>
+  <data name="ExportPresetFilePickerText" xml:space="preserve">
+    <value>Exporter un Pré-réglage</value>
+  </data>
+  <data name="SaveChangesPickerMessage" xml:space="preserve">
+    <value>Voulez-vous enregistrer les modifications apportées à votre pré-réglage en cours ?</value>
+  </data>
+  <data name="SaveChangesPickerTitle" xml:space="preserve">
+    <value>Enregistrer le pré-réglage actuel ?</value>
+  </data>
+  <data name="RevertConfirmMessage" xml:space="preserve">
+    <value>Êtes-vous sûr de vouloir annuler toutes les modifications, non enregistrées, de ce pré-réglage ?</value>
+  </data>
+  <data name="RevertConfirmTitle" xml:space="preserve">
+    <value>Revenir</value>
+  </data>
+  <data name="RemoveConfirmMessage" xml:space="preserve">
+    <value>Êtes-vous sûr(e) de vouloir supprimer ?</value>
+  </data>
+  <data name="RemoveConfirmTitle" xml:space="preserve">
+    <value>Supprimer</value>
+  </data>
+  <data name="OutputDirectoryPickerText" xml:space="preserve">
+    <value>Choisissez le répertoire de sortie pour les fichiers vidéo encodés.</value>
+  </data>
+  <data name="LengthPreviewLabel" xml:space="preserve">
+    <value>({0})</value>
+  </data>
+  <data name="ModifiedAffix" xml:space="preserve">
+    <value>(Modifié)</value>
+  </data>
+  <data name="PlayingVideoStatus" xml:space="preserve">
+    <value>Lire la vidéo...</value>
+  </data>
+  <data name="OpeningFolderStatus" xml:space="preserve">
+    <value>Ouverture du dossier...</value>
+  </data>
+  <data name="CloseVideoSourceToolTip" xml:space="preserve">
+    <value>Fermer la source vidéo</value>
+  </data>
+  <data name="UpdatesMenuItem" xml:space="preserve">
+    <value>Mises à jour...</value>
+  </data>
+  <data name="CbrAuto" xml:space="preserve">
+    <value>CBR Auto</value>
+  </data>
+  <data name="RangeBarToolTip" xml:space="preserve">
+    <value>Faites un clic gauche pour régler l'heure de début et clic droit pour définir l'heure de fin.</value>
+  </data>
+  <data name="QueueFormat_Chapters" xml:space="preserve">
+    <value>Chap: {0}</value>
+  </data>
+  <data name="QueueFormat_Frames" xml:space="preserve">
+    <value>Img {0}-{1}</value>
+  </data>
+  <data name="QueueRangeAll" xml:space="preserve">
+    <value>Tous</value>
+  </data>
+  <data name="CouldNotCopyLogError" xml:space="preserve">
+    <value>Ne peut pas copier le journal: {0}{0}{1}</value>
+  </data>
+  <data name="OpenLog" xml:space="preserve">
+    <value>Ouvrir le journal</value>
+  </data>
+  <data name="CopyLog" xml:space="preserve">
+    <value>Copier le journal</value>
+  </data>
+  <data name="PresetDiscardConfirmMessage" xml:space="preserve">
+    <value>Vous avez des modifications non enregistrées. Êtes-vous sûr de que vouloir annuler ces modifications en sélectionnant un autre pré-réglage ?</value>
+  </data>
+  <data name="PresetDiscardConfirmTitle" xml:space="preserve">
+    <value>Ignorer les modifications ?</value>
+  </data>
+  <data name="RemoveFromQueueToolTip" xml:space="preserve">
+    <value>Supprimer de la file d'attente</value>
+  </data>
+  <data name="CouldNotSaveQueueMessage" xml:space="preserve">
+    <value>Impossible d'enregistrer la file d'attente: {0} {1}</value>
+  </data>
+  <data name="ExportQueue" xml:space="preserve">
+    <value>Exporter la file d'attente...</value>
+  </data>
+  <data name="ExportQueueFilePickerText" xml:space="preserve">
+    <value>Exporter la file d'attente</value>
+  </data>
+  <data name="QueueImportErrorMessage" xml:space="preserve">
+    <value>Impossible d’importer la file d’attente. Consultez le journal pour plus de détails.</value>
+  </data>
+  <data name="ImportPresetFilePickerTitle" xml:space="preserve">
+    <value>Importer un Pré-réglage</value>
+  </data>
+  <data name="ImportQueueFilePickerTitle" xml:space="preserve">
+    <value>Importer une file d'attente</value>
+  </data>
+  <data name="ImportQueue" xml:space="preserve">
+    <value>Importer une file d'attente...</value>
+  </data>
+  <data name="QueueExportSuccessMessage" xml:space="preserve">
+    <value>File d'attente exporté avec succès à {0}</value>
+  </data>
+  <data name="QueueImportSuccessMessage" xml:space="preserve">
+    <value>File d'attente importé avec succès.</value>
+  </data>
+  <data name="StopEncodeConfirmationTitle" xml:space="preserve">
+    <value>Arrêter l'encodage ?</value>
+  </data>
+  <data name="StopEncodeConfirmationMessage" xml:space="preserve">
+    <value>Êtes-vous sûr de que vouloir arrêter l'encodage ?</value>
+  </data>
+  <data name="AutoplayDiscConfirmationMessage" xml:space="preserve">
+    <value>Fermez le fichier actuel et ouvrez le disque ?</value>
+  </data>
+  <data name="EncodeDetailsMenuItem" xml:space="preserve">
+    <value>Détails d'encodage</value>
+  </data>
+  <data name="RenameDatabaseFileLine2" xml:space="preserve">
+    <value>Voulez-vous renommer le fichier existant et démarrer avec un nouveau ?</value>
+  </data>
+  <data name="RenameDatabaseFileLine1" xml:space="preserve">
+    <value>Impossible de lire le fichier de base de données version {0}. La version la plus récente reconnue par VidCoder {1} est {2}</value>
+    <comment>{0} is the version of the incompatible database file. {1} is the current version of VidCoder. {2} is the highest database version that is supported.</comment>
+  </data>
+  <data name="IncompatibleDatabaseFileTitle" xml:space="preserve">
+    <value>Fichier de base de données incompatible</value>
+    <comment>Dialog title for a message explaining that the current database file is unsupported.</comment>
+  </data>
+  <data name="PickerMenuItem" xml:space="preserve">
+    <value>Sélecteur</value>
+  </data>
+  <data name="CouldNotLoadPickerMessage" xml:space="preserve">
+    <value>Impossible de charger le pré-réglage : </value>
+  </data>
+  <data name="SimilarTitlesToolTip" xml:space="preserve">
+    <value>{0} autres titres ont une durée proche de celui-ci.</value>
+    <comment>{0} is the number of titles that have a similar duration.</comment>
+  </data>
+  <data name="UseBackupDatabaseLine" xml:space="preserve">
+    <value>Vous avez un fichier de version {0} sauvegardé. Voulez-vous l'utiliser ?</value>
+    <comment>{0} is the version of the database file you have a backup for.</comment>
+  </data>
+  <data name="VideoPlayError" xml:space="preserve">
+    <value>Erreur lors de la lecture de la vidéo.</value>
+  </data>
+  <data name="CustomVideoPlayerError" xml:space="preserve">
+    <value>Aucun lecteur vidéo personnalisé trouvé à {0}.</value>
+    <comment>{0} is the path to the custom video player.</comment>
+  </data>
+  <data name="EnqueueFolderOfVideoFiles" xml:space="preserve">
+    <value>Ajouter un dossier de fichiers vidéo à la file d'attente...</value>
+  </data>
+  <data name="QueueMultipleScanErrorMessage" xml:space="preserve">
+    <value>Il y a eu des erreurs lors de l'analyse de certains fichiers et ils n'ont pas été ajoutés à la file d'attente :
+
+{0}</value>
+  </data>
+  <data name="FileSizeColumnHeader" xml:space="preserve">
+    <value>Taille</value>
+    <comment>Used on the "completed encodes" tab, to label the column that shows the final output file size.</comment>
+  </data>
+  <data name="OpenAppDataFolder" xml:space="preserve">
+    <value>Ouvrir le dossier des données de l'application</value>
+    <comment>Menu choice for opening the application data folder (that holds the VidCoder database file, logs, etc)</comment>
+  </data>
+  <data name="RibbonEncodingGroupLabel" xml:space="preserve">
+    <value>Encodage</value>
+  </data>
+  <data name="RibbonSettingsGroupLabel" xml:space="preserve">
+    <value>Paramètres</value>
+  </data>
+  <data name="GlobalOptionsLabel" xml:space="preserve">
+    <value>Options globales</value>
+  </data>
+  <data name="EncodingSettingsButton" xml:space="preserve">
+    <value>Paramètres d'encodage : {0}</value>
+    <comment>{0} is a placeholder for the name of the encoding preset currently selected.</comment>
+  </data>
+  <data name="EncodingSettingsButtonToolTip" xml:space="preserve">
+    <value>Codecs vidéo et audio, dimensions, filtres, conteneur</value>
+  </data>
+  <data name="OpenSourceRibbonButton" xml:space="preserve">
+    <value>Open source</value>
+  </data>
+  <data name="ImportExportRibbonButton" xml:space="preserve">
+    <value>Importer/Exporter</value>
+    <comment>Label for ribbon button to import or export presets or queues</comment>
+  </data>
+  <data name="AddedSubtitleFromFile" xml:space="preserve">
+    <value>Sous-titre ajouté avec succès à partir du fichier {0}</value>
+  </data>
+  <data name="OpenFormat" xml:space="preserve">
+    <value>Ouvrir {0}</value>
+    <comment>Format for opening a source. For example: "Open E:\ - THE_INCREDIBLES"</comment>
+  </data>
+  <data name="NoAudioDescription" xml:space="preserve">
+    <value>Aucun audio trouvé dans la source.</value>
+  </data>
+  <data name="NoAudioSummary" xml:space="preserve">
+    <value>Aucun audio</value>
+    <comment>Summary text for when no audio tracks are found on the source</comment>
+  </data>
+  <data name="NoSubtitlesSummary" xml:space="preserve">
+    <value>Aucun sous-titre</value>
+    <comment>Summary text for when no subtitle tracks are found on the source and no external subtitles have been added</comment>
+  </data>
+  <data name="DataTooOldRunVidCoderVersion" xml:space="preserve">
+    <value>Vos données sont trop anciennes pour être mises à jour. Lancez VidCoder {0} une fois pour le mettre à jour vers une version compatible, puis réessayez cette version.</value>
+    <comment>This is shown on app start when old data is detected.</comment>
+  </data>
+  <data name="BitrateColumn" xml:space="preserve">
+    <value>Taux d'échantillonnage</value>
+  </data>
+  <data name="SampleRateColumn" xml:space="preserve">
+    <value>Fréquence d'échantillonnage</value>
+  </data>
+  <data name="ClearRecentFilesButtonToolTip" xml:space="preserve">
+    <value>Effacer les fichiers récents</value>
+  </data>
+  <data name="OpenSourceLabel" xml:space="preserve">
+    <value>Ouvrir</value>
+    <comment>Label on top of the different options for opening video source on the startup screen.</comment>
+  </data>
+  <data name="ScanningSourceLabelFormat" xml:space="preserve">
+    <value>Analyse de {0}...</value>
+    <comment>{0} is the name of the source being scanned.</comment>
+  </data>
+  <data name="RetryFailedItemsMenuItem" xml:space="preserve">
+    <value>Réessayer toutes les tâches échouées</value>
+  </data>
+  <data name="StartChapterAutomationName" xml:space="preserve">
+    <value>Commencer le chapitre</value>
+    <comment>Narrator label for the chapter start combo box</comment>
+  </data>
+  <data name="EndChapterAutomationName" xml:space="preserve">
+    <value>Fin du chapitre</value>
+    <comment>Narrator label for the end chapter combo box</comment>
+  </data>
+  <data name="EditChaptersButtonAutomationName" xml:space="preserve">
+    <value>Modifier les chapitres</value>
+    <comment>Help text for screen readers for the Edit chapters button</comment>
+  </data>
+  <data name="ApplyCurrentEncodingSettings" xml:space="preserve">
+    <value>Appliquer les paramètres d'encodage actuels</value>
+  </data>
+  <data name="OpenSourceFolderOption" xml:space="preserve">
+    <value>Ouvrir le dossier source</value>
+    <comment>Menu option to open the folder of the source file in the queue</comment>
+  </data>
+  <data name="WithCurrentJobsFormat" xml:space="preserve">
+    <value>avec les tâches actuelles : {0}</value>
+    <comment>Shown as options for the "When done" combo box for actions that trigger when currently encoding job(s) complete. This string is only used when there are multiple items queued.
+{0} is the encode complete action, ex "Shut down"</comment>
+  </data>
+  <data name="WithQueueFormat" xml:space="preserve">
+    <value>avec la file d'attente : {0}</value>
+    <comment>Shown as options for the "When done" combo box for actions that trigger on queue completion. This string is only used when there are multiple items queued.
+{0} is the encode complete action, ex "Shut down"</comment>
+  </data>
+  <data name="VideoEncodingOptionsToolTip" xml:space="preserve">
+    <value>Options d'encodage vidéo</value>
+  </data>
+  <data name="AudioEncodingOptionsToolTip" xml:space="preserve">
+    <value>Options d'encodage audio</value>
+  </data>
+  <data name="RemoveFromQueueMenuItem" xml:space="preserve">
+    <value>Supprimer de la file d'attente</value>
+  </data>
+  <data name="ClearSucceededMenuItem" xml:space="preserve">
+    <value>Effacer les tâches réussies</value>
+  </data>
+  <data name="ClearFailedMenuItem" xml:space="preserve">
+    <value>Effacer les tâches échouées</value>
+  </data>
+  <data name="ClearQueueConfirmationMessage" xml:space="preserve">
+    <value>Êtes-vous sûr de vouloir supprimer tous les éléments de la file d'attente ?</value>
+  </data>
+  <data name="RemoveAllFomQueueMenuItem" xml:space="preserve">
+    <value>Supprimer tout de la file d'attente</value>
+  </data>
+  <data name="EncodeCompleteActionAbortedDueToErrorsMessage" xml:space="preserve">
+    <value>L'action d'encodage complété n'a pas été exécutée en raison d'erreurs dans la liste de résultats d'encodage.</value>
+  </data>
+  <data name="AudioPickerButtonToolTip" xml:space="preserve">
+    <value>Sélectionner automatiquement les pistes audio...</value>
+  </data>
+  <data name="SubtitlePickerButtonToolTip" xml:space="preserve">
+    <value>Sélectionner automatiquement les pistes de sous-titres...</value>
+  </data>
+  <data name="AudioSubtitleTrackColumnHeader" xml:space="preserve">
+    <value>Piste</value>
+    <comment>Column header for the audio or subtitle track summary. This is an an auto-generated summary that includes language, format, etc.</comment>
+  </data>
+  <data name="AudioTrackNameAutomationName" xml:space="preserve">
+    <value>Nom de la piste audio</value>
+    <comment>Narrator label for the audio track name text box.</comment>
+  </data>
+  <data name="SubtitleNameAutomationName" xml:space="preserve">
+    <value>Nom du sous-titre</value>
+    <comment>Narrator label for the subtitle name text box.</comment>
+  </data>
+  <data name="CouldNotRecycleFile" xml:space="preserve">
+    <value>Erreur lors de l'envoi des fichiers à la corbeille.</value>
+  </data>
+  <data name="DestinationAutomaticToolTip" xml:space="preserve">
+    <value>La destination est définie automatiquement. Cliquez pour modifier les paramètres.</value>
+  </data>
+  <data name="DestinationManualToolTip" xml:space="preserve">
+    <value>La destination est définie manuellement. Cliquez pour revenir en mode automatique.</value>
+  </data>
+  <data name="CompareAgainstOriginal" xml:space="preserve">
+    <value>Comparer avec l'original</value>
+  </data>
+  <data name="CompareEncodedLabel" xml:space="preserve">
+    <value>Encodé</value>
+    <comment>Label for the encoded video when comparing original vs encoded</comment>
+  </data>
+  <data name="CompareOriginalLabel" xml:space="preserve">
+    <value>Original</value>
+    <comment>Label for the original video when comparing original vs encoded</comment>
+  </data>
+  <data name="CompareWindowHelpText" xml:space="preserve">
+    <value>Cliquez ou maintenez la touche Ctrl pour afficher la version encodée.</value>
+  </data>
+  <data name="CompareWindowTitleFormat" xml:space="preserve">
+    <value>Comparer les vidéos : {0} - {1}</value>
+    <comment>Title for the Video compare window.
+{0} is a string indicating if it's original or encoded.
+{1} is the file name, e.g. MyFile.mkv</comment>
+  </data>
+  <data name="MuteAutomationName" xml:space="preserve">
+    <value>Couper le son</value>
+    <comment>Text for screen readers for the mute button on video playback</comment>
+  </data>
+  <data name="UnmuteAutomationName" xml:space="preserve">
+    <value>Rétablir le son</value>
+    <comment>Text for screen readers for the unmute button on video playback</comment>
+  </data>
+  <data name="AutoPauseLowBattery" xml:space="preserve">
+    <value>Pause automatique en raison de la batterie faible.</value>
+  </data>
+  <data name="AutoPauseLowDiskSpace" xml:space="preserve">
+    <value>Pause automatique en raison de l'espace disque libre inférieur à {0}Go.</value>
+    <comment>{0} is the disk space threshold for auto-pause in GB</comment>
+  </data>
+  <data name="AutoPauseProcessDetected" xml:space="preserve">
+    <value>Pause automatique, processus détecté : {0}</value>
+    <comment>{0} is the name of the process we were waiting for to pause</comment>
+  </data>
+  <data name="AutoPauseResumeBattery" xml:space="preserve">
+    <value>Reprise automatique, source d'alimentation connectée.</value>
+  </data>
+  <data name="AutoPauseResumeDiskSpace" xml:space="preserve">
+    <value>Reprise automatique, le disque a de l'espace libre.</value>
+  </data>
+  <data name="AutoPauseResumeProcess" xml:space="preserve">
+    <value>Reprise automatique, les processus ont disparu.</value>
+  </data>
+  <data name="Win7DeprecationWarning" xml:space="preserve">
+    <value>VidCoder n'est plus supporté sur Windows 7 et 8.
+
+Vous pouvez continuer à utiliser VidCoder à vos propres risques. Certaines fonctionnalités ne sont pas fonctionnelles et il peut y avoir d'autres problèmes inconnus. Il n'y a pas de support technique disponible lorsque ces problèmes se produisent.
+
+La version 5 était la dernière testée pour Windows 7 et 8.
+
+Cette alerte ne s'affichera que deux fois.</value>
+  </data>
+  <data name="RemoveSourceFiles_Delete" xml:space="preserve">
+    <value>supprimer</value>
+    <comment>Plugged into DeleteSourceFilesConfirmationMessage when talking about deleting or recycling files.</comment>
+  </data>
+  <data name="RemoveSourceFiles_Recycle" xml:space="preserve">
+    <value>recycler</value>
+    <comment>Plugged into DeleteSourceFilesConfirmationMessage when talking about deleting or recycling files.</comment>
+  </data>
+  <data name="RequestFeatureMenuItem" xml:space="preserve">
+    <value>Demander une fonctionnalité</value>
+  </data>
+  <data name="CopyLogAndReportMenuItem" xml:space="preserve">
+    <value>Copier le journal et signaler le problème</value>
+  </data>
+  <data name="WatcherMenuItem" xml:space="preserve">
+    <value>Observateur</value>
+  </data>
+  <data name="QueueProgressLabel" xml:space="preserve">
+    <value>Mise en file d'attente de {0}/{1}:</value>
+    <comment>{0} is the current job number for scanning and adding an item to the queue
+{1} is the total number of scanned items this session</comment>
+  </data>
+  
+  
+</root>

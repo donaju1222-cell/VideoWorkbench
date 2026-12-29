@@ -1,0 +1,791 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string"/>
+              <xsd:attribute name="type" type="xsd:string"/>
+              <xsd:attribute name="mimetype" type="xsd:string"/>
+              <xsd:attribute ref="xml:space"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string"/>
+              <xsd:attribute name="name" type="xsd:string"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
+              <xsd:attribute ref="xml:space"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required"/>
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Save" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="SaveAs" xml:space="preserve">
+    <value>另存为...</value>
+  </data>
+  <data name="Revert" xml:space="preserve">
+    <value>还原</value>
+  </data>
+  <data name="Audio_DrcToolTip" xml:space="preserve">
+    <value>动态范围压缩。有效值为 0 至 4。
+
+若源音频的动态范围非常大 (同时含有极大声和极小声序列)，DRC 能减弱极大声、增强极小声以压缩动态范围。
+
+仅AC3音源有效。</value>
+  </data>
+  <data name="Audio_GainToolTip" xml:space="preserve">
+    <value>编码前增强或减弱源音频音量。有效值为 -20 至 +20 dB。</value>
+  </data>
+  <data name="IncludeChapterMarkersToolTip" xml:space="preserve">
+    <value>编码视频中包含源视频章节标记。</value>
+  </data>
+  <data name="IPod5GSupportToolTip" xml:space="preserve">
+    <value>应用特殊标记使文件能支持旧的 iPod之前需要他们允许 H.264 视频同步。</value>
+  </data>
+  <data name="PixelAspectRatioToolTip" xml:space="preserve">
+    <value>手动指定像素宽高比。</value>
+  </data>
+  <data name="Video_QualityTargetToolTip" xml:space="preserve">
+    <value>设定需要的质量参数。各个视频编码器使用的参数量级不尽相同。</value>
+  </data>
+  <data name="WebOptimizedToolTip" xml:space="preserve">
+    <value>针对渐进式下载的播放优化。</value>
+  </data>
+  <data name="ProfileToolTip" xml:space="preserve">
+    <value>请限制输出流档次。选定某个档次将覆盖其他所有设置，一旦选定将确保得到兼容的流。
+
+确认您的播放设备仅支持某个档次时再进行设置。</value>
+  </data>
+  <data name="X264TuneToolTip" xml:space="preserve">
+    <value>依输入内容微调选项以优化编码结果。若您指定微调设置，优先级将低于预设值但高于全部其他参数。</value>
+  </data>
+  <data name="ContainerLabel" xml:space="preserve">
+    <value>封装格式：</value>
+  </data>
+  <data name="ExtensionLabel" xml:space="preserve">
+    <value>扩展名：</value>
+  </data>
+  <data name="WebOptimizedCheckBox" xml:space="preserve">
+    <value>网络优化</value>
+  </data>
+  <data name="Ipod5GSupportCheckBox" xml:space="preserve">
+    <value>iPod 5 G 支持</value>
+  </data>
+  <data name="IncludeChapterMarkersCheckBox" xml:space="preserve">
+    <value>包含章节标记</value>
+  </data>
+  <data name="TabHeader_Sizing" xml:space="preserve">
+    <value>调整尺寸</value>
+  </data>
+  <data name="TabHeader_VideoFilters" xml:space="preserve">
+    <value>视频滤镜</value>
+  </data>
+  <data name="TabHeader_VideoEncoding" xml:space="preserve">
+    <value>视频编码</value>
+  </data>
+  <data name="TabHeader_AudioEncoding" xml:space="preserve">
+    <value>音频编码</value>
+  </data>
+  <data name="Rename" xml:space="preserve">
+    <value>重命名</value>
+  </data>
+  <data name="Input" xml:space="preserve">
+    <value>输入</value>
+  </data>
+  <data name="AutoCaption" xml:space="preserve">
+    <value>(自动)</value>
+  </data>
+  <data name="NoneCaption" xml:space="preserve">
+    <value>(无)</value>
+  </data>
+  <data name="StorageResolutionLabel" xml:space="preserve">
+    <value>存储分辨率：</value>
+  </data>
+  <data name="PixelAspectRatioLabel" xml:space="preserve">
+    <value>像素宽高比：</value>
+  </data>
+  <data name="DisplayResolutionLabel" xml:space="preserve">
+    <value>显示分辨率：</value>
+  </data>
+  <data name="SizingLabel" xml:space="preserve">
+    <value>调整尺寸</value>
+  </data>
+  <data name="WidthLabel" xml:space="preserve">
+    <value>宽度：</value>
+  </data>
+  <data name="HeightLabel" xml:space="preserve">
+    <value>高度：</value>
+  </data>
+  <data name="MaxWidthLabel" xml:space="preserve">
+    <value>最大宽度：</value>
+  </data>
+  <data name="MaxHeightLabel" xml:space="preserve">
+    <value>最大高度：</value>
+  </data>
+  <data name="OutputLabel" xml:space="preserve">
+    <value>输出</value>
+  </data>
+  <data name="CroppingLabel" xml:space="preserve">
+    <value>裁剪</value>
+  </data>
+  <data name="DetelecineLabel" xml:space="preserve">
+    <value>反胶卷过带：</value>
+  </data>
+  <data name="DeinterlaceLabel" xml:space="preserve">
+    <value>反交错：</value>
+  </data>
+  <data name="DenoiseLabel" xml:space="preserve">
+    <value>降噪：</value>
+  </data>
+  <data name="DeblockLabel" xml:space="preserve">
+    <value>去块：</value>
+  </data>
+  <data name="GrayscaleCheckBox" xml:space="preserve">
+    <value>灰度编码</value>
+  </data>
+  <data name="TypeLabel" xml:space="preserve">
+    <value>类型：</value>
+  </data>
+  <data name="ShortFramerateLabel" xml:space="preserve">
+    <value>帧率：</value>
+  </data>
+  <data name="CodecLabel" xml:space="preserve">
+    <value>编解码器：</value>
+  </data>
+  <data name="FramerateLabel" xml:space="preserve">
+    <value>帧率 (FPS)：</value>
+  </data>
+  <data name="ConstantFramerateRadioButton" xml:space="preserve">
+    <value>固定帧率</value>
+  </data>
+  <data name="Quality" xml:space="preserve">
+    <value>品质</value>
+  </data>
+  <data name="TwoPassEncodingCheckBox" xml:space="preserve">
+    <value>2 次编码</value>
+  </data>
+  <data name="TurboFirstPassCheckBox" xml:space="preserve">
+    <value>加速首次编码</value>
+  </data>
+  <data name="TargetSizeRadioButton" xml:space="preserve">
+    <value>目标大小 (MB)</value>
+  </data>
+  <data name="AverageBitrateRadioButton" xml:space="preserve">
+    <value>平均比特率 (kbps)</value>
+  </data>
+  <data name="ConstantQualityRadioButton" xml:space="preserve">
+    <value>固定品质</value>
+  </data>
+  <data name="ProfileLabel" xml:space="preserve">
+    <value>档次：</value>
+  </data>
+  <data name="PresetLabel" xml:space="preserve">
+    <value>预设：</value>
+  </data>
+  <data name="TuneLabel" xml:space="preserve">
+    <value>微调：</value>
+  </data>
+  <data name="Profile_baseline" xml:space="preserve">
+    <value>基本</value>
+  </data>
+  <data name="Profile_main" xml:space="preserve">
+    <value>主要</value>
+  </data>
+  <data name="Profile_high" xml:space="preserve">
+    <value>高</value>
+  </data>
+  <data name="Preset_UltraFast" xml:space="preserve">
+    <value>极快</value>
+  </data>
+  <data name="Preset_SuperFast" xml:space="preserve">
+    <value>超快</value>
+  </data>
+  <data name="Preset_VeryFast" xml:space="preserve">
+    <value>很快</value>
+  </data>
+  <data name="Preset_Faster" xml:space="preserve">
+    <value>较快</value>
+  </data>
+  <data name="Preset_Fast" xml:space="preserve">
+    <value>快速</value>
+  </data>
+  
+  <data name="Preset_Slow" xml:space="preserve">
+    <value>缓慢</value>
+  </data>
+  <data name="Preset_Slower" xml:space="preserve">
+    <value>较慢</value>
+  </data>
+  <data name="Preset_VerySlow" xml:space="preserve">
+    <value>很慢</value>
+  </data>
+  <data name="Preset_Placebo" xml:space="preserve">
+    <value>最慢</value>
+  </data>
+  <data name="Tune_film" xml:space="preserve">
+    <value>电影</value>
+  </data>
+  <data name="Tune_animation" xml:space="preserve">
+    <value>动画</value>
+  </data>
+  <data name="Tune_grain" xml:space="preserve">
+    <value>胶片颗粒</value>
+  </data>
+  <data name="Tune_stillimage" xml:space="preserve">
+    <value>静止图像</value>
+  </data>
+  <data name="Tune_psnr" xml:space="preserve">
+    <value>PSNR</value>
+  </data>
+  <data name="Tune_ssim" xml:space="preserve">
+    <value>SSIM</value>
+  </data>
+  <data name="Tune_fastdecode" xml:space="preserve">
+    <value>快速解码</value>
+  </data>
+  <data name="Tune_zerolatency" xml:space="preserve">
+    <value>零延迟</value>
+  </data>
+  <data name="FpsFormat" xml:space="preserve">
+    <value>{0:0.###} FPS</value>
+  </data>
+  <data name="CfrSameAsSourceToolTip" xml:space="preserve">
+    <value>使用源标题中列出的帧率作为固定帧率。</value>
+  </data>
+  <data name="CfrToolTip" xml:space="preserve">
+    <value>使用固定帧率。</value>
+  </data>
+  <data name="VfrSameAsSourceToolTip" xml:space="preserve">
+    <value>允许可变帧率。若源文件为可变帧率，此设定将保留原帧率。请注意部分播放器不支持可变帧率。</value>
+  </data>
+  <data name="VfrPeakFramerateToolTip" xml:space="preserve">
+    <value>允许可变帧率并指定帧率最大值。若源文件为动态帧率，此设定将保留原帧率。请注意部分播放器不支持可变帧率。</value>
+  </data>
+  <data name="VfrChoice" xml:space="preserve">
+    <value>可变帧率</value>
+  </data>
+  <data name="VfrPeakChoice" xml:space="preserve">
+    <value>最高帧率 (VFR)</value>
+  </data>
+  <data name="HighQuality" xml:space="preserve">
+    <value>高质量</value>
+  </data>
+  <data name="LowQuality" xml:space="preserve">
+    <value>低质量</value>
+  </data>
+  <data name="SameAsSource" xml:space="preserve">
+    <value>与源文件相同</value>
+  </data>
+  <data name="AddAudioEncodingButton" xml:space="preserve">
+    <value>添加音频编码</value>
+  </data>
+  <data name="NoTracksPlaceholder" xml:space="preserve">
+    <value>(无轨道)</value>
+  </data>
+  <data name="TargetStream" xml:space="preserve">
+    <value>目标流</value>
+  </data>
+  <data name="MixdownLabel" xml:space="preserve">
+    <value>混音：</value>
+  </data>
+  <data name="SampleRateLabel" xml:space="preserve">
+    <value>采样率：</value>
+  </data>
+  <data name="BitrateLabel" xml:space="preserve">
+    <value>比特率：</value>
+  </data>
+  <data name="CompressionLabel" xml:space="preserve">
+    <value>压缩率：</value>
+  </data>
+  <data name="GainLabel" xml:space="preserve">
+    <value>增益(dB)：</value>
+  </data>
+  <data name="DrcLabel" xml:space="preserve">
+    <value>DRC：</value>
+  </data>
+  <data name="NameLabel" xml:space="preserve">
+    <value>名称：</value>
+  </data>
+  <data name="AscendingQualityToolTip" xml:space="preserve">
+    <value>值越高质量越好。</value>
+  </data>
+  <data name="DescendingQualityToolTip" xml:space="preserve">
+    <value>值越低质量越好。</value>
+  </data>
+  <data name="AudioQualityToolTip" xml:space="preserve">
+    <value>目标音频质量。 {0} 有效值范围为 {1} 至 {2}。</value>
+  </data>
+  <data name="AscendingCompressionToolTip" xml:space="preserve">
+    <value>值越高表示压缩率越高：质量更高/体积更小，但编码时间更长。</value>
+  </data>
+  <data name="DescendingCompressionToolTip" xml:space="preserve">
+    <value>值越低表示压缩率越高：质量更高/体积更小，但编码时间更长。</value>
+  </data>
+  <data name="AudioCompressionToolTip" xml:space="preserve">
+    <value>要应用的压缩率。 {0} 有效值范围为 {1} 至 {2}。</value>
+  </data>
+  <data name="AudioEncoder_vorbis" xml:space="preserve">
+    <value>Vorbis</value>
+  </data>
+  <data name="Mixdown_5point1" xml:space="preserve">
+    <value>5.1 声道</value>
+  </data>
+  <data name="Mixdown_5_2_lfe" xml:space="preserve">
+    <value>7.1 (5F/2R/LFE)</value>
+  </data>
+  <data name="Mixdown_dpl1" xml:space="preserve">
+    <value>杜比环绕声</value>
+  </data>
+  <data name="Mixdown_dpl2" xml:space="preserve">
+    <value>Dolby Pro Logic II</value>
+  </data>
+  <data name="Mixdown_left_only" xml:space="preserve">
+    <value>单声道(仅左声道)</value>
+  </data>
+  <data name="Mixdown_mono" xml:space="preserve">
+    <value>单声道</value>
+  </data>
+  <data name="Mixdown_right_only" xml:space="preserve">
+    <value>单声道(仅右声道)</value>
+  </data>
+  <data name="Mixdown_stereo" xml:space="preserve">
+    <value>立体声</value>
+  </data>
+  <data name="Bitrate" xml:space="preserve">
+    <value>比特率</value>
+  </data>
+  <data name="DefaultFormat" xml:space="preserve">
+    <value>{0} (默认)</value>
+  </data>
+  <data name="LevelToolTip" xml:space="preserve">
+    <value>设置并确保符合指定的编码器级别。
+
+覆盖所有其他设置。</value>
+  </data>
+  <data name="Profile_high444" xml:space="preserve">
+    <value>高度 4:4:4 预测</value>
+  </data>
+  <data name="VideoCodecLabel" xml:space="preserve">
+    <value>视频编解码器：</value>
+  </data>
+  <data name="Video" xml:space="preserve">
+    <value>视频</value>
+  </data>
+  <data name="LevelLabel" xml:space="preserve">
+    <value>级别：</value>
+  </data>
+  <data name="MoreSettingsLabel" xml:space="preserve">
+    <value>更多设置：</value>
+  </data>
+  <data name="Track" xml:space="preserve">
+    <value>轨道</value>
+  </data>
+  <data name="Source" xml:space="preserve">
+    <value>源文件</value>
+  </data>
+  <data name="Encoder" xml:space="preserve">
+    <value>编码器</value>
+  </data>
+  <data name="ChannelLayout" xml:space="preserve">
+    <value>频道布局</value>
+  </data>
+  <data name="SampleRate" xml:space="preserve">
+    <value>采样率：</value>
+  </data>
+  <data name="Modifiers" xml:space="preserve">
+    <value>修改器</value>
+  </data>
+  <data name="RemoveAudioEncodingToolTip" xml:space="preserve">
+    <value>移除音频编码</value>
+  </data>
+  <data name="AutoPassthroughFallbackLabel" xml:space="preserve">
+    <value>回退：</value>
+  </data>
+  <data name="AutoPassthroughFallbackToolTip" xml:space="preserve">
+    <value>直通模式并非对所有音频编解码器有效。如音轨不能直通，此参数将指定编码器回退模式。</value>
+  </data>
+  <data name="EncoderSettings" xml:space="preserve">
+    <value>编码器设置</value>
+  </data>
+  <data name="ScaleMethod_Lanczos" xml:space="preserve">
+    <value>Lanczos</value>
+  </data>
+  <data name="ScaleMethod_BicubicOpenCL" xml:space="preserve">
+    <value>Bicubic (OpenCL)</value>
+  </data>
+  <data name="QsvPreset_Speed" xml:space="preserve">
+    <value>速度</value>
+  </data>
+  <data name="QsvPreset_Balanced" xml:space="preserve">
+    <value>均衡</value>
+  </data>
+  <data name="QsvPreset_Quality" xml:space="preserve">
+    <value>品质</value>
+  </data>
+  <data name="PresetToolTip" xml:space="preserve">
+    <value>更改选项以权衡压缩率和编码速度。</value>
+  </data>
+  <data name="AudioEncoder_Passthrough" xml:space="preserve">
+    <value>直通</value>
+  </data>
+  <data name="Passthrough_auto" xml:space="preserve">
+    <value>自动</value>
+  </data>
+  <data name="PassthroughScopeToolTip" xml:space="preserve">
+    <value>指定直通模式应用于哪些编解码器。</value>
+  </data>
+  <data name="FlipHorizontalCheckBox" xml:space="preserve">
+    <value>水平翻转</value>
+  </data>
+  <data name="FlipVerticalCheckBox" xml:space="preserve">
+    <value>垂直翻转</value>
+  </data>
+  <data name="Rotation_Clockwise90" xml:space="preserve">
+    <value>顺时针旋转 90 °</value>
+  </data>
+  <data name="Rotation_Counterclockwise90" xml:space="preserve">
+    <value>逆时针旋转 90 °</value>
+  </data>
+  <data name="Rotation_180" xml:space="preserve">
+    <value>180°</value>
+  </data>
+  <data name="RotationToolTip" xml:space="preserve">
+    <value>旋转图像。在调整尺寸和裁剪后生效。</value>
+  </data>
+  <data name="FlipHorizontalToolTip" xml:space="preserve">
+    <value>水平翻转图像。在所有旋转前生效。</value>
+  </data>
+  <data name="FlipVerticalToolTip" xml:space="preserve">
+    <value>垂直翻转图像。在所有旋转前生效。</value>
+  </data>
+  <data name="PassthroughIfPossibleCheckBox" xml:space="preserve">
+    <value>若可能则采用直通</value>
+  </data>
+  <data name="PassthroughIfPossibleToolTip" xml:space="preserve">
+    <value>如果输入的音轨匹配编解码器，它将不被编码直接复制。</value>
+  </data>
+  <data name="RotationLabel" xml:space="preserve">
+    <value>旋转：</value>
+  </data>
+  <data name="ClosePresetsListToolTip" xml:space="preserve">
+    <value>关闭预设列表</value>
+  </data>
+  <data name="OpenPresetsListToolTip" xml:space="preserve">
+    <value>打开预设列表</value>
+  </data>
+  <data name="DefaultChapterName" xml:space="preserve">
+    <value>章节{0}</value>
+    <comment>What a chapter will be named when not given a custom name. {0} is the chapter number.</comment>
+  </data>
+  <data name="PassthroughSettingsLabel" xml:space="preserve">
+    <value>直通设置</value>
+  </data>
+  <data name="PassthroughMaskLabel" xml:space="preserve">
+    <value>允许直通：</value>
+  </data>
+  <data name="InterlaceDetectionLabel" xml:space="preserve">
+    <value>交错检测：</value>
+  </data>
+  <data name="ModeLabel" xml:space="preserve">
+    <value>模式：</value>
+    <comment>Label for the sizing or padding mode.</comment>
+  </data>
+  <data name="AnamorphicCheckbox" xml:space="preserve">
+    <value>使用形变</value>
+  </data>
+  <data name="SizingModeManual" xml:space="preserve">
+    <value>手动</value>
+    <comment>Choice for the user to enter all sizing information manually.</comment>
+  </data>
+  <data name="UpscaleMaxFormat" xml:space="preserve">
+    <value>最大缩放 {0}x</value>
+    <comment>Label for scaling option to allow upscaling, but only to a particular multiple of the source resolution. {0} is the multiple, e.g. 2, 3 or 4</comment>
+  </data>
+  <data name="ScalingMode_DownscaleOnly" xml:space="preserve">
+    <value>仅缩小</value>
+  </data>
+  <data name="ScalingMode_Fill" xml:space="preserve">
+    <value>缩放至目标大小</value>
+  </data>
+  <data name="ScalingModeLabel" xml:space="preserve">
+    <value>缩放模式：</value>
+  </data>
+  <data name="PaddingMode_Fill" xml:space="preserve">
+    <value>填充</value>
+  </data>
+  <data name="PaddingMode_Width" xml:space="preserve">
+    <value>宽度</value>
+  </data>
+  <data name="PaddingMode_Height" xml:space="preserve">
+    <value>高度</value>
+  </data>
+  <data name="TargetWidthLabel" xml:space="preserve">
+    <value>目标宽度：</value>
+  </data>
+  <data name="TargetHeightLabel" xml:space="preserve">
+    <value>目标高度：</value>
+  </data>
+  <data name="PadColorLabel" xml:space="preserve">
+    <value>颜色：</value>
+  </data>
+  <data name="AnamorphicToolTip" xml:space="preserve">
+    <value>当使用形变并允许非正方形像素时可高效存储，但并非所有播放器都支持这种模式。</value>
+  </data>
+  <data name="ResolutionLabel" xml:space="preserve">
+    <value>分辨率：</value>
+    <comment>Label for a video resolution in pixels.</comment>
+  </data>
+  <data name="CustomFilterToolTipFormatPart" xml:space="preserve">
+    <value>格式： key1=value1:key2=value2:...</value>
+    <comment>The "format" portion of the custom filter tooltip. When translating, keep the = and : the same and only replace "key1", "value2", etc.</comment>
+  </data>
+  <data name="CustomFilterToolTipKeysLabel" xml:space="preserve">
+    <value>关键字：</value>
+    <comment>The label for the "keys" portion of the custom filter tooltip.</comment>
+  </data>
+  <data name="PaddingLabel" xml:space="preserve">
+    <value>填充</value>
+  </data>
+  <data name="AlignAVStartCheckBox" xml:space="preserve">
+    <value>对齐音视频起点</value>
+  </data>
+  <data name="AlignAVStartCheckBoxToolTip" xml:space="preserve">
+    <value>以加入空白帧或减少帧的方式对齐所有音频和视频流起始时间戳。可以在不允许MP4列表编辑的破播放器上加强音视频同步。</value>
+  </data>
+  <data name="TabHeader_Container" xml:space="preserve">
+    <value>容器</value>
+  </data>
+  <data name="WindowTitle" xml:space="preserve">
+    <value>编码预设：{0}</value>
+    <comment>Label for the encoding settings window.</comment>
+  </data>
+  <data name="AudioEncoder_none" xml:space="preserve">
+    <value>无</value>
+    <comment>Label for the choice to use no audio encoder. Used in fallback selection.</comment>
+  </data>
+  <data name="SizingModeToolTip" xml:space="preserve">
+    <value>自动选项将根据现有条件选择尺寸。手动选项将允许用户输入特定尺寸和像素宽高比。</value>
+  </data>
+  <data name="SharpenLabel" xml:space="preserve">
+    <value>锐化</value>
+  </data>
+  <data name="DeblockToolTip" xml:space="preserve">
+    <value>去块能减少因低质量视频压缩造成的块状瑕疵。</value>
+  </data>
+  
+  <data name="DenoiseToolTip" xml:space="preserve">
+    <value>降噪减少或去除噪点和颗粒的出现。可以提高压缩质量并在更小的文件尺寸基础上获得更高品质的视频。 
+过强的降噪设置将因丧失细节而损害画面质量。
+         
+NLMeans 是一种高质量的慢速降噪滤镜。在质量比速度需求更大时选用。
+         
+HQDN3D 是一种自适应低通滤镜，比 NLMeans速度快但在保留细节方面效果差些。</value>
+  </data>
+  <data name="DetelecineToolTip" xml:space="preserve">
+    <value>此滤镜移除因胶卷过带造成的梳状瑕疵。
+
+胶卷过带是指将帧率 24fps 的电影胶卷转换成帧率 30fps 的 NTSC 视频的过程。</value>
+  </data>
+  <data name="SharpenToolTip" xml:space="preserve">
+    <value>锐化提高细节的表现，尤其是边缘。过强的锐化设置可能会造成振荡效应和噪点强化从而损害画面质量，还会降低压缩效率。
+
+Unsharp 是一种通用的非锐化掩蔽滤镜。它以模糊图像再计算模糊图像与原始图像差异的方式进行锐化。
+
+Lapsharp 利用卷积核来近似拉普拉斯边缘滤镜进行锐化，有时比非锐化掩蔽的结果质量更好。</value>
+  </data>
+  <data name="PresetFolder_Custom" xml:space="preserve">
+    <value>自定义</value>
+  </data>
+  <data name="PresetFolder_BuiltIn" xml:space="preserve">
+    <value>内置</value>
+  </data>
+  <data name="PresetFolderCreateSubfolderMenuItem" xml:space="preserve">
+    <value>创建子文件夹</value>
+  </data>
+  <data name="PrestFolderRenameFolderMenuItem" xml:space="preserve">
+    <value>重命名文件夹</value>
+  </data>
+  <data name="PresetFolderRemoveFolderMenuItem" xml:space="preserve">
+    <value>移除文件夹</value>
+  </data>
+  <data name="DefaultPresetFolderName" xml:space="preserve">
+    <value>新文件夹</value>
+  </data>
+  <data name="ChooseNameSubfolder" xml:space="preserve">
+    <value>为子文件夹命名</value>
+  </data>
+  <data name="ChooseNewFolderName" xml:space="preserve">
+    <value>为文件夹重新命名</value>
+  </data>
+  <data name="NVEncPreset_ll" xml:space="preserve">
+    <value>低延迟</value>
+  </data>
+  <data name="NVEncPreset_hq" xml:space="preserve">
+    <value>高质量</value>
+  </data>
+  <data name="NVEncPreset_hp" xml:space="preserve">
+    <value>高性能</value>
+  </data>
+  <data name="Bottom" xml:space="preserve">
+    <value>底部</value>
+  </data>
+  <data name="Left" xml:space="preserve">
+    <value>左侧</value>
+  </data>
+  <data name="Right" xml:space="preserve">
+    <value>右侧</value>
+  </data>
+  <data name="Top" xml:space="preserve">
+    <value>顶部</value>
+  </data>
+  <data name="PixelAspectRatioNumeratorAutomationName" xml:space="preserve">
+    <value>像素长宽比分子</value>
+    <comment>Name for the pixel aspect ratio numerator box for screen readers</comment>
+  </data>
+  <data name="PixelAspectRatioDenominatorAutomationName" xml:space="preserve">
+    <value>像素长宽比分母</value>
+    <comment>Name for the pixel aspect ratio denominator box for screen readers</comment>
+  </data>
+  <data name="ApplyToQueueButton" xml:space="preserve">
+    <value>应用到队列</value>
+  </data>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  <data name="Passthrough_aac" xml:space="preserve">
+    <value>AAC</value>
+  </data>
+  <data name="Passthrough_ac3" xml:space="preserve">
+    <value>AC3</value>
+  </data>
+  <data name="Passthrough_dts" xml:space="preserve">
+    <value>DTS</value>
+  </data>
+  <data name="Passthrough_dtshd" xml:space="preserve">
+    <value>DTS-HD</value>
+  </data>
+  <data name="Passthrough_eac3" xml:space="preserve">
+    <value>E-AC3</value>
+  </data>
+  <data name="Passthrough_flac" xml:space="preserve">
+    <value>FLAC</value>
+  </data>
+  <data name="Passthrough_mp3" xml:space="preserve">
+    <value>MP3</value>
+  </data>
+  <data name="Passthrough_truehd" xml:space="preserve">
+    <value>TrueHD</value>
+  </data>
+  
+  
+</root>

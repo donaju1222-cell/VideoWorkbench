@@ -1,0 +1,84 @@
+{
+  "upstream": "1ea56a2c34c7de6b4dafd93285884b2a593d4922",
+  "modified_sources": "vendor/VidCoder",
+  "changes": [
+    {
+      "file": "Directory.Build.targets",
+      "change": "added",
+      "upstream_sha256": null,
+      "modified_sha256": "d658becfe56ce980066663c8cbaf24d47af2c473594ac11b0ea0ed30a6beeb82"
+    },
+    {
+      "file": "VidCoder/App.xaml.cs",
+      "change": "modified",
+      "upstream_sha256": "b4a7f450e0f3ada2acaa84e3f0dff5c9ad444207c369613dfd7f16d413d3deeb",
+      "modified_sha256": "dcd84dcdfe1d418d9ebb2e4d2c74ddb442886741bed6c8d4ce8d9d1d978a50f0"
+    },
+    {
+      "file": "VidCoder/Automation/AutomationHost.cs",
+      "change": "modified",
+      "upstream_sha256": "37e4e401cedc4c82b9dceaa869e1a5e5d410e21cb03bf5dabf42c1710dfa1e7b",
+      "modified_sha256": "68a57a6db58065b76bc73a76f2b6b6c492e0d15d08d642a5322e958aec4702d3"
+    },
+    {
+      "file": "VidCoder/Automation/LabBridge.cs",
+      "change": "added",
+      "upstream_sha256": null,
+      "modified_sha256": "b3cc27d14bae4baadd7d48a28725cad0d2d37e5e77de3127cfe468029d7f0d4c"
+    },
+    {
+      "file": "VidCoder/Automation/VidCoderAutomation.cs",
+      "change": "modified",
+      "upstream_sha256": "96c4ddb71ce1aae19a7929f46bded4afb1d9269a32198861ed937c0f050c0f90",
+      "modified_sha256": "6493d8f17993ad9d70fc962ae4e012785c86ccd6a8c8b909e9fe18035b8c41cd"
+    },
+    {
+      "file": "VidCoder/Services/MessageBoxService.cs",
+      "change": "modified",
+      "upstream_sha256": "c4a10b7c67429a29fbe3730495ca1a9354cdd78eb923a85e8e9c4e8134ed6f41",
+      "modified_sha256": "4972f0ca77f3a23420b34ef0c8f16692515a4aa84f29357cc2d170d4399fe9b7"
+    },
+    {
+      "file": "VidCoder/Services/ProcessingService.cs",
+      "change": "modified",
+      "upstream_sha256": "53ee5cef9a6309c76d0c2976aa9dbb7da4a697328649e1ac019adcf293e31d80",
+      "modified_sha256": "f69b06f52b4eee6feba0576c695aadcd1ab095ab184b7db79afe3d8d4ff58168"
+    },
+    {
+      "file": "VidCoder/Services/QueueAdderService.cs",
+      "change": "modified",
+      "upstream_sha256": "154e0527662851696e7648468eb87ca43bd9b6ba22293d2bd2b218c1c1dbce72",
+      "modified_sha256": "256c5456ef2095cf8767ecc7458d23edaa5190896a57596f5bb5d33f074014d0"
+    },
+    {
+      "file": "VidCoder/Services/Windows/WindowManager.cs",
+      "change": "modified",
+      "upstream_sha256": "d27925d42ca78fc5c7a0f75da9641e470948caa384945c6f48f5ac9196d7f1c7",
+      "modified_sha256": "2bd23e8a884d4a011f94c02576e409b33d51598551f51162fd1f745eb9a3129d"
+    },
+    {
+      "file": "VidCoderCLI/Program.cs",
+      "change": "modified",
+      "upstream_sha256": "2957160085883d5b95afb0c608f0765c3b3420417ba66319ca65d48340e1f764",
+      "modified_sha256": "9a0f8bc33ad3dccb0ef41207a442394820c1146deebd16cb1c53010c59f0db65"
+    },
+    {
+      "file": "VidCoderCommon/Services/AutomationClient.cs",
+      "change": "modified",
+      "upstream_sha256": "e1d760d29689a9373240982caf8176f3702e69cd7120053eba02747fcf55faba",
+      "modified_sha256": "7c03b7de3629d404492b5e90e86bfa637584816cd2b9ca93c714b9f09993132b"
+    },
+    {
+      "file": "VidCoderCommon/Services/IVidCoderAutomation.cs",
+      "change": "modified",
+      "upstream_sha256": "6ca15a61baf1f6142b70c490ed2d90ec80698dcf919b0fc2b433ec5a4ee5da29",
+      "modified_sha256": "75b4bcaf598f9e58f5a0c9f350734f9d01bfea36f35a272dc1337bb0f5892dff"
+    },
+    {
+      "file": "VidCoderCommon/Utilities/CommonUtilities.cs",
+      "change": "modified",
+      "upstream_sha256": "191922193731a5d772b88d96667d2dd0c9e4f9a2c5088739a8a73e4c73dbef3e",
+      "modified_sha256": "a845ecd8da12213c84aa5eecd659a3bb686b17f7b1f1500713685a2dab5121ab"
+    }
+  ]
+}

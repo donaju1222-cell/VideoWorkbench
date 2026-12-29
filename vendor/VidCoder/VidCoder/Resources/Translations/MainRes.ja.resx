@@ -1,0 +1,756 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string"/>
+              <xsd:attribute name="type" type="xsd:string"/>
+              <xsd:attribute name="mimetype" type="xsd:string"/>
+              <xsd:attribute ref="xml:space"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string"/>
+              <xsd:attribute name="name" type="xsd:string"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
+              <xsd:attribute ref="xml:space"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required"/>
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="TitleLabel" xml:space="preserve">
+    <value>タイトル:</value>
+  </data>
+  <data name="AddToQueueLabel" xml:space="preserve">
+    <value>キューへ追加</value>
+  </data>
+  <data name="AddMultipleTitlesToQueueLabel" xml:space="preserve">
+    <value>キューに複数のタイトルを追加</value>
+  </data>
+  <data name="OpenVideoFile" xml:space="preserve">
+    <value>動画ファイルを開く</value>
+  </data>
+  <data name="OpenDiscFolder" xml:space="preserve">
+    <value>DVD/ブルーレイのフォルダーを開く</value>
+  </data>
+  <data name="EnqueueMultipleFiles" xml:space="preserve">
+    <value>複数のファイルをキューに入れる</value>
+  </data>
+  <data name="ToolsMenu" xml:space="preserve">
+    <value>ツール</value>
+  </data>
+  <data name="ImportPreset" xml:space="preserve">
+    <value>プリセットのインポート</value>
+  </data>
+  <data name="ExportPreset" xml:space="preserve">
+    <value>プリセットをエクスポート</value>
+  </data>
+  <data name="Play" xml:space="preserve">
+    <value>再生</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>編集</value>
+  </data>
+  <data name="OpenContainingFolder" xml:space="preserve">
+    <value>フォルダーを開く</value>
+  </data>
+  <data name="ClearCompleted" xml:space="preserve">
+    <value>クリア完了</value>
+  </data>
+  <data name="WindowsMenu" xml:space="preserve">
+    <value>ウィンドウ</value>
+    <comment>The label for the "Windows" menu that lists all the windows that can be opened (encoding, preview, log, etc)</comment>
+  </data>
+  <data name="EncodingSettingsMenuItem" xml:space="preserve">
+    <value>エンコード設定</value>
+  </data>
+  <data name="PreviewMenuItem" xml:space="preserve">
+    <value>プレビュー</value>
+  </data>
+  <data name="LogMenuItem" xml:space="preserve">
+    <value>ログ</value>
+  </data>
+  <data name="HelpMenu" xml:space="preserve">
+    <value>ヘルプ</value>
+  </data>
+  <data name="VidCoderHomepageMenuItem" xml:space="preserve">
+    <value>VidCoder ホームページ</value>
+  </data>
+  <data name="ReportABugMenuItem" xml:space="preserve">
+    <value>バグを報告</value>
+  </data>
+  <data name="AboutVidCoderMenuItem" xml:space="preserve">
+    <value>VidCoderについて</value>
+  </data>
+  <data name="Recent" xml:space="preserve">
+    <value>最近利用したソース</value>
+  </data>
+  <data name="DragFilesHereLabel" xml:space="preserve">
+    <value>(ここにビデオファイルかフォルダーをドラッグします)</value>
+  </data>
+  <data name="ScanErrorLabel" xml:space="preserve">
+    <value>スキャン中にエラーが発生しました。</value>
+  </data>
+  <data name="ChapterMarkersLabel" xml:space="preserve">
+    <value>チャプターマーカー:</value>
+  </data>
+  <data name="EditButton" xml:space="preserve">
+    <value>編集...</value>
+  </data>
+  <data name="DestinationLabel" xml:space="preserve">
+    <value>出力先:</value>
+  </data>
+  <data name="DestinationToolTip" xml:space="preserve">
+    <value>クリックして出力先を編集します</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>停止</value>
+  </data>
+  <data name="Pause" xml:space="preserve">
+    <value>一時停止</value>
+  </data>
+  <data name="MoveToTopMenuItem" xml:space="preserve">
+    <value>最上部に移動</value>
+  </data>
+  <data name="MoveToBottomMenuItem" xml:space="preserve">
+    <value>最下部に移動</value>
+  </data>
+  <data name="CustomizeColumnsMenuItem" xml:space="preserve">
+    <value>列のカスタマイズ...</value>
+  </data>
+  <data name="CurrentFpsLabel" xml:space="preserve">
+    <value>現在の FPS:</value>
+  </data>
+  <data name="AverageFpsLabel" xml:space="preserve">
+    <value>平均 FPS:</value>
+  </data>
+  <data name="PickDiscFolderHelpText" xml:space="preserve">
+    <value>DVD または blu-ray フォルダーを選択します。</value>
+  </data>
+  <data name="EncodesInProgressExitWarning" xml:space="preserve">
+    <value>エンコード中です。終了してもよろしいですか？</value>
+  </data>
+  <data name="EncodesInProgressExitWarningTitle" xml:space="preserve">
+    <value>エンコード中</value>
+  </data>
+  <data name="NoneParen" xml:space="preserve">
+    <value>(なし)</value>
+  </data>
+  <data name="SaveChangesPresetMessage" xml:space="preserve">
+    <value>プリセットの変更を保存しますか？</value>
+  </data>
+  <data name="SaveChangesPresetTitle" xml:space="preserve">
+    <value>現在のプリセットを保存しますか？</value>
+  </data>
+  <data name="DiscNotInDriveError" xml:space="preserve">
+    <value>読み込みに失敗しました。ディスクがドライブに入っているか確認して下さい。</value>
+  </data>
+  <data name="PresetNameRestoredFromQueue" xml:space="preserve">
+    <value>キューから復元</value>
+  </data>
+  <data name="PresetNameRestoredFromCompleted" xml:space="preserve">
+    <value>完了したジョブから復元しました</value>
+  </data>
+  <data name="DestinationColumnHeader" xml:space="preserve">
+    <value>出力先:</value>
+  </data>
+  <data name="StatusColumnHeader" xml:space="preserve">
+    <value>状態：</value>
+  </data>
+  <data name="ElapsedTimeColumnHeader" xml:space="preserve">
+    <value>経過時間</value>
+  </data>
+  <data name="PlayingVideoMessage" xml:space="preserve">
+    <value>ビデオを再生...</value>
+  </data>
+  <data name="FileDoesNotExist" xml:space="preserve">
+    <value>{0} は存在しません。</value>
+  </data>
+  <data name="AngleLabel" xml:space="preserve">
+    <value>アングル:</value>
+  </data>
+  <data name="ChaptersSummary" xml:space="preserve">
+    <value>{0} の</value>
+  </data>
+  <data name="Queued" xml:space="preserve">
+    <value>キュー</value>
+  </data>
+  <data name="QueuedWithTotal" xml:space="preserve">
+    <value>キュー({0})</value>
+  </data>
+  <data name="CompletedWithTotal" xml:space="preserve">
+    <value>完了({0})</value>
+  </data>
+  <data name="StoppedEncoding" xml:space="preserve">
+    <value>エンコードを停止します。</value>
+  </data>
+  <data name="DeleteSourceFilesConfirmationMessage" xml:space="preserve">
+    <value>本当に{1}のソースファイル・フォルダを{0}しますか？</value>
+    <comment>{0} is the verb, can be "recycle" or "delete"
+{1} is the number of files that will be removed</comment>
+  </data>
+  <data name="DeleteSourceFilesConfirmationTitle" xml:space="preserve">
+    <value>削除の確認</value>
+  </data>
+  <data name="QueueMultipleScanErrorTitle" xml:space="preserve">
+    <value>ビデオ ファイルのスキャン中にエラー</value>
+  </data>
+  <data name="StartedEncoding" xml:space="preserve">
+    <value>エンコード開始</value>
+  </data>
+  <data name="DirectoryCreateErrorMessage" xml:space="preserve">
+    <value>出力フォルダを作成できませんでした。エラーの詳細：{0}</value>
+  </data>
+  <data name="EncodeCompleted" xml:space="preserve">
+    <value>エンコード完了</value>
+  </data>
+  <data name="EncodeCompleteBalloonTitle" xml:space="preserve">
+    <value>エンコード完了</value>
+  </data>
+  <data name="EncodeCompleteBalloonMessage" xml:space="preserve">
+    <value>キュー内のすべてのエンコードが完了しました</value>
+  </data>
+  <data name="OutputPathNotValidMessage" xml:space="preserve">
+    <value>出力先が無効です</value>
+  </data>
+  <data name="OutputPathNotValidTitle" xml:space="preserve">
+    <value>パスが無効です</value>
+  </data>
+  <data name="Encode" xml:space="preserve">
+    <value>エンコード</value>
+  </data>
+  <data name="Resume" xml:space="preserve">
+    <value>再開</value>
+  </data>
+  <data name="EtaLabel" xml:space="preserve">
+    <value>所要時間：</value>
+  </data>
+  <data name="WhenDoneLabel" xml:space="preserve">
+    <value>終了時の処理：</value>
+  </data>
+  <data name="SourceOption_VideoFile" xml:space="preserve">
+    <value>動画ファイル...</value>
+  </data>
+  <data name="SourceOption_DiscFolder" xml:space="preserve">
+    <value>DVD/ブルーレイのフォルダー...</value>
+  </data>
+  <data name="NewVersionDownloadStartedStatus" xml:space="preserve">
+    <value>バージョン {0} が利用可能です。アップデートのダウンロードが開始されました。</value>
+  </data>
+  <data name="UpdateNotAppliedError" xml:space="preserve">
+    <value>この更新プログラムは適用されませんでした。キャンセルていない場合は、手動インストールを試してください。</value>
+  </data>
+  <data name="CouldNotLoadPresetMessage" xml:space="preserve">
+    <value>プリセットをロードできませんでした：</value>
+  </data>
+  <data name="CouldNotSavePresetMessage" xml:space="preserve">
+    <value>プリセット '{0}' 保存できませんでした: {1} {2}</value>
+  </data>
+  <data name="CouldNotCopyTextError" xml:space="preserve">
+    <value>テキストをコピーできません</value>
+  </data>
+  <data name="LaunchUrlError" xml:space="preserve">
+    <value>URL の起動エラー: {0}</value>
+  </data>
+  <data name="PresetImportErrorMessage" xml:space="preserve">
+    <value>プリセットをインポートできませんでした。詳細についてはログを確認してください。</value>
+  </data>
+  <data name="ImportErrorTitle" xml:space="preserve">
+    <value>インポートエラー</value>
+  </data>
+  <data name="PresetImportSuccessMessage" xml:space="preserve">
+    <value>正常にインポートされたプリセット：{0}</value>
+  </data>
+  <data name="PresetExportSuccessMessage" xml:space="preserve">
+    <value>プリセットは{0}へ正常にエクスポートされました</value>
+  </data>
+  <data name="ExportPresetFilePickerText" xml:space="preserve">
+    <value>プリセットをエクスポート</value>
+  </data>
+  <data name="SaveChangesPickerMessage" xml:space="preserve">
+    <value>ピッカーの変更を保存しますか？</value>
+  </data>
+  <data name="SaveChangesPickerTitle" xml:space="preserve">
+    <value>現在のピッカーを保存しますか？</value>
+  </data>
+  <data name="RevertConfirmMessage" xml:space="preserve">
+    <value>未保存のすべての変更を元に戻しますか？</value>
+  </data>
+  <data name="RevertConfirmTitle" xml:space="preserve">
+    <value>元に戻す</value>
+  </data>
+  <data name="RemoveConfirmMessage" xml:space="preserve">
+    <value>削除してもよろしいですか？</value>
+  </data>
+  <data name="RemoveConfirmTitle" xml:space="preserve">
+    <value>削除</value>
+  </data>
+  <data name="OutputDirectoryPickerText" xml:space="preserve">
+    <value>エンコードしたビデオファイルの出力先を選択してください。</value>
+  </data>
+  <data name="LengthPreviewLabel" xml:space="preserve">
+    <value>({0})</value>
+  </data>
+  <data name="ModifiedAffix" xml:space="preserve">
+    <value>（変更されています）</value>
+  </data>
+  <data name="PlayingVideoStatus" xml:space="preserve">
+    <value>ビデオを再生中...</value>
+  </data>
+  <data name="OpeningFolderStatus" xml:space="preserve">
+    <value>フォルダを開く</value>
+  </data>
+  <data name="CloseVideoSourceToolTip" xml:space="preserve">
+    <value>ソースファイルを閉じる</value>
+  </data>
+  <data name="UpdatesMenuItem" xml:space="preserve">
+    <value>アップデート...</value>
+  </data>
+  <data name="CbrAuto" xml:space="preserve">
+    <value>CBR Auto</value>
+  </data>
+  <data name="RangeBarToolTip" xml:space="preserve">
+    <value>左クリックで開始時間をセットし、右クリックで終了時間をセットします</value>
+  </data>
+  <data name="QueueFormat_Chapters" xml:space="preserve">
+    <value>チャンネル {0}</value>
+  </data>
+  <data name="QueueFormat_Frames" xml:space="preserve">
+    <value>Fr {0}-{1}</value>
+  </data>
+  <data name="QueueRangeAll" xml:space="preserve">
+    <value>すべて</value>
+  </data>
+  <data name="CouldNotCopyLogError" xml:space="preserve">
+    <value>ログをコピーできませんでした: {0} {0} {1}</value>
+  </data>
+  <data name="OpenLog" xml:space="preserve">
+    <value>ログを開く</value>
+  </data>
+  <data name="CopyLog" xml:space="preserve">
+    <value>ログのコピー</value>
+  </data>
+  <data name="PresetDiscardConfirmMessage" xml:space="preserve">
+    <value>変更が保存されていません。変更を破棄して他のプリセットを表示してもよろしいですか？</value>
+  </data>
+  <data name="PresetDiscardConfirmTitle" xml:space="preserve">
+    <value>変更を破棄しますか？</value>
+  </data>
+  <data name="RemoveFromQueueToolTip" xml:space="preserve">
+    <value>キューから削除</value>
+  </data>
+  <data name="CouldNotSaveQueueMessage" xml:space="preserve">
+    <value>キューを保存できませんでした: {0} {1}</value>
+  </data>
+  <data name="ExportQueue" xml:space="preserve">
+    <value>キューをエクスポート...</value>
+  </data>
+  <data name="ExportQueueFilePickerText" xml:space="preserve">
+    <value>キューをエクスポート</value>
+  </data>
+  <data name="QueueImportErrorMessage" xml:space="preserve">
+    <value>キューのインポートに失敗しました。詳細についてはログを確認してください。</value>
+  </data>
+  <data name="ImportPresetFilePickerTitle" xml:space="preserve">
+    <value>インポートするプリセットファイルを選択</value>
+  </data>
+  <data name="ImportQueueFilePickerTitle" xml:space="preserve">
+    <value>インポートするキューファイルを選択</value>
+  </data>
+  <data name="ImportQueue" xml:space="preserve">
+    <value>キューをインポート</value>
+  </data>
+  <data name="QueueExportSuccessMessage" xml:space="preserve">
+    <value>キューは{0}へ正常にエクスポートされました</value>
+  </data>
+  <data name="QueueImportSuccessMessage" xml:space="preserve">
+    <value>キューは正常にインポートされました</value>
+  </data>
+  <data name="StopEncodeConfirmationTitle" xml:space="preserve">
+    <value>エンコードを停止しますか？</value>
+  </data>
+  <data name="StopEncodeConfirmationMessage" xml:space="preserve">
+    <value>本当にエンコードを停止しますか？</value>
+  </data>
+  <data name="AutoplayDiscConfirmationMessage" xml:space="preserve">
+    <value>現在のファイルを閉じてディスクを開きますか？</value>
+  </data>
+  <data name="EncodeDetailsMenuItem" xml:space="preserve">
+    <value>エンコードの詳細</value>
+  </data>
+  <data name="RenameDatabaseFileLine2" xml:space="preserve">
+    <value>既存のファイルの名前を変更し、新しいファイルを作成しますか？</value>
+  </data>
+  <data name="RenameDatabaseFileLine1" xml:space="preserve">
+    <value>バージョン {0} データベース ファイルを読み取ることができません。VidCoder {1} によって認識される最高のバージョンは {2}です。</value>
+    <comment>{0} is the version of the incompatible database file. {1} is the current version of VidCoder. {2} is the highest database version that is supported.</comment>
+  </data>
+  <data name="IncompatibleDatabaseFileTitle" xml:space="preserve">
+    <value>対応していないデータベースファイル形式です</value>
+    <comment>Dialog title for a message explaining that the current database file is unsupported.</comment>
+  </data>
+  <data name="PickerMenuItem" xml:space="preserve">
+    <value>ピッカー</value>
+  </data>
+  <data name="CouldNotLoadPickerMessage" xml:space="preserve">
+    <value>ピッカーを読み込めませんでした： </value>
+  </data>
+  <data name="SimilarTitlesToolTip" xml:space="preserve">
+    <value>これと似たような時間のタイトルが {0} 個あります</value>
+    <comment>{0} is the number of titles that have a similar duration.</comment>
+  </data>
+  <data name="UseBackupDatabaseLine" xml:space="preserve">
+    <value>バージョン {0} のバックアップがあります。それを使用しますか？</value>
+    <comment>{0} is the version of the database file you have a backup for.</comment>
+  </data>
+  <data name="VideoPlayError" xml:space="preserve">
+    <value>ビデオの再生でエラーが発生しました。</value>
+  </data>
+  <data name="CustomVideoPlayerError" xml:space="preserve">
+    <value>カスタムのビデオ プレーヤーは、{0} に見つかりませんでした。</value>
+    <comment>{0} is the path to the custom video player.</comment>
+  </data>
+  <data name="EnqueueFolderOfVideoFiles" xml:space="preserve">
+    <value>フォルダのファイルをキューに追加...</value>
+  </data>
+  <data name="QueueMultipleScanErrorMessage" xml:space="preserve">
+    <value>スキャン中にエラーが有ったためキューに追加されませんでした：
+
+{0}</value>
+  </data>
+  <data name="FileSizeColumnHeader" xml:space="preserve">
+    <value>サイズ</value>
+    <comment>Used on the "completed encodes" tab, to label the column that shows the final output file size.</comment>
+  </data>
+  <data name="OpenAppDataFolder" xml:space="preserve">
+    <value>アプリのデータフォルダを開く</value>
+    <comment>Menu choice for opening the application data folder (that holds the VidCoder database file, logs, etc)</comment>
+  </data>
+  <data name="RibbonEncodingGroupLabel" xml:space="preserve">
+    <value>エンコード</value>
+  </data>
+  <data name="RibbonSettingsGroupLabel" xml:space="preserve">
+    <value>設定</value>
+  </data>
+  <data name="GlobalOptionsLabel" xml:space="preserve">
+    <value>全般の設定</value>
+  </data>
+  <data name="EncodingSettingsButton" xml:space="preserve">
+    <value>エンコード設定:{0}</value>
+    <comment>{0} is a placeholder for the name of the encoding preset currently selected.</comment>
+  </data>
+  <data name="EncodingSettingsButtonToolTip" xml:space="preserve">
+    <value>ビデオと音声のコーデック、サイズ、フィルター、形式</value>
+  </data>
+  <data name="OpenSourceRibbonButton" xml:space="preserve">
+    <value>ソースを開く</value>
+  </data>
+  <data name="ImportExportRibbonButton" xml:space="preserve">
+    <value>インポート/エクスポート</value>
+    <comment>Label for ribbon button to import or export presets or queues</comment>
+  </data>
+  <data name="AddedSubtitleFromFile" xml:space="preserve">
+    <value>ファイルから字幕を追加しました {0}</value>
+  </data>
+  <data name="OpenFormat" xml:space="preserve">
+    <value>開く {0}</value>
+    <comment>Format for opening a source. For example: "Open E:\ - THE_INCREDIBLES"</comment>
+  </data>
+  <data name="NoAudioDescription" xml:space="preserve">
+    <value>音声がありません</value>
+  </data>
+  <data name="NoAudioSummary" xml:space="preserve">
+    <value>音声なし</value>
+    <comment>Summary text for when no audio tracks are found on the source</comment>
+  </data>
+  <data name="NoSubtitlesSummary" xml:space="preserve">
+    <value>字幕なし</value>
+    <comment>Summary text for when no subtitle tracks are found on the source and no external subtitles have been added</comment>
+  </data>
+  <data name="DataTooOldRunVidCoderVersion" xml:space="preserve">
+    <value>データが古すぎるためアップグレードできません。VidCoder {0} を一度起動し互換性のあるバージョンにアップグレードし、このバージョンで再試行してください。</value>
+    <comment>This is shown on app start when old data is detected.</comment>
+  </data>
+  <data name="BitrateColumn" xml:space="preserve">
+    <value>ビットレート</value>
+  </data>
+  <data name="SampleRateColumn" xml:space="preserve">
+    <value>サンプリングレート</value>
+  </data>
+  <data name="ClearRecentFilesButtonToolTip" xml:space="preserve">
+    <value>最近使ったファイルをクリア</value>
+  </data>
+  <data name="OpenSourceLabel" xml:space="preserve">
+    <value>開く</value>
+    <comment>Label on top of the different options for opening video source on the startup screen.</comment>
+  </data>
+  <data name="ScanningSourceLabelFormat" xml:space="preserve">
+    <value>スキャン中 {0}…</value>
+    <comment>{0} is the name of the source being scanned.</comment>
+  </data>
+  <data name="RetryFailedItemsMenuItem" xml:space="preserve">
+    <value>失敗したジョブを再試行</value>
+  </data>
+  <data name="StartChapterAutomationName" xml:space="preserve">
+    <value>開始チャプター</value>
+    <comment>Narrator label for the chapter start combo box</comment>
+  </data>
+  <data name="EndChapterAutomationName" xml:space="preserve">
+    <value>終了チャプター</value>
+    <comment>Narrator label for the end chapter combo box</comment>
+  </data>
+  <data name="EditChaptersButtonAutomationName" xml:space="preserve">
+    <value>チャプター編集</value>
+    <comment>Help text for screen readers for the Edit chapters button</comment>
+  </data>
+  <data name="ApplyCurrentEncodingSettings" xml:space="preserve">
+    <value>現在のエンコード設定を適用</value>
+  </data>
+  <data name="OpenSourceFolderOption" xml:space="preserve">
+    <value>ソースフォルダを開く</value>
+    <comment>Menu option to open the folder of the source file in the queue</comment>
+  </data>
+  <data name="WithCurrentJobsFormat" xml:space="preserve">
+    <value>現在のジョブ：{0}</value>
+    <comment>Shown as options for the "When done" combo box for actions that trigger when currently encoding job(s) complete. This string is only used when there are multiple items queued.
+{0} is the encode complete action, ex "Shut down"</comment>
+  </data>
+  <data name="WithQueueFormat" xml:space="preserve">
+    <value>現在のキュー：{0}</value>
+    <comment>Shown as options for the "When done" combo box for actions that trigger on queue completion. This string is only used when there are multiple items queued.
+{0} is the encode complete action, ex "Shut down"</comment>
+  </data>
+  <data name="VideoEncodingOptionsToolTip" xml:space="preserve">
+    <value>ビデオエンコード設定</value>
+  </data>
+  <data name="AudioEncodingOptionsToolTip" xml:space="preserve">
+    <value>音声エンコード設定</value>
+  </data>
+  <data name="RemoveFromQueueMenuItem" xml:space="preserve">
+    <value>キューから削除</value>
+  </data>
+  <data name="ClearSucceededMenuItem" xml:space="preserve">
+    <value>完了済みを削除</value>
+  </data>
+  <data name="ClearFailedMenuItem" xml:space="preserve">
+    <value>失敗を削除</value>
+  </data>
+  <data name="ClearQueueConfirmationMessage" xml:space="preserve">
+    <value>キューからすべての項目を削除しますか？</value>
+  </data>
+  <data name="RemoveAllFomQueueMenuItem" xml:space="preserve">
+    <value>すべてのキューを削除</value>
+  </data>
+  <data name="EncodeCompleteActionAbortedDueToErrorsMessage" xml:space="preserve">
+    <value>エラーが有ったためエンコード完了時の動作は実行されませんでした。</value>
+  </data>
+  <data name="AudioPickerButtonToolTip" xml:space="preserve">
+    <value>オーディオトラックを自動的に選択...</value>
+  </data>
+  <data name="SubtitlePickerButtonToolTip" xml:space="preserve">
+    <value>オーディオトラックを自動的に選択...</value>
+  </data>
+  <data name="AudioSubtitleTrackColumnHeader" xml:space="preserve">
+    <value>トラック</value>
+    <comment>Column header for the audio or subtitle track summary. This is an an auto-generated summary that includes language, format, etc.</comment>
+  </data>
+  <data name="AudioTrackNameAutomationName" xml:space="preserve">
+    <value>オーディオトラック名</value>
+    <comment>Narrator label for the audio track name text box.</comment>
+  </data>
+  <data name="SubtitleNameAutomationName" xml:space="preserve">
+    <value>字幕名</value>
+    <comment>Narrator label for the subtitle name text box.</comment>
+  </data>
+  <data name="CouldNotRecycleFile" xml:space="preserve">
+    <value>ごみ箱にファイルを送信中にエラーが発生しました。</value>
+  </data>
+  <data name="DestinationAutomaticToolTip" xml:space="preserve">
+    <value>保存先は自動的に設定されます。クリックして変更します。</value>
+  </data>
+  <data name="DestinationManualToolTip" xml:space="preserve">
+    <value>保存先は手動で設定されます。クリックすると自動に戻ります。</value>
+  </data>
+  <data name="CompareAgainstOriginal" xml:space="preserve">
+    <value>オリジナルと比較</value>
+  </data>
+  <data name="CompareEncodedLabel" xml:space="preserve">
+    <value>エンコード済み</value>
+    <comment>Label for the encoded video when comparing original vs encoded</comment>
+  </data>
+  <data name="CompareOriginalLabel" xml:space="preserve">
+    <value>オリジナル</value>
+    <comment>Label for the original video when comparing original vs encoded</comment>
+  </data>
+  <data name="CompareWindowHelpText" xml:space="preserve">
+    <value>エンコード版を表示するには、クリックかCtrlキーをホールドします。</value>
+  </data>
+  <data name="CompareWindowTitleFormat" xml:space="preserve">
+    <value>ビデオの比較: {0} - {1}</value>
+    <comment>Title for the Video compare window.
+{0} is a string indicating if it's original or encoded.
+{1} is the file name, e.g. MyFile.mkv</comment>
+  </data>
+  <data name="MuteAutomationName" xml:space="preserve">
+    <value>消音</value>
+    <comment>Text for screen readers for the mute button on video playback</comment>
+  </data>
+  <data name="UnmuteAutomationName" xml:space="preserve">
+    <value>ミュート解除</value>
+    <comment>Text for screen readers for the unmute button on video playback</comment>
+  </data>
+  <data name="AutoPauseLowBattery" xml:space="preserve">
+    <value>バッテリー残量が少なくなったため自動的に一時停止します</value>
+  </data>
+  <data name="AutoPauseLowDiskSpace" xml:space="preserve">
+    <value>{0}GB 以下の空き容量のため自動的に一時停止します。</value>
+    <comment>{0} is the disk space threshold for auto-pause in GB</comment>
+  </data>
+  <data name="AutoPauseProcessDetected" xml:space="preserve">
+    <value>自動的に一時停止、プロセス検出: {0}</value>
+    <comment>{0} is the name of the process we were waiting for to pause</comment>
+  </data>
+  <data name="AutoPauseResumeBattery" xml:space="preserve">
+    <value>AC 電源に接続したので、自動的に再開します。</value>
+  </data>
+  <data name="AutoPauseResumeDiskSpace" xml:space="preserve">
+    <value>ディ数領域に空き領域ができたので、自動的に再開します。</value>
+  </data>
+  <data name="AutoPauseResumeProcess" xml:space="preserve">
+    <value>プロセスが終了したので、自動的に再開します。</value>
+  </data>
+  <data name="Win7DeprecationWarning" xml:space="preserve">
+    <value>VidCoderは、Windows7あるいはWIndows8はもうサポートしません。
+
+自己責任で使い続けることができます。特定の機能は使えませんし未知の不具合がある可能性があります。その場合のサポートは一切受けることができません。
+
+バージョン5はWindows7/8で使える最新バージョンです。
+
+この警告は2回だけ表示されます。</value>
+  </data>
+  <data name="RemoveSourceFiles_Delete" xml:space="preserve">
+    <value>削除</value>
+    <comment>Plugged into DeleteSourceFilesConfirmationMessage when talking about deleting or recycling files.</comment>
+  </data>
+  <data name="RemoveSourceFiles_Recycle" xml:space="preserve">
+    <value>再利用</value>
+    <comment>Plugged into DeleteSourceFilesConfirmationMessage when talking about deleting or recycling files.</comment>
+  </data>
+  <data name="RequestFeatureMenuItem" xml:space="preserve">
+    <value>新機能のリクエスト</value>
+  </data>
+  <data name="CopyLogAndReportMenuItem" xml:space="preserve">
+    <value>ログをコピーし問題を報告する</value>
+  </data>
+  <data name="WatcherMenuItem" xml:space="preserve">
+    <value>監視</value>
+  </data>
+  <data name="QueueProgressLabel" xml:space="preserve">
+    <value>キュー {0}/{1}:</value>
+    <comment>{0} is the current job number for scanning and adding an item to the queue
+{1} is the total number of scanned items this session</comment>
+  </data>
+  <data name="NewVersionDownloadFinishedSilentStatus" xml:space="preserve">
+    <value>バージョン {0} のダウンロードが完了しました。終了時にインストールされます。</value>
+  </data>
+  
+</root>

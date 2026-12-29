@@ -1,0 +1,750 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string"/>
+              <xsd:attribute name="type" type="xsd:string"/>
+              <xsd:attribute name="mimetype" type="xsd:string"/>
+              <xsd:attribute ref="xml:space"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string"/>
+              <xsd:attribute name="name" type="xsd:string"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
+              <xsd:attribute ref="xml:space"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required"/>
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Save" xml:space="preserve">
+    <value>Uložit</value>
+  </data>
+  <data name="SaveAs" xml:space="preserve">
+    <value>Uložit jako...</value>
+  </data>
+  <data name="Revert" xml:space="preserve">
+    <value>Vrátit zpět</value>
+  </data>
+  <data name="Audio_DrcToolTip" xml:space="preserve">
+    <value>Komprimace dynamického rozsahu. Platné hodnoty jsou 0-4.
+
+Pro zdroj audia který má široký dynamický rozsah (velmi hlasité a velmi tiché části) DRC umožňuje "stlačit" rozsah tak že hlasité části zeslabí a tiché části zesílí.</value>
+  </data>
+  <data name="Audio_GainToolTip" xml:space="preserve">
+    <value>Zesílit nebo zeslabit audio pro enkódování. Platné hodnoty jsou -20 až +20 dB.</value>
+  </data>
+  <data name="IncludeChapterMarkersToolTip" xml:space="preserve">
+    <value>Zahrnout kapitoly ze vstupního videa do enkódovaného videa.</value>
+  </data>
+  <data name="IPod5GSupportToolTip" xml:space="preserve">
+    <value>Na soubor je aplikována značka, kterou vyžadují starší verze iPodu před umožněním synchronizovat H.264 video.</value>
+  </data>
+  <data name="PixelAspectRatioToolTip" xml:space="preserve">
+    <value>Ručně zadat poměr stran obrazových bodů.</value>
+  </data>
+  <data name="Video_QualityTargetToolTip" xml:space="preserve">
+    <value>Nastavte požadovanou kvalitu. Použitá stupnice se pro každý video enkodér liší.</value>
+  </data>
+  <data name="WebOptimizedToolTip" xml:space="preserve">
+    <value>Uspořádat soubor pro optimální hraní při postupném stahování.</value>
+  </data>
+  <data name="ProfileToolTip" xml:space="preserve">
+    <value>Nastavte profil výstupního streamu. Pokud vyberete daný profil přepíšou se všechna nastavení a pokud ho použijete budete mít zaručeně kompatibilní stream.
+
+Měli byste nastavit daný profil pokud víte že přehrávací zařízení podporuje pouze určitý profil.</value>
+  </data>
+  <data name="X264TuneToolTip" xml:space="preserve">
+    <value>Konfigurace možností pro další optimalizaci vstupního obsahu. Zadáte-li změny tak ty budou použity až po přednastavení avšak před všemi ostatními parametry.</value>
+  </data>
+  <data name="ContainerLabel" xml:space="preserve">
+    <value>Kontejner:</value>
+  </data>
+  <data name="ExtensionLabel" xml:space="preserve">
+    <value>Přípona souboru:</value>
+  </data>
+  <data name="WebOptimizedCheckBox" xml:space="preserve">
+    <value>Optimalizováno pro web</value>
+  </data>
+  <data name="Ipod5GSupportCheckBox" xml:space="preserve">
+    <value>iPod 5G podpora</value>
+  </data>
+  <data name="IncludeChapterMarkersCheckBox" xml:space="preserve">
+    <value>Zahrnout kapitoly</value>
+  </data>
+  <data name="TabHeader_Sizing" xml:space="preserve">
+    <value>Velikost rozhraní</value>
+  </data>
+  <data name="TabHeader_VideoFilters" xml:space="preserve">
+    <value>Video filtry</value>
+  </data>
+  <data name="TabHeader_VideoEncoding" xml:space="preserve">
+    <value>Video enkódování</value>
+  </data>
+  <data name="TabHeader_AudioEncoding" xml:space="preserve">
+    <value>Audio enkódování</value>
+  </data>
+  <data name="Rename" xml:space="preserve">
+    <value>Přejmenovat</value>
+  </data>
+  <data name="Input" xml:space="preserve">
+    <value>Vstup</value>
+  </data>
+  <data name="AutoCaption" xml:space="preserve">
+    <value>(auto)</value>
+  </data>
+  <data name="NoneCaption" xml:space="preserve">
+    <value>(žádná)</value>
+  </data>
+  <data name="StorageResolutionLabel" xml:space="preserve">
+    <value>Uložené rozlišení:</value>
+  </data>
+  <data name="PixelAspectRatioLabel" xml:space="preserve">
+    <value>Poměr stran bodů:</value>
+  </data>
+  <data name="DisplayResolutionLabel" xml:space="preserve">
+    <value>Zobrazené rozlišení:</value>
+  </data>
+  <data name="SizingLabel" xml:space="preserve">
+    <value>Velikost</value>
+  </data>
+  <data name="WidthLabel" xml:space="preserve">
+    <value>Šířka:</value>
+  </data>
+  <data name="HeightLabel" xml:space="preserve">
+    <value>Výška:</value>
+  </data>
+  <data name="MaxWidthLabel" xml:space="preserve">
+    <value>Max šířka:</value>
+  </data>
+  <data name="MaxHeightLabel" xml:space="preserve">
+    <value>Max výška:</value>
+  </data>
+  <data name="OutputLabel" xml:space="preserve">
+    <value>Výstup</value>
+  </data>
+  <data name="CroppingLabel" xml:space="preserve">
+    <value>Oříznutí</value>
+  </data>
+  <data name="DetelecineLabel" xml:space="preserve">
+    <value>Detelecine:</value>
+  </data>
+  <data name="DeinterlaceLabel" xml:space="preserve">
+    <value>Deinterlace:</value>
+  </data>
+  <data name="DenoiseLabel" xml:space="preserve">
+    <value>Denoise:</value>
+  </data>
+  <data name="DeblockLabel" xml:space="preserve">
+    <value>Deblock:</value>
+  </data>
+  <data name="GrayscaleCheckBox" xml:space="preserve">
+    <value>Enkódování v odstínech šedi</value>
+  </data>
+  <data name="TypeLabel" xml:space="preserve">
+    <value>Typ:</value>
+  </data>
+  <data name="ShortFramerateLabel" xml:space="preserve">
+    <value>Obrazová frekvence:</value>
+  </data>
+  <data name="CodecLabel" xml:space="preserve">
+    <value>Kodek:</value>
+  </data>
+  <data name="FramerateLabel" xml:space="preserve">
+    <value>Obrazová frekvence (FPS):</value>
+  </data>
+  <data name="ConstantFramerateRadioButton" xml:space="preserve">
+    <value>Konstantní obrazová frekvence</value>
+  </data>
+  <data name="Quality" xml:space="preserve">
+    <value>Kvalita</value>
+  </data>
+  <data name="TwoPassEncodingCheckBox" xml:space="preserve">
+    <value>2-fáze enkódování</value>
+  </data>
+  <data name="TurboFirstPassCheckBox" xml:space="preserve">
+    <value>Turbo první fáze</value>
+  </data>
+  <data name="TargetSizeRadioButton" xml:space="preserve">
+    <value>Výstupní velikost (MB)</value>
+  </data>
+  <data name="AverageBitrateRadioButton" xml:space="preserve">
+    <value>Průměrný datový tok (kbps)</value>
+  </data>
+  <data name="ConstantQualityRadioButton" xml:space="preserve">
+    <value>Konstantní kvalita</value>
+  </data>
+  <data name="ProfileLabel" xml:space="preserve">
+    <value>Profil:</value>
+  </data>
+  <data name="PresetLabel" xml:space="preserve">
+    <value>Přednastavení:</value>
+  </data>
+  <data name="TuneLabel" xml:space="preserve">
+    <value>Doladění:</value>
+  </data>
+  <data name="Profile_baseline" xml:space="preserve">
+    <value>Základní</value>
+  </data>
+  <data name="Profile_main" xml:space="preserve">
+    <value>Hlavní</value>
+  </data>
+  <data name="Profile_high" xml:space="preserve">
+    <value>Vysoký</value>
+  </data>
+  <data name="Preset_UltraFast" xml:space="preserve">
+    <value>Ultra rychlé</value>
+  </data>
+  <data name="Preset_SuperFast" xml:space="preserve">
+    <value>Super rychlé</value>
+  </data>
+  <data name="Preset_VeryFast" xml:space="preserve">
+    <value>Velmi rychlé</value>
+  </data>
+  <data name="Preset_Faster" xml:space="preserve">
+    <value>Rychlejší</value>
+  </data>
+  <data name="Preset_Fast" xml:space="preserve">
+    <value>Rychlé</value>
+  </data>
+  
+  <data name="Preset_Slow" xml:space="preserve">
+    <value>Pomalé</value>
+  </data>
+  <data name="Preset_Slower" xml:space="preserve">
+    <value>Pomalejší</value>
+  </data>
+  <data name="Preset_VerySlow" xml:space="preserve">
+    <value>Velmi pomalé</value>
+  </data>
+  <data name="Preset_Placebo" xml:space="preserve">
+    <value>Placebo</value>
+  </data>
+  <data name="Tune_film" xml:space="preserve">
+    <value>Film</value>
+  </data>
+  <data name="Tune_animation" xml:space="preserve">
+    <value>Animace</value>
+  </data>
+  <data name="Tune_grain" xml:space="preserve">
+    <value>Zrnitý obraz</value>
+  </data>
+  <data name="Tune_stillimage" xml:space="preserve">
+    <value>Nehybný obraz</value>
+  </data>
+  <data name="Tune_psnr" xml:space="preserve">
+    <value>PSNR</value>
+  </data>
+  <data name="Tune_ssim" xml:space="preserve">
+    <value>SSIM</value>
+  </data>
+  <data name="Tune_fastdecode" xml:space="preserve">
+    <value>Rychlé dekódování</value>
+  </data>
+  <data name="Tune_zerolatency" xml:space="preserve">
+    <value>Nulová čekací doba</value>
+  </data>
+  <data name="FpsFormat" xml:space="preserve">
+    <value>{0:0.###} FPS</value>
+  </data>
+  <data name="CfrSameAsSourceToolTip" xml:space="preserve">
+    <value>Konstantní obrazová frekvence bude stejná jako obrazová frekvence zdroje.</value>
+  </data>
+  <data name="CfrToolTip" xml:space="preserve">
+    <value>Použít konstantní obrazovou frekvenci.</value>
+  </data>
+  <data name="VfrSameAsSourceToolTip" xml:space="preserve">
+    <value>Povolit proměnlivou obrazovou frekvenci. Pokud má zdroj proměnlivou obrazovou frekvenci tak toto nastavení ji zachová. Některé přehrávače ale proměnlivou obrazovou frekvenci nepodporují.</value>
+  </data>
+  <data name="VfrPeakFramerateToolTip" xml:space="preserve">
+    <value>Povolit proměnlivou obrazovou frekvenci a tuto hodnotu použít jako vrchol. Pokud zdrojový soubor je s proměnlivou obrazovou frekvencí tak tato hodnota bude zachována. Mějte na vědomí že některé přehrávače nepodporují proměnllivou obrazovou frekvenci.</value>
+  </data>
+  <data name="VfrChoice" xml:space="preserve">
+    <value>Proměnlivá obrazová frekvence</value>
+  </data>
+  <data name="VfrPeakChoice" xml:space="preserve">
+    <value>Vrcholová obrazová frekvence (VFR)</value>
+  </data>
+  <data name="HighQuality" xml:space="preserve">
+    <value>Vysoká kvalita</value>
+  </data>
+  <data name="LowQuality" xml:space="preserve">
+    <value>Nízká kvalita</value>
+  </data>
+  <data name="SameAsSource" xml:space="preserve">
+    <value>Stejná jako zdroj</value>
+  </data>
+  <data name="AddAudioEncodingButton" xml:space="preserve">
+    <value>Přidat audio enkódování</value>
+  </data>
+  <data name="NoTracksPlaceholder" xml:space="preserve">
+    <value>(Žádné stopy)</value>
+  </data>
+  <data name="TargetStream" xml:space="preserve">
+    <value>Cílová stopa</value>
+  </data>
+  <data name="MixdownLabel" xml:space="preserve">
+    <value>Výstupní kanál:</value>
+  </data>
+  <data name="SampleRateLabel" xml:space="preserve">
+    <value>Vzorkovací frekvence:</value>
+  </data>
+  <data name="BitrateLabel" xml:space="preserve">
+    <value>Datový tok:</value>
+  </data>
+  <data name="CompressionLabel" xml:space="preserve">
+    <value>Komprimace:</value>
+  </data>
+  <data name="GainLabel" xml:space="preserve">
+    <value>Zisk (dB):</value>
+  </data>
+  <data name="DrcLabel" xml:space="preserve">
+    <value>DRC:</value>
+  </data>
+  <data name="NameLabel" xml:space="preserve">
+    <value>Název:</value>
+  </data>
+  <data name="AscendingQualityToolTip" xml:space="preserve">
+    <value>Vysoké hodnoty znamenají vysokou kvalitu.</value>
+  </data>
+  <data name="DescendingQualityToolTip" xml:space="preserve">
+    <value>Nízké hodnoty znamenají vysokou kvalitu.</value>
+  </data>
+  <data name="AudioQualityToolTip" xml:space="preserve">
+    <value>Kvalita výstupního audia. {0} Platné hodnoty jsou od {1} do {2}.</value>
+  </data>
+  <data name="AscendingCompressionToolTip" xml:space="preserve">
+    <value>Vysoké hodnoty znamenají vysokou komprimaci: lepší kvalita/menší velikost ale delší dobu enkódování.</value>
+  </data>
+  <data name="DescendingCompressionToolTip" xml:space="preserve">
+    <value>Nízké hodnoty znamenají vysokou komprimaci: lepší kvalita/menší velikost ale delší dobu enkódování.</value>
+  </data>
+  <data name="AudioCompressionToolTip" xml:space="preserve">
+    <value>Použít hodnotu komprimace. {0} Povolené hodnoty od {1} do {2}.</value>
+  </data>
+  <data name="AudioEncoder_vorbis" xml:space="preserve">
+    <value>Vorbis</value>
+  </data>
+  <data name="Mixdown_5point1" xml:space="preserve">
+    <value>5.1 Kanály</value>
+  </data>
+  <data name="Mixdown_5_2_lfe" xml:space="preserve">
+    <value>7.1 (5F/2R/LFE)</value>
+  </data>
+  <data name="Mixdown_dpl1" xml:space="preserve">
+    <value>Dolby Surround</value>
+  </data>
+  <data name="Mixdown_dpl2" xml:space="preserve">
+    <value>Dolby Pro Logic II</value>
+  </data>
+  <data name="Mixdown_left_only" xml:space="preserve">
+    <value>Mono (pouze levý)</value>
+  </data>
+  <data name="Mixdown_mono" xml:space="preserve">
+    <value>Mono</value>
+  </data>
+  <data name="Mixdown_right_only" xml:space="preserve">
+    <value>Mono (pouze pravý)</value>
+  </data>
+  <data name="Mixdown_stereo" xml:space="preserve">
+    <value>Stereo</value>
+  </data>
+  <data name="Bitrate" xml:space="preserve">
+    <value>Datový tok</value>
+  </data>
+  <data name="DefaultFormat" xml:space="preserve">
+    <value>{0} (Výchozí)</value>
+  </data>
+  <data name="LevelToolTip" xml:space="preserve">
+    <value>Nastavit a zajistit soulad se specifikací úrovně enkodéru.
+
+Přepíše všechna ostatní nastavení.</value>
+  </data>
+  <data name="Profile_high444" xml:space="preserve">
+    <value>Vysoké 4:4:4 prediktivní</value>
+  </data>
+  <data name="VideoCodecLabel" xml:space="preserve">
+    <value>Video kodek:</value>
+  </data>
+  <data name="Video" xml:space="preserve">
+    <value>Video</value>
+  </data>
+  <data name="LevelLabel" xml:space="preserve">
+    <value>Úroveň:</value>
+  </data>
+  <data name="MoreSettingsLabel" xml:space="preserve">
+    <value>Další nastavení:</value>
+  </data>
+  <data name="Track" xml:space="preserve">
+    <value>Stopa</value>
+  </data>
+  <data name="Source" xml:space="preserve">
+    <value>Zdroj</value>
+  </data>
+  <data name="Encoder" xml:space="preserve">
+    <value>Enkodér</value>
+  </data>
+  <data name="ChannelLayout" xml:space="preserve">
+    <value>Uspořádání kanálů</value>
+  </data>
+  <data name="SampleRate" xml:space="preserve">
+    <value>Vzorkovací frekvence</value>
+  </data>
+  <data name="Modifiers" xml:space="preserve">
+    <value>Modifikátory</value>
+  </data>
+  <data name="RemoveAudioEncodingToolTip" xml:space="preserve">
+    <value>Odstranit audio enkódování</value>
+  </data>
+  <data name="AutoPassthroughFallbackLabel" xml:space="preserve">
+    <value>Náhradní:</value>
+  </data>
+  <data name="AutoPassthroughFallbackToolTip" xml:space="preserve">
+    <value>Přímý průchod nefunguje pro všechny audio kodeky. Tato hodnota bude v enkodéru nastavena pokud nemohl být použit pro audio stopu přímý průchod.</value>
+  </data>
+  <data name="EncoderSettings" xml:space="preserve">
+    <value>Nastavení enkodéru</value>
+  </data>
+  <data name="ScaleMethod_Lanczos" xml:space="preserve">
+    <value>Lanczos</value>
+  </data>
+  <data name="ScaleMethod_BicubicOpenCL" xml:space="preserve">
+    <value>Bicubic (OpenCL)</value>
+  </data>
+  <data name="QsvPreset_Speed" xml:space="preserve">
+    <value>Rychlost</value>
+  </data>
+  <data name="QsvPreset_Balanced" xml:space="preserve">
+    <value>Vyvážené</value>
+  </data>
+  <data name="QsvPreset_Quality" xml:space="preserve">
+    <value>Kvalita</value>
+  </data>
+  <data name="PresetToolTip" xml:space="preserve">
+    <value>Změnit možnosti a upřednostnit účinnost komprimace oproti rychlosti enkódování.</value>
+  </data>
+  <data name="AudioEncoder_Passthrough" xml:space="preserve">
+    <value>Přímý průchod</value>
+  </data>
+  <data name="Passthrough_auto" xml:space="preserve">
+    <value>Auto</value>
+  </data>
+  <data name="PassthroughScopeToolTip" xml:space="preserve">
+    <value>Určit na které vstupní kodeky se bude vztahovat přímý průchod.</value>
+  </data>
+  <data name="FlipHorizontalCheckBox" xml:space="preserve">
+    <value>Převrátit vodorovně</value>
+  </data>
+  <data name="FlipVerticalCheckBox" xml:space="preserve">
+    <value>Převrátit svisle</value>
+  </data>
+  <data name="Rotation_Clockwise90" xml:space="preserve">
+    <value>90° ve směru hodinových ručiček</value>
+  </data>
+  <data name="Rotation_Counterclockwise90" xml:space="preserve">
+    <value>90° proti směru hodinových ručiček</value>
+  </data>
+  <data name="Rotation_180" xml:space="preserve">
+    <value>180°</value>
+  </data>
+  <data name="RotationToolTip" xml:space="preserve">
+    <value>Otočit obraz. Toto je použito až po všech změnách velikosti a oříznutí.</value>
+  </data>
+  <data name="FlipHorizontalToolTip" xml:space="preserve">
+    <value>Převrátit obraz vodorovně. Toto je použito před všemi rotacemi.</value>
+  </data>
+  <data name="FlipVerticalToolTip" xml:space="preserve">
+    <value>Převrátit obraz svisle. Toto je použito před všemi rotacemi.</value>
+  </data>
+  <data name="PassthroughIfPossibleCheckBox" xml:space="preserve">
+    <value>Přímý průchod je-li možný</value>
+  </data>
+  <data name="PassthroughIfPossibleToolTip" xml:space="preserve">
+    <value>Odpovídá-li vstupní stopa kodeku tak dojde k přímému průchodu bez enkódování.</value>
+  </data>
+  <data name="RotationLabel" xml:space="preserve">
+    <value>Otočení:</value>
+  </data>
+  <data name="ClosePresetsListToolTip" xml:space="preserve">
+    <value>Zavřete seznam přednastavení</value>
+  </data>
+  <data name="OpenPresetsListToolTip" xml:space="preserve">
+    <value>Otevřete seznam přednastavení</value>
+  </data>
+  <data name="DefaultChapterName" xml:space="preserve">
+    <value>Kapitola {0}</value>
+    <comment>What a chapter will be named when not given a custom name. {0} is the chapter number.</comment>
+  </data>
+  <data name="PassthroughSettingsLabel" xml:space="preserve">
+    <value>Nastavení přímého průchodu</value>
+  </data>
+  <data name="PassthroughMaskLabel" xml:space="preserve">
+    <value>Povolit přímý průchod pro:</value>
+  </data>
+  <data name="InterlaceDetectionLabel" xml:space="preserve">
+    <value>Detekce prokládaní:</value>
+  </data>
+  <data name="ModeLabel" xml:space="preserve">
+    <value>Režim:</value>
+    <comment>Label for the sizing or padding mode.</comment>
+  </data>
+  <data name="AnamorphicCheckbox" xml:space="preserve">
+    <value>Použit anamorfní</value>
+  </data>
+  <data name="SizingModeManual" xml:space="preserve">
+    <value>Ručně</value>
+    <comment>Choice for the user to enter all sizing information manually.</comment>
+  </data>
+  <data name="UpscaleMaxFormat" xml:space="preserve">
+    <value>Škálovat nahoru {0}x max</value>
+    <comment>Label for scaling option to allow upscaling, but only to a particular multiple of the source resolution. {0} is the multiple, e.g. 2, 3 or 4</comment>
+  </data>
+  <data name="ScalingMode_DownscaleOnly" xml:space="preserve">
+    <value>Škálovat pouze dolů</value>
+  </data>
+  <data name="ScalingMode_Fill" xml:space="preserve">
+    <value>Škálovat nahoru/dolů pro výstup</value>
+  </data>
+  <data name="ScalingModeLabel" xml:space="preserve">
+    <value>Škálovací režim:</value>
+  </data>
+  <data name="PaddingMode_Fill" xml:space="preserve">
+    <value>Vyplnit</value>
+  </data>
+  <data name="PaddingMode_Width" xml:space="preserve">
+    <value>Šířka</value>
+  </data>
+  <data name="PaddingMode_Height" xml:space="preserve">
+    <value>Výška</value>
+  </data>
+  <data name="TargetWidthLabel" xml:space="preserve">
+    <value>Cílová šířka:</value>
+  </data>
+  <data name="TargetHeightLabel" xml:space="preserve">
+    <value>Cílová výška:</value>
+  </data>
+  <data name="PadColorLabel" xml:space="preserve">
+    <value>Barva:</value>
+  </data>
+  <data name="AnamorphicToolTip" xml:space="preserve">
+    <value>Pokud je anamorfní nastavení umožněno, tak jsou povoleny obdélníkové pixely. To může mít za následek mnohem efektivnější úložný prostor, ale ne všechny přehrávače to podporují.</value>
+  </data>
+  <data name="ResolutionLabel" xml:space="preserve">
+    <value>Rozlišení:</value>
+    <comment>Label for a video resolution in pixels.</comment>
+  </data>
+  <data name="CustomFilterToolTipFormatPart" xml:space="preserve">
+    <value>Formát: klíč1=hodnota1:klíč2=hodnota2:...</value>
+    <comment>The "format" portion of the custom filter tooltip. When translating, keep the = and : the same and only replace "key1", "value2", etc.</comment>
+  </data>
+  <data name="CustomFilterToolTipKeysLabel" xml:space="preserve">
+    <value>Klíče:</value>
+    <comment>The label for the "keys" portion of the custom filter tooltip.</comment>
+  </data>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  <data name="PresetFolder_Custom" xml:space="preserve">
+    <value>Vlastní</value>
+  </data>
+  <data name="PresetFolder_BuiltIn" xml:space="preserve">
+    <value>Vestavěné</value>
+  </data>
+  <data name="PresetFolderCreateSubfolderMenuItem" xml:space="preserve">
+    <value>Vytvořit podsložku</value>
+  </data>
+  <data name="PrestFolderRenameFolderMenuItem" xml:space="preserve">
+    <value>Přejmenovat složku</value>
+  </data>
+  <data name="PresetFolderRemoveFolderMenuItem" xml:space="preserve">
+    <value>Odstranit složku</value>
+  </data>
+  <data name="DefaultPresetFolderName" xml:space="preserve">
+    <value>Nová složka</value>
+  </data>
+  
+  
+  <data name="NVEncPreset_ll" xml:space="preserve">
+    <value>Nízká latence</value>
+  </data>
+  <data name="NVEncPreset_hq" xml:space="preserve">
+    <value>Vysoká kvalita</value>
+  </data>
+  <data name="NVEncPreset_hp" xml:space="preserve">
+    <value>Vysoký výkon</value>
+  </data>
+  <data name="Bottom" xml:space="preserve">
+    <value>Dole</value>
+  </data>
+  <data name="Left" xml:space="preserve">
+    <value>Vlevo</value>
+  </data>
+  <data name="Right" xml:space="preserve">
+    <value>Vpravo</value>
+  </data>
+  <data name="Top" xml:space="preserve">
+    <value>Nahoře</value>
+  </data>
+  
+  
+  <data name="ApplyToQueueButton" xml:space="preserve">
+    <value>Přidat do fronty</value>
+  </data>
+  <data name="FullEncoderParameterLabel" xml:space="preserve">
+    <value>Úplný seznam parametrů:</value>
+  </data>
+  
+  
+  <data name="PadColorTextToolTip" xml:space="preserve">
+    <value>Formát: FFFFFF</value>
+  </data>
+  
+  <data name="ColorspaceLabel" xml:space="preserve">
+    <value>Barevný prostor:</value>
+  </data>
+  
+  
+  
+  <data name="MinimumCroppingLabel" xml:space="preserve">
+    <value>Minimum:</value>
+  </data>
+  
+  
+  
+  <data name="Passthrough_aac" xml:space="preserve">
+    <value>AAC</value>
+  </data>
+  <data name="Passthrough_ac3" xml:space="preserve">
+    <value>AC3</value>
+  </data>
+  <data name="Passthrough_dts" xml:space="preserve">
+    <value>DTS</value>
+  </data>
+  <data name="Passthrough_dtshd" xml:space="preserve">
+    <value>DTS-HD</value>
+  </data>
+  <data name="Passthrough_eac3" xml:space="preserve">
+    <value>E-AC3</value>
+  </data>
+  <data name="Passthrough_flac" xml:space="preserve">
+    <value>FLAC</value>
+  </data>
+  <data name="Passthrough_mp3" xml:space="preserve">
+    <value>MP3</value>
+  </data>
+  <data name="Passthrough_truehd" xml:space="preserve">
+    <value>TrueHD</value>
+  </data>
+  
+  
+</root>

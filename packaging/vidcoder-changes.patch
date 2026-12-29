@@ -1,0 +1,535 @@
+--- /dev/null
++++ b/Directory.Build.targets
+@@ -0,0 +1,6 @@
++<Project>
++  <!-- Allow local on-access scanner to release the just-produced WPF temporary assembly. -->
++  <Target Name="WorkbenchWaitForWpfAssembly" BeforeTargets="MarkupCompilePass2" Condition="'$(MSBuildProjectName)' == 'VidCoder'">
++    <Exec Command="powershell -NoProfile -Command Start-Sleep -Seconds 8" />
++  </Target>
++</Project>
+--- a/VidCoder/App.xaml.cs
++++ b/VidCoder/App.xaml.cs
+@@ -81,7 +81,7 @@
+ 
+ 		// If we get here we know we are actually trying to launch the app (and this isn't part of a Velopack update process.
+ 		// Enforce single-instance restrictions.
+-		string mutexName = CommonUtilities.Beta ? "VidCoderBetaInstanceMutex" : "VidCoderInstanceMutex";
++		string mutexName = CommonUtilities.AutomationPipeName + ".mutex";
+ 		bool createdNew = true;
+ 
+ 		try
+@@ -110,13 +110,13 @@
+ 			{
+ 				if (process.ProcessName == "VidCoder" && process.Id != Process.GetCurrentProcess().Id)
+ 				{
+-					process.Kill();
++					throw new InvalidOperationException("Lab isolation: refusing to terminate another VidCoder instance");
+ 				}
+ 			}
+ 		}
+ 
+ 		var splashWindow = new SplashWindow();
+-		splashWindow.Show();
++		if (Environment.GetEnvironmentVariable("VIDCODER_LAB_HIDDEN") != "1") splashWindow.Show();
+ 
+ 		// Run some global initialization for the HandBrake library. This needs to run before doing database upgrades, as we access HandBrake helper functions there.
+ 		HandBrakeUtils.EnsureGlobalInit(initNoHardwareMode: false);
+@@ -191,6 +191,7 @@
+ 
+ 		var mainVM = new MainViewModel();
+ 		this.MainWindow = StaticResolver.Resolve<IWindowManager>().OpenWindow(mainVM);
++		LabBridge.Initialize();
+ 		mainVM.OnLoaded();
+ 
+ 		// Start the watcher process if it's not already running.
+--- a/VidCoder/Automation/AutomationHost.cs
++++ b/VidCoder/Automation/AutomationHost.cs
+@@ -27,7 +27,7 @@
+ 			{
+ 				using (server = new PipeServer<IVidCoderAutomation>(
+ 					new NetJsonPipeSerializer(),
+-					"VidCoderAutomation" + (CommonUtilities.Beta ? "Beta" : string.Empty),
++					CommonUtilities.AutomationPipeName + (CommonUtilities.Beta ? "Beta" : string.Empty),
+ 					() => new VidCoderAutomation()))
+ 				{
+ 					await server.WaitForConnectionAsync().ConfigureAwait(false);
+--- /dev/null
++++ b/VidCoder/Automation/LabBridge.cs
+@@ -0,0 +1,141 @@
++using System;
++using HandBrake.Interop.Interop;
++using System.Collections.Generic;
++using System.IO;
++using System.Linq;
++using System.Text.Json;
++using Microsoft.AnyContainer;
++using VidCoder.Services;
++using VidCoder.ViewModel;
++using VidCoder.Model;
++using VidCoderCommon;
++using VidCoderCommon.Model;
++
++namespace VidCoder.Automation;
++// Durable external identities and event projections. ProcessingService is the only executor.
++public static class LabBridge
++{
++    public sealed class Request {
++        public string Op { get; set; }
++        public string Id { get; set; }
++        public string Source { get; set; }
++        public string Destination { get; set; }
++        public string Preset { get; set; } = "Fast 1080p30";
++        public double? Start { get; set; }
++        public double? End { get; set; }
++        public VCProfile Profile { get; set; }
++        public Picker Picker { get; set; }
++    }
++    public sealed class Ticket {
++        public Request Request { get; set; }
++        public DateTime CreatedUtc { get; set; } = DateTime.UtcNow;
++        public string Terminal { get; set; }
++        public string Error { get; set; }
++        public bool CancelRequested { get; set; }
++        public EncodeResult Result { get; set; }
++        [System.Text.Json.Serialization.JsonIgnore] public EncodeJobViewModel Job { get; set; }
++    }
++    private static Dictionary<string, Ticket> Tickets = new();
++    private static ProcessingService Service;
++    private static string Store => Path.Combine(CommonUtilities.HostRoot,"requests.json");
++    private static void Save() {
++        var temp=Store+".new";
++        File.WriteAllText(temp,JsonSerializer.Serialize(Tickets)); File.Move(temp,Store,true);
++    }
++    public static void Initialize() {
++        if(Service != null)return;
++        Directory.CreateDirectory(CommonUtilities.HostRoot);
++        Service=StaticResolver.Resolve<ProcessingService>();
++        if(File.Exists(Store)) Tickets=JsonSerializer.Deserialize<Dictionary<string,Ticket>>(File.ReadAllText(Store));
++        foreach(var t in Tickets.Values.Where(t=>t.Terminal==null)) {
++            t.Job=Service.EncodeQueue.Items.FirstOrDefault(j=>j.Job.FinalOutputPath==t.Request.Destination);
++            // Restart does not silently replay an incomplete request or a possibly published output.
++            t.Terminal="Interrupted"; t.Error="Host restarted; explicit new task required after checking private output.";
++            if(t.Job!=null && !t.Job.Encoding) Service.RemoveQueueJob(t.Job);
++        }
++        Save();
++        Service.JobQueued += (_,e)=> {
++            var t=Tickets.Values.FirstOrDefault(t=>t.Job==null && t.Terminal==null && t.Request.Destination==e.Value.Job.FinalOutputPath);
++            if(t==null)return;
++            t.Job=e.Value;Save();
++            if(t.CancelRequested) DispatchUtilities.BeginInvoke(()=>Cancel(t));
++        };
++        Service.JobCompleted += (_,e)=> DispatchUtilities.BeginInvoke(()=> {
++            var t=Tickets.Values.FirstOrDefault(t=>t.Job==e.JobViewModel);if(t==null)return;
++            t.Result=Service.CompletedJobsBindable.FirstOrDefault(x=>x.Job==t.Job)?.EncodeResult;
++            t.Terminal=t.CancelRequested || e.ResultStatus==null ? "Canceled" : e.ResultStatus.ToString();
++            if(t.Terminal=="Failed")t.Error="Native encode failed; see log: "+t.Result?.LogPath;
++            if(t.Terminal=="Canceled" && Service.EncodeQueue.Items.Contains(t.Job) && !t.Job.Encoding)Service.RemoveQueueJob(t.Job);
++            Save();
++        });
++        Service.JobRemovedFromQueue += (_,e)=> {
++            foreach(var t in Tickets.Values.Where(t=>t.Job==e.Value && t.Terminal==null))t.Terminal="Canceled";
++            Save();
++        };
++        StaticResolver.Resolve<QueueAdderService>().ScanFailed += (_,e)=> DispatchUtilities.BeginInvoke(()=> {
++            foreach(var t in Tickets.Values.Where(t=>t.Job==null && t.Terminal==null && t.Request.Source==e.Value)) {
++                t.Terminal=t.CancelRequested?"Canceled":"Failed";t.Error="Native scan failed: "+e.Value;
++            }Save();
++        });
++        Service.JobQueueSkipped += (_,e)=> {
++            foreach(var t in Tickets.Values.Where(t=>t.Job==null && t.Terminal==null && t.Request.Source==e.Value)) {
++                t.Terminal=t.CancelRequested?"Canceled":"Failed";t.Error="Native picker skipped source";
++            }Save();
++        };
++    }
++    private static void Cancel(Ticket t) {
++        if(t.Terminal!=null)return;
++        t.CancelRequested=true;Save();
++        // During scanning retain cancel intent; original queue admission then immediately cancels the native job.
++        if(t.Job==null)return;
++        if(t.Job.Encoding)Service.StopJobs(new[]{t.Job},false);
++        else Service.RemoveQueueJob(t.Job);
++    }
++    private static string SafeResponse(string path) {
++        var root=Path.GetFullPath(Path.Combine(CommonUtilities.HostRoot,"ipc"))+Path.DirectorySeparatorChar;
++        path=Path.GetFullPath(path);if(!path.StartsWith(root,StringComparison.OrdinalIgnoreCase))throw new ArgumentException("Response outside private IPC directory");return path;
++    }
++    public static void Execute(string json,string responsePath) {
++        responsePath=SafeResponse(responsePath);object result;
++        try {
++            Initialize();var q=JsonSerializer.Deserialize<Request>(json);
++            if(q.Op=="catalog") {
++                var presets=StaticResolver.Resolve<PresetsService>().AllPresets;
++                result=new { presets=presets.Select(p=>new {name=p.DisplayName,profile=p.Preset.EncodingProfile}).ToArray(), nativeConcurrency=Config.MaxSimultaneousEncodes, encoders=HandBrakeEncoderHelpers.VideoEncoders.Where(e=>e.ShortName=="x264" || e.ShortName=="x265" || e.ShortName=="vce_h264" || e.ShortName=="vce_h265").Select(e=>new {name=e.ShortName,display=e.DisplayName,presets=e.Presets,quality=HandBrakeEncoderHelpers.GetVideoQualityLimits(e),qualityName=HandBrakeEncoderHelpers.GetVideoQualityRateControlName(e.ShortName),multipass=HandBrakeEncoderHelpers.VideoEncoderSupportsMultiPass(e.Id,false)}).ToArray(), version="VidCoder 1ea56a2 + Workbench taskflow-v2" };
++            } else if(q.Op=="shutdown") {
++                if(Service.EncodingJobs.Any(j=>j.Encoding) || Service.EncodeQueue.Items.Any() || StaticResolver.Resolve<QueueAdderService>().IsScanning)throw new InvalidOperationException("Native tasks still active");
++                Save();result=new{shutdown=true};DispatchUtilities.BeginInvoke(()=>System.Windows.Application.Current.Shutdown());
++            } else {
++                if(q.Op=="submit") {
++                    if(string.IsNullOrWhiteSpace(q.Id))throw new ArgumentException("ID required");
++                    if(Tickets.TryGetValue(q.Id,out var old)) {
++                        if(JsonSerializer.Serialize(old.Request)!=JsonSerializer.Serialize(q))throw new ArgumentException("ID already bound to another request");
++                    } else {
++                        q.Source=Path.GetFullPath(q.Source);q.Destination=Path.GetFullPath(q.Destination);
++                        if(!File.Exists(q.Source)||File.Exists(q.Destination)||q.Source==q.Destination)throw new ArgumentException("Unsafe or missing source/output");
++                        if(!Path.GetFileName(Path.GetDirectoryName(q.Destination)).StartsWith(".workbench-"))throw new ArgumentException("Private staging directory required");
++                        if(Tickets.Values.Any(t=>t.Request.Destination==q.Destination))throw new ArgumentException("Output already reserved");
++                        q.Picker ??= new Picker();q.Picker.SourceFileRemoval=SourceFileRemoval.Disabled;
++                        q.Picker.AutoEncodeOnScan=false;
++                        var t=new Ticket{Request=q};Tickets.Add(q.Id,t);Save();
++                        try {if(q.Profile!=null && !HandBrakeEncoderHelpers.VideoEncoders.Any(e=>e.ShortName==q.Profile.VideoEncoder))throw new InvalidOperationException("Requested encoder not available; no CPU fallback");Service.QueueAndStartFromNames(q.Source,q.Destination,q.Preset,null,q.Start,q.End,null,q.Profile,q.Picker);}
++                        catch(Exception ex){t.Terminal="Failed";t.Error=ex.ToString();Save();}
++                    }
++                }
++                if(!Tickets.TryGetValue(q.Id,out var ticket))throw new ArgumentException("Unknown durable task ID; not resubmitted");
++                if(q.Op=="cancel")Cancel(ticket);
++                var job=ticket.Job;
++                if(q.Op=="query" && ticket.Terminal==null && !ticket.CancelRequested && job!=null && !job.Encoding && !Service.Paused && !Service.EncodingJobs.Any(j=>j.Encoding))Service.ContinueExternalQueue();
++                if(q.Op=="query" && ticket.Terminal==null && job==null && !Service.EncodingJobs.Any(j=>j.Encoding) && !StaticResolver.Resolve<QueueAdderService>().IsScanning && !Service.EncodeQueue.Items.Any() && DateTime.UtcNow-ticket.CreatedUtc>TimeSpan.FromSeconds(30)) {
++                    ticket.Terminal="Uncertain";ticket.Error="Native queue idle but external task identity has no matching job. Preserve outputs and inspect logs; not marked canceled.";Save();
++                }
++                result=new {id=q.Id,state=ticket.Terminal ?? (ticket.CancelRequested?"CancelPending":job==null?"Scanning":job.Encoding?(Service.Paused?"Paused":"Encoding"):"Queued"),
++                    progress=job==null?(double?)null:Math.Clamp(job.PercentComplete,0,100), elapsedSeconds=job?.EncodeTime.TotalSeconds,
++                    output=job?.Job.FinalOutputPath ?? ticket.Request.Destination, error=ticket.Error,nativeResult=ticket.Result,
++                    nativeEncoding=Service.Encoding,nativePaused=Service.Paused,activeJobs=Service.EncodingJobs.Count(),rangeStart=job?.Job.SecondsStart,rangeEnd=job?.Job.SecondsEnd,hostPid=Environment.ProcessId};
++            }
++        }catch(Exception ex){result=new{error=ex.ToString()};}
++        File.WriteAllText(responsePath,JsonSerializer.Serialize(result));
++    }
++}
++
+--- a/VidCoder/Automation/VidCoderAutomation.cs
++++ b/VidCoder/Automation/VidCoderAutomation.cs
+@@ -16,6 +16,11 @@
+ public class VidCoderAutomation : IVidCoderAutomation
+ {
+ 	private IAppLogger logger = StaticResolver.Resolve<IAppLogger>();
++
++	public void LabCommand(string request, string responsePath)
++	{
++		DispatchUtilities.Invoke(() => LabBridge.Execute(request, responsePath));
++	}
+ 
+ 	public void Encode(string source, string destination, string preset, string picker)
+ 	{
+--- a/VidCoder/Services/MessageBoxService.cs
++++ b/VidCoder/Services/MessageBoxService.cs
+@@ -1,4 +1,7 @@
+ using System.Windows;
++using System;
++using System.IO;
++using VidCoderCommon;
+ using VidCoder.Services.Windows;
+ 
+ namespace VidCoder.Services;
+@@ -14,11 +17,19 @@
+ 
+ 	public MessageBoxResult Show(string messageBoxText)
+ 	{
++        if (Environment.GetEnvironmentVariable("VIDCODER_LAB_HIDDEN") == "1") {
++            File.AppendAllText(Path.Combine(CommonUtilities.HostRoot,"host-errors.log"), DateTime.UtcNow + " " + messageBoxText + Environment.NewLine);
++            return MessageBoxResult.Cancel;
++        }
+ 		return MessageBox.Show(messageBoxText);
+ 	}
+ 
+ 	public MessageBoxResult Show(object ownerViewModel, string messageBoxText)
+ 	{
++        if (Environment.GetEnvironmentVariable("VIDCODER_LAB_HIDDEN") == "1") {
++            File.AppendAllText(Path.Combine(CommonUtilities.HostRoot,"host-errors.log"), DateTime.UtcNow + " " + messageBoxText + Environment.NewLine);
++            return MessageBoxResult.Cancel;
++        }
+ 		Window ownerWindow = this.windowManager.GetView(ownerViewModel);
+ 
+ 		if (ownerWindow == null)
+@@ -33,11 +44,19 @@
+ 
+ 	public MessageBoxResult Show(string messageBoxText, string caption)
+ 	{
++        if (Environment.GetEnvironmentVariable("VIDCODER_LAB_HIDDEN") == "1") {
++            File.AppendAllText(Path.Combine(CommonUtilities.HostRoot,"host-errors.log"), DateTime.UtcNow + " " + messageBoxText + Environment.NewLine);
++            return MessageBoxResult.Cancel;
++        }
+ 		return MessageBox.Show(messageBoxText, caption);
+ 	}
+ 
+ 	public MessageBoxResult Show(object ownerViewModel, string messageBoxText, string caption)
+ 	{
++        if (Environment.GetEnvironmentVariable("VIDCODER_LAB_HIDDEN") == "1") {
++            File.AppendAllText(Path.Combine(CommonUtilities.HostRoot,"host-errors.log"), DateTime.UtcNow + " " + messageBoxText + Environment.NewLine);
++            return MessageBoxResult.Cancel;
++        }
+ 		Window ownerWindow = this.windowManager.GetView(ownerViewModel);
+ 
+ 		if (ownerWindow == null)
+@@ -52,11 +71,19 @@
+ 
+ 	public MessageBoxResult Show(string messageBoxText, string caption, MessageBoxButton button)
+ 	{
++        if (Environment.GetEnvironmentVariable("VIDCODER_LAB_HIDDEN") == "1") {
++            File.AppendAllText(Path.Combine(CommonUtilities.HostRoot,"host-errors.log"), DateTime.UtcNow + " " + messageBoxText + Environment.NewLine);
++            return MessageBoxResult.Cancel;
++        }
+ 		return MessageBox.Show(messageBoxText, caption, button);
+ 	}
+ 
+ 	public MessageBoxResult Show(object ownerViewModel, string messageBoxText, string caption, MessageBoxButton button)
+ 	{
++        if (Environment.GetEnvironmentVariable("VIDCODER_LAB_HIDDEN") == "1") {
++            File.AppendAllText(Path.Combine(CommonUtilities.HostRoot,"host-errors.log"), DateTime.UtcNow + " " + messageBoxText + Environment.NewLine);
++            return MessageBoxResult.Cancel;
++        }
+ 		Window ownerWindow = this.windowManager.GetView(ownerViewModel);
+ 
+ 		if (ownerWindow == null)
+@@ -71,11 +98,19 @@
+ 
+ 	public MessageBoxResult Show(string messageBoxText, string caption, MessageBoxButton button, MessageBoxImage icon)
+ 	{
++        if (Environment.GetEnvironmentVariable("VIDCODER_LAB_HIDDEN") == "1") {
++            File.AppendAllText(Path.Combine(CommonUtilities.HostRoot,"host-errors.log"), DateTime.UtcNow + " " + messageBoxText + Environment.NewLine);
++            return MessageBoxResult.Cancel;
++        }
+ 		return MessageBox.Show(messageBoxText, caption, button, icon);
+ 	}
+ 
+ 	public MessageBoxResult Show(object ownerViewModel, string messageBoxText, string caption, MessageBoxButton button, MessageBoxImage icon)
+ 	{
++        if (Environment.GetEnvironmentVariable("VIDCODER_LAB_HIDDEN") == "1") {
++            File.AppendAllText(Path.Combine(CommonUtilities.HostRoot,"host-errors.log"), DateTime.UtcNow + " " + messageBoxText + Environment.NewLine);
++            return MessageBoxResult.Cancel;
++        }
+ 		Window ownerWindow = this.windowManager.GetView(ownerViewModel);
+ 
+ 		if (ownerWindow == null)
+--- a/VidCoder/Services/ProcessingService.cs
++++ b/VidCoder/Services/ProcessingService.cs
+@@ -1315,7 +1315,7 @@
+ 	/// <param name="destination">The destination path for the encoded file.</param>
+ 	/// <param name="presetName">The name of the preset to use to encode.</param>
+ 	/// <param name="pickerName">The name of the picker to use. Will use default picker if null.</param>
+-	public void QueueAndStartFromNames(string source, string destination, string presetName, string pickerName)
++	public void QueueAndStartFromNames(string source, string destination, string presetName, string pickerName, double? labStart = null, double? labEnd = null, string labEncoder = null, VCProfile externalProfile = null, Picker externalPicker = null)
+ 	{
+ 		if (string.IsNullOrWhiteSpace(source))
+ 		{
+@@ -1336,7 +1336,7 @@
+ 		JobPreset preset = new()
+ 		{
+ 			Name = presetName,
+-			Profile = profile
++			Profile = externalProfile ?? profile
+ 		};
+ 
+ 		PickerViewModel pickerVM = this.pickersService.Pickers.FirstOrDefault(p => p.Picker.Name == pickerName);
+@@ -1350,7 +1350,17 @@
+ 			picker = pickersService.Pickers[0].Picker;
+ 		}
+ 
+-		List<SourcePathWithMetadata> pathList = this.videoFileFinder.GetPathList(new List<string> { source }, picker);
++		picker = externalPicker ?? picker;
++        // External configuration uses the original native workflow.
++        if (labEncoder != null) { preset.Profile = profile.Clone(); preset.Profile.VideoEncoder = labEncoder; }
++        if (labStart.HasValue && labEnd.HasValue)
++        {
++            var labPicker = new Picker(); labPicker.InjectFrom<CloneInjection>(picker); picker = labPicker;
++            picker.PickerTimeRangeMode = PickerTimeRangeMode.Time;
++            picker.TimeRangeStart = TimeSpan.FromSeconds(labStart.Value);
++            picker.TimeRangeEnd = TimeSpan.FromSeconds(labEnd.Value);
++        }
++        List<SourcePathWithMetadata> pathList = this.videoFileFinder.GetPathList(new List<string> { source }, picker);
+ 		this.QueueMultipleSourcePaths(pathList, preset, picker, destination, start: true);
+ 	}
+ 
+@@ -1764,11 +1774,11 @@
+ 						job.Length = title.Duration.ToSpan();
+ 
+ 						// Choose the correct range based on picker settings
+-						this.AutoPickRange(job, title);
++						this.AutoPickRange(job, title, picker);
+ 
+ 						// Choose the correct audio/subtitle tracks based on settings
+-						this.AutoPickAudio(job, title);
+-						this.AutoPickSubtitles(job, title, openDialogOnMissingCharCode: itemsToQueue.Count <= 1);
++						this.AutoPickAudio(job, title, picker: picker);
++						this.AutoPickSubtitles(job, title, openDialogOnMissingCharCode: false, picker: picker);
+ 
+ 						// Now that we have the title and subtitles we can determine the final output file name
+ 						string fileToQueue = job.SourcePath;
+@@ -1785,7 +1795,7 @@
+ 							preset: preset,
+ 							picker: picker);
+ 						string outputExtension = this.outputPathService.GetOutputExtension(profile: profile);
+-						string queueOutputPath = Path.Combine(outputFolder, outputFileName + outputExtension);
++						string queueOutputPath = !string.IsNullOrWhiteSpace(scanResult.JobInstructions.DestinationOverride) ? scanResult.JobInstructions.DestinationOverride : Path.Combine(outputFolder, outputFileName + outputExtension);
+ 						queueOutputPath = this.outputPathService.ResolveOutputPathConflicts(
+ 							queueOutputPath,
+ 							fileToQueue,
+@@ -1811,7 +1821,7 @@
+ 								this.logger.LogError($"Could not add \"{queueOutputPath}\" to queue; it is not a valid full file path.");
+ 							}
+ 
+-							if (scanResults.Count == 1 && !string.IsNullOrWhiteSpace(scanResult.JobInstructions.DestinationOverride))
++							if (!string.IsNullOrWhiteSpace(scanResult.JobInstructions.DestinationOverride))
+ 							{
+ 								job.FinalOutputPath = scanResult.JobInstructions.DestinationOverride;
+ 							}
+@@ -1886,6 +1896,12 @@
+ 		this.JobRemovedFromQueue?.Invoke(this, new EventArgs<EncodeJobViewModel>(job));
+ 	}
+ 
++	public void ContinueExternalQueue()
++    {
++        if (this.Paused || this.EncodingJobs.Any(j=>j.Encoding)) return;
++        if (!this.Encoding) this.StartEncodeQueue(); else this.EncodeNextJobs();
++    }
++
+ 	public void StartEncodeQueue()
+ 	{
+ 		this.logger.Log("Starting queue");
+@@ -1991,13 +2007,19 @@
+ 
+ 	public void StopSelected()
+ 	{
+-		IList<EncodeJobViewModel> selectedJobs = this.main.SelectedJobs.Where(job => job.Encoding).ToList();
++		this.StopJobs(this.main.SelectedJobs);
++	}
++
++	// Lab: expose the existing stop operation without UI selection.
++	public void StopJobs(IEnumerable<EncodeJobViewModel> jobs, bool stopWholeQueue = true)
++	{
++		IList<EncodeJobViewModel> selectedJobs = jobs.Where(job => job.Encoding).ToList();
+ 		if (selectedJobs.Count == 0)
+ 		{
+ 			return;
+ 		}
+ 
+-		if (selectedJobs.Count >= this.encodingJobList.Count)
++		if (stopWholeQueue && selectedJobs.Count >= this.encodingJobList.Count)
+ 		{
+ 			// If all encoding jobs are selected, stop all.
+ 			this.Stop();
+@@ -2545,7 +2567,7 @@
+ 					this.logger.ShowStatus(MainRes.EncodeCompleted);
+ 					this.logger.Log("");
+ 
+-					this.TriggerQueueCompleteNotificationIfBackground();
++					this.TriggerQueueCompleteNotificationIfBackground(status == EncodeResultStatus.Succeeded);
+ 
+ 					if (Config.PlaySoundOnCompletion && this.EncodeCompleteAction.Trigger == EncodeCompleteTrigger.None)
+ 					{
+@@ -2728,11 +2750,22 @@
+ 		//propertyWriter.Close();
+ 	}
+ 
+-	private void TriggerQueueCompleteNotificationIfBackground()
+-	{
++	private void TriggerQueueCompleteNotificationIfBackground(bool succeeded)
++	{
++		// Workbench submits range previews and full videos through the same native queue.
++		// Suppress only successful completion popups; keep job events, logs and failures.
++		if (succeeded && !string.IsNullOrEmpty(Environment.GetEnvironmentVariable("WORKBENCH_HOST_ROOT")))
++		{
++			return;
++		}
++
+ 		if (!Utilities.IsInForeground)
+ 		{
++			// Workbench failures keep one immediate channel; avoid duplicate balloon + toast.
++			if (string.IsNullOrEmpty(Environment.GetEnvironmentVariable("WORKBENCH_HOST_ROOT")) || !Utilities.UwpApisAvailable)
++			{
+ 			StaticResolver.Resolve<TrayService>().ShowBalloonMessage(MainRes.EncodeCompleteBalloonTitle, MainRes.EncodeCompleteBalloonMessage);
++			}
+ 			if (Utilities.UwpApisAvailable)
+ 			{
+ 				const string toastFormat =
+--- a/VidCoder/Services/QueueAdderService.cs
++++ b/VidCoder/Services/QueueAdderService.cs
+@@ -194,7 +194,7 @@
+ 
+ 						if (this.failedFiles.Count > 0)
+ 						{
+-							Utilities.MessageBox.Show(
++							if (Environment.GetEnvironmentVariable("VIDCODER_LAB_HIDDEN") != "1") Utilities.MessageBox.Show(
+ 								string.Format(MainRes.QueueMultipleScanErrorMessage, string.Join(Environment.NewLine, this.failedFiles)),
+ 								MainRes.QueueMultipleScanErrorTitle,
+ 								MessageBoxButton.OK,
+--- a/VidCoder/Services/Windows/WindowManager.cs
++++ b/VidCoder/Services/Windows/WindowManager.cs
+@@ -178,7 +178,7 @@
+ 		}
+ 
+ 		Window windowToOpen = this.PrepareWindowForOpen(viewModel, ownerViewModel, userInitiated, isDialog: false);
+-		windowToOpen.Show();
++		if (Environment.GetEnvironmentVariable("VIDCODER_LAB_HIDDEN") != "1") windowToOpen.Show();
+ 		return windowToOpen;
+ 	}
+ 
+--- a/VidCoderCLI/Program.cs
++++ b/VidCoderCLI/Program.cs
+@@ -43,6 +43,10 @@
+ 		{
+ 			switch (action)
+ 			{
++				case "lab":
++					var result = await new AutomationClient().RunActionAsync(x => x.LabCommand(File.ReadAllText(args[1]), args[2]));
++					Console.WriteLine(result);
++					break;
+ 				case "encode":
+ 					await EncodeAsync(ReadArguments(args));
+ 					break;
+--- a/VidCoderCommon/Services/AutomationClient.cs
++++ b/VidCoderCommon/Services/AutomationClient.cs
+@@ -38,7 +38,7 @@
+ 				betaString = "Beta";
+ 			}
+ 
+-			using (var client = new PipeClient<IVidCoderAutomation>(new NetJsonPipeSerializer(), "VidCoderAutomation" + betaString))
++			using (var client = new PipeClient<IVidCoderAutomation>(new NetJsonPipeSerializer(), CommonUtilities.AutomationPipeName + betaString))
+ 			{
+ 				await client.ConnectAsync().ConfigureAwait(false);
+ 				await client.InvokeAsync(action).ConfigureAwait(false);
+--- a/VidCoderCommon/Services/IVidCoderAutomation.cs
++++ b/VidCoderCommon/Services/IVidCoderAutomation.cs
+@@ -4,6 +4,8 @@
+ 
+ public interface IVidCoderAutomation
+ {
++	void LabCommand(string request, string responsePath);
++
+ 	void Encode(string source, string destination, string preset, string picker);
+ 
+ 	void EncodeWatchedFiles(string watchedFolderPath, string[] sourcePaths, string preset, string picker);
+--- a/VidCoderCommon/Utilities/CommonUtilities.cs
++++ b/VidCoderCommon/Utilities/CommonUtilities.cs
+@@ -10,9 +10,11 @@
+ 
+ public static class CommonUtilities
+ {
+-	public static readonly string FileWatcherPipeName = "VidCoderFileWatcher." + Environment.UserName;
++	public static readonly string FileWatcherPipeName = "VidCoderAPlusLabFileWatcher." + Environment.UserName;
+ 
+-	private const string AppDataFolderName = "VidCoder";
++	private const string AppDataFolderName = "VidCoderWorkbench";
++    public static string HostRoot => Environment.GetEnvironmentVariable("WORKBENCH_HOST_ROOT") ?? throw new InvalidOperationException("WORKBENCH_HOST_ROOT required");
++    public static string AutomationPipeName => "VidCoderWorkbench." + Environment.GetEnvironmentVariable("WORKBENCH_HOST_KEY");
+ 
+ 	public static bool Beta
+ 	{
+@@ -45,7 +47,7 @@
+ 		get
+ 		{
+ 			return Path.Combine(
+-				Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
++				Path.Combine(HostRoot, "local"),
+ 				VelopackAppId);
+ 		}
+ 	}
+@@ -54,7 +56,7 @@
+ 
+ 	public static string GetAppFolder(bool beta)
+ 	{
+-		string folder = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), AppDataFolderName);
++		string folder = Path.Combine(Path.Combine(HostRoot, "roaming"), AppDataFolderName);
+ 
+ 		if (beta)
+ 		{

@@ -1,0 +1,756 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string"/>
+              <xsd:attribute name="type" type="xsd:string"/>
+              <xsd:attribute name="mimetype" type="xsd:string"/>
+              <xsd:attribute ref="xml:space"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string"/>
+              <xsd:attribute name="name" type="xsd:string"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
+              <xsd:attribute ref="xml:space"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required"/>
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="TitleLabel" xml:space="preserve">
+    <value>標題:</value>
+  </data>
+  <data name="AddToQueueLabel" xml:space="preserve">
+    <value>新增至工作佇列</value>
+  </data>
+  <data name="AddMultipleTitlesToQueueLabel" xml:space="preserve">
+    <value>新增多個章節標題至工作佇列...</value>
+  </data>
+  <data name="OpenVideoFile" xml:space="preserve">
+    <value>開啟視訊檔...</value>
+  </data>
+  <data name="OpenDiscFolder" xml:space="preserve">
+    <value>開啟 DVD/藍光 資料夾...</value>
+  </data>
+  <data name="EnqueueMultipleFiles" xml:space="preserve">
+    <value>加入多個檔案至工作佇列...</value>
+  </data>
+  <data name="ToolsMenu" xml:space="preserve">
+    <value>工具</value>
+  </data>
+  <data name="ImportPreset" xml:space="preserve">
+    <value>匯入設定值...</value>
+  </data>
+  <data name="ExportPreset" xml:space="preserve">
+    <value>匯出設定值...</value>
+  </data>
+  <data name="Play" xml:space="preserve">
+    <value>播放</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>編輯</value>
+  </data>
+  <data name="OpenContainingFolder" xml:space="preserve">
+    <value>開啟所在資料夾</value>
+  </data>
+  <data name="ClearCompleted" xml:space="preserve">
+    <value>清除完成項目</value>
+  </data>
+  <data name="WindowsMenu" xml:space="preserve">
+    <value>視窗</value>
+    <comment>The label for the "Windows" menu that lists all the windows that can be opened (encoding, preview, log, etc)</comment>
+  </data>
+  <data name="EncodingSettingsMenuItem" xml:space="preserve">
+    <value>編碼設定</value>
+  </data>
+  <data name="PreviewMenuItem" xml:space="preserve">
+    <value>預覽</value>
+  </data>
+  <data name="LogMenuItem" xml:space="preserve">
+    <value>記錄</value>
+  </data>
+  <data name="HelpMenu" xml:space="preserve">
+    <value>説明</value>
+  </data>
+  <data name="VidCoderHomepageMenuItem" xml:space="preserve">
+    <value>VidCoder 首頁</value>
+  </data>
+  <data name="ReportABugMenuItem" xml:space="preserve">
+    <value>回報臭蟲</value>
+  </data>
+  <data name="AboutVidCoderMenuItem" xml:space="preserve">
+    <value>關於 VidCoder...</value>
+  </data>
+  <data name="Recent" xml:space="preserve">
+    <value>最近使用項目</value>
+  </data>
+  <data name="DragFilesHereLabel" xml:space="preserve">
+    <value>(或拖拉視訊檔案/資料夾至此)</value>
+  </data>
+  <data name="ScanErrorLabel" xml:space="preserve">
+    <value>掃描時發生錯誤。</value>
+  </data>
+  <data name="ChapterMarkersLabel" xml:space="preserve">
+    <value>章節編輯器:</value>
+  </data>
+  <data name="EditButton" xml:space="preserve">
+    <value>編輯...</value>
+  </data>
+  <data name="DestinationLabel" xml:space="preserve">
+    <value>輸出位置:</value>
+  </data>
+  <data name="DestinationToolTip" xml:space="preserve">
+    <value>點擊以編輯編碼檔案輸出位置。</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>停止</value>
+  </data>
+  <data name="Pause" xml:space="preserve">
+    <value>暫停</value>
+  </data>
+  <data name="MoveToTopMenuItem" xml:space="preserve">
+    <value>移至最上方</value>
+  </data>
+  <data name="MoveToBottomMenuItem" xml:space="preserve">
+    <value>移至最下方</value>
+  </data>
+  <data name="CustomizeColumnsMenuItem" xml:space="preserve">
+    <value>自訂欄位...</value>
+  </data>
+  <data name="CurrentFpsLabel" xml:space="preserve">
+    <value>目前 FPS:</value>
+  </data>
+  <data name="AverageFpsLabel" xml:space="preserve">
+    <value>平均 FPS:</value>
+  </data>
+  <data name="PickDiscFolderHelpText" xml:space="preserve">
+    <value>選擇 DVD 或藍光資料夾。</value>
+  </data>
+  <data name="EncodesInProgressExitWarning" xml:space="preserve">
+    <value>仍有編碼工作進行中，您確定要離開嗎?</value>
+  </data>
+  <data name="EncodesInProgressExitWarningTitle" xml:space="preserve">
+    <value>編碼進行中</value>
+  </data>
+  <data name="NoneParen" xml:space="preserve">
+    <value>(無)</value>
+  </data>
+  <data name="SaveChangesPresetMessage" xml:space="preserve">
+    <value>您想儲存目前的預設值變更嗎?</value>
+  </data>
+  <data name="SaveChangesPresetTitle" xml:space="preserve">
+    <value>儲存目前的設定值?</value>
+  </data>
+  <data name="DiscNotInDriveError" xml:space="preserve">
+    <value>碟片已移除，無法載入供編輯。</value>
+  </data>
+  <data name="PresetNameRestoredFromQueue" xml:space="preserve">
+    <value>自工作佇列中還原</value>
+  </data>
+  <data name="PresetNameRestoredFromCompleted" xml:space="preserve">
+    <value>自完成佇列中還原</value>
+  </data>
+  <data name="DestinationColumnHeader" xml:space="preserve">
+    <value>輸出位置</value>
+  </data>
+  <data name="StatusColumnHeader" xml:space="preserve">
+    <value>狀態</value>
+  </data>
+  <data name="ElapsedTimeColumnHeader" xml:space="preserve">
+    <value>經過時間</value>
+  </data>
+  <data name="PlayingVideoMessage" xml:space="preserve">
+    <value>播放視訊...</value>
+  </data>
+  <data name="FileDoesNotExist" xml:space="preserve">
+    <value>{0} 不存在。</value>
+  </data>
+  <data name="AngleLabel" xml:space="preserve">
+    <value>角度:</value>
+  </data>
+  <data name="ChaptersSummary" xml:space="preserve">
+    <value>/ {0}</value>
+  </data>
+  <data name="Queued" xml:space="preserve">
+    <value>工作佇列</value>
+  </data>
+  <data name="QueuedWithTotal" xml:space="preserve">
+    <value>工作佇列 ({0})</value>
+  </data>
+  <data name="CompletedWithTotal" xml:space="preserve">
+    <value>完成佇列 ({0})</value>
+  </data>
+  <data name="StoppedEncoding" xml:space="preserve">
+    <value>停止編碼。</value>
+  </data>
+  <data name="DeleteSourceFilesConfirmationMessage" xml:space="preserve">
+    <value>您確定要 {0} {1} 個原始檔 / 資料夾嗎?</value>
+    <comment>{0} is the verb, can be "recycle" or "delete"
+{1} is the number of files that will be removed</comment>
+  </data>
+  <data name="DeleteSourceFilesConfirmationTitle" xml:space="preserve">
+    <value>確認刪除</value>
+  </data>
+  <data name="QueueMultipleScanErrorTitle" xml:space="preserve">
+    <value>掃描視訊檔時出現錯誤</value>
+  </data>
+  <data name="StartedEncoding" xml:space="preserve">
+    <value>編碼已開始。</value>
+  </data>
+  <data name="DirectoryCreateErrorMessage" xml:space="preserve">
+    <value>無法建立輸出資料夾，錯誤詳情: {0}</value>
+  </data>
+  <data name="EncodeCompleted" xml:space="preserve">
+    <value>編碼已完成。</value>
+  </data>
+  <data name="EncodeCompleteBalloonTitle" xml:space="preserve">
+    <value>編碼已完成</value>
+  </data>
+  <data name="EncodeCompleteBalloonMessage" xml:space="preserve">
+    <value>VidCoder 已完成工作佇列中的所有作業。</value>
+  </data>
+  <data name="OutputPathNotValidMessage" xml:space="preserve">
+    <value>輸出路徑無效。</value>
+  </data>
+  <data name="OutputPathNotValidTitle" xml:space="preserve">
+    <value>路徑無效</value>
+  </data>
+  <data name="Encode" xml:space="preserve">
+    <value>編碼</value>
+  </data>
+  <data name="Resume" xml:space="preserve">
+    <value>繼續</value>
+  </data>
+  <data name="EtaLabel" xml:space="preserve">
+    <value>ETA:</value>
+  </data>
+  <data name="WhenDoneLabel" xml:space="preserve">
+    <value>完成時</value>
+  </data>
+  <data name="SourceOption_VideoFile" xml:space="preserve">
+    <value>視訊檔...</value>
+  </data>
+  <data name="SourceOption_DiscFolder" xml:space="preserve">
+    <value>DVD/藍光 資料夾...</value>
+  </data>
+  <data name="NewVersionDownloadStartedStatus" xml:space="preserve">
+    <value>版本 {0} 可使用，已開始下載更新檔。</value>
+  </data>
+  <data name="UpdateNotAppliedError" xml:space="preserve">
+    <value>更新並未套用，若您非手動取消更新，請嘗試手動安裝更新。</value>
+  </data>
+  <data name="CouldNotLoadPresetMessage" xml:space="preserve">
+    <value>無法載入設定值:</value>
+  </data>
+  <data name="CouldNotSavePresetMessage" xml:space="preserve">
+    <value>無法儲存設定值 '{0}':{1}{2}</value>
+  </data>
+  <data name="CouldNotCopyTextError" xml:space="preserve">
+    <value>無法複製文字。</value>
+  </data>
+  <data name="LaunchUrlError" xml:space="preserve">
+    <value>開啟 URL 時發生錯誤: {0}</value>
+  </data>
+  <data name="PresetImportErrorMessage" xml:space="preserve">
+    <value>匯入預設檔失敗，請至日誌檢查詳細資訊。</value>
+  </data>
+  <data name="ImportErrorTitle" xml:space="preserve">
+    <value>匯入錯誤</value>
+  </data>
+  <data name="PresetImportSuccessMessage" xml:space="preserve">
+    <value>已成功匯入設定值 {0}。</value>
+  </data>
+  <data name="PresetExportSuccessMessage" xml:space="preserve">
+    <value>已成功匯出設定值至 {0}。</value>
+  </data>
+  <data name="ExportPresetFilePickerText" xml:space="preserve">
+    <value>匯出設定值</value>
+  </data>
+  <data name="SaveChangesPickerMessage" xml:space="preserve">
+    <value>您想要儲存目前選取器的變更嗎?</value>
+  </data>
+  <data name="SaveChangesPickerTitle" xml:space="preserve">
+    <value>儲存目前的選取器?</value>
+  </data>
+  <data name="RevertConfirmMessage" xml:space="preserve">
+    <value>您想要還原所有未儲存的變更嗎?</value>
+  </data>
+  <data name="RevertConfirmTitle" xml:space="preserve">
+    <value>還原</value>
+  </data>
+  <data name="RemoveConfirmMessage" xml:space="preserve">
+    <value>您確定要刪除此項目嗎?</value>
+  </data>
+  <data name="RemoveConfirmTitle" xml:space="preserve">
+    <value>移除</value>
+  </data>
+  <data name="OutputDirectoryPickerText" xml:space="preserve">
+    <value>選擇編碼檔案的輸出資料夾。</value>
+  </data>
+  <data name="LengthPreviewLabel" xml:space="preserve">
+    <value>({0})</value>
+  </data>
+  <data name="ModifiedAffix" xml:space="preserve">
+    <value>(已修改)</value>
+  </data>
+  <data name="PlayingVideoStatus" xml:space="preserve">
+    <value>播放視訊中...</value>
+  </data>
+  <data name="OpeningFolderStatus" xml:space="preserve">
+    <value>開啟資料夾中...</value>
+  </data>
+  <data name="CloseVideoSourceToolTip" xml:space="preserve">
+    <value>關閉視訊來源</value>
+  </data>
+  <data name="UpdatesMenuItem" xml:space="preserve">
+    <value>更新...</value>
+  </data>
+  <data name="CbrAuto" xml:space="preserve">
+    <value>自動 CBR</value>
+  </data>
+  <data name="RangeBarToolTip" xml:space="preserve">
+    <value>左鍵點擊設定起始時間，右鍵點擊設定結束時間。</value>
+  </data>
+  <data name="QueueFormat_Chapters" xml:space="preserve">
+    <value>章節 {0}</value>
+  </data>
+  <data name="QueueFormat_Frames" xml:space="preserve">
+    <value>畫格 {0}-{1}</value>
+  </data>
+  <data name="QueueRangeAll" xml:space="preserve">
+    <value>全部</value>
+  </data>
+  <data name="CouldNotCopyLogError" xml:space="preserve">
+    <value>無法複製記錄: {0}{0}{1}</value>
+  </data>
+  <data name="OpenLog" xml:space="preserve">
+    <value>開啟記錄</value>
+  </data>
+  <data name="CopyLog" xml:space="preserve">
+    <value>複製記錄</value>
+  </data>
+  <data name="PresetDiscardConfirmMessage" xml:space="preserve">
+    <value>您尚未儲存變更，您確定要放棄變更並切換至其他的設定值嗎?</value>
+  </data>
+  <data name="PresetDiscardConfirmTitle" xml:space="preserve">
+    <value>放棄變更?</value>
+  </data>
+  <data name="RemoveFromQueueToolTip" xml:space="preserve">
+    <value>自佇列移除</value>
+  </data>
+  <data name="CouldNotSaveQueueMessage" xml:space="preserve">
+    <value>無法儲存佇列:{0}{1}</value>
+  </data>
+  <data name="ExportQueue" xml:space="preserve">
+    <value>匯出佇列...</value>
+  </data>
+  <data name="ExportQueueFilePickerText" xml:space="preserve">
+    <value>匯出佇列</value>
+  </data>
+  <data name="QueueImportErrorMessage" xml:space="preserve">
+    <value>匯入佇列檔失敗，請至日誌檢查詳細資訊。</value>
+  </data>
+  <data name="ImportPresetFilePickerTitle" xml:space="preserve">
+    <value>匯入設定檔</value>
+  </data>
+  <data name="ImportQueueFilePickerTitle" xml:space="preserve">
+    <value>匯入佇列檔</value>
+  </data>
+  <data name="ImportQueue" xml:space="preserve">
+    <value>匯入佇列...</value>
+  </data>
+  <data name="QueueExportSuccessMessage" xml:space="preserve">
+    <value>已成功匯出佇列至 {0}</value>
+  </data>
+  <data name="QueueImportSuccessMessage" xml:space="preserve">
+    <value>已成功匯入佇列。</value>
+  </data>
+  <data name="StopEncodeConfirmationTitle" xml:space="preserve">
+    <value>停止編碼?</value>
+  </data>
+  <data name="StopEncodeConfirmationMessage" xml:space="preserve">
+    <value>您確定想停止編碼嗎?</value>
+  </data>
+  <data name="AutoplayDiscConfirmationMessage" xml:space="preserve">
+    <value>關閉目前檔案並開啟光碟?</value>
+  </data>
+  <data name="EncodeDetailsMenuItem" xml:space="preserve">
+    <value>編碼詳細資訊</value>
+  </data>
+  <data name="RenameDatabaseFileLine2" xml:space="preserve">
+    <value>您想要重新命名既有檔案並以原檔名開始新工作嗎?</value>
+  </data>
+  <data name="RenameDatabaseFileLine1" xml:space="preserve">
+    <value>無法讀取資料庫檔案版本 {0}。VidCoder {1} 支援的最新版本為 {2}</value>
+    <comment>{0} is the version of the incompatible database file. {1} is the current version of VidCoder. {2} is the highest database version that is supported.</comment>
+  </data>
+  <data name="IncompatibleDatabaseFileTitle" xml:space="preserve">
+    <value>不相容的資料庫檔案</value>
+    <comment>Dialog title for a message explaining that the current database file is unsupported.</comment>
+  </data>
+  <data name="PickerMenuItem" xml:space="preserve">
+    <value>選取器</value>
+  </data>
+  <data name="CouldNotLoadPickerMessage" xml:space="preserve">
+    <value>無法載入選取器:</value>
+  </data>
+  <data name="SimilarTitlesToolTip" xml:space="preserve">
+    <value>{0} 個其他標題的時間長度與此接近。</value>
+    <comment>{0} is the number of titles that have a similar duration.</comment>
+  </data>
+  <data name="UseBackupDatabaseLine" xml:space="preserve">
+    <value>您已備份了版本 {0} 檔，你想要使用它嗎?</value>
+    <comment>{0} is the version of the database file you have a backup for.</comment>
+  </data>
+  <data name="VideoPlayError" xml:space="preserve">
+    <value>播放影片時發生錯誤。</value>
+  </data>
+  <data name="CustomVideoPlayerError" xml:space="preserve">
+    <value>無法在 {0} 找到自訂視訊播放器。</value>
+    <comment>{0} is the path to the custom video player.</comment>
+  </data>
+  <data name="EnqueueFolderOfVideoFiles" xml:space="preserve">
+    <value>排入視訊檔案資料夾...</value>
+  </data>
+  <data name="QueueMultipleScanErrorMessage" xml:space="preserve">
+    <value>某些掃描時發現錯誤的檔案未加入佇列:
+
+{0}</value>
+  </data>
+  <data name="FileSizeColumnHeader" xml:space="preserve">
+    <value>大小</value>
+    <comment>Used on the "completed encodes" tab, to label the column that shows the final output file size.</comment>
+  </data>
+  <data name="OpenAppDataFolder" xml:space="preserve">
+    <value>開啟程式檔案資料夾</value>
+    <comment>Menu choice for opening the application data folder (that holds the VidCoder database file, logs, etc)</comment>
+  </data>
+  <data name="RibbonEncodingGroupLabel" xml:space="preserve">
+    <value>編碼</value>
+  </data>
+  <data name="RibbonSettingsGroupLabel" xml:space="preserve">
+    <value>設定</value>
+  </data>
+  <data name="GlobalOptionsLabel" xml:space="preserve">
+    <value>全域選項</value>
+  </data>
+  <data name="EncodingSettingsButton" xml:space="preserve">
+    <value>編碼設定: {0}</value>
+    <comment>{0} is a placeholder for the name of the encoding preset currently selected.</comment>
+  </data>
+  <data name="EncodingSettingsButtonToolTip" xml:space="preserve">
+    <value>視訊及音訊編碼器、調整大小、過濾器、封裝格式</value>
+  </data>
+  <data name="OpenSourceRibbonButton" xml:space="preserve">
+    <value>開啟來源</value>
+  </data>
+  <data name="ImportExportRibbonButton" xml:space="preserve">
+    <value>匯入/匯出</value>
+    <comment>Label for ribbon button to import or export presets or queues</comment>
+  </data>
+  <data name="AddedSubtitleFromFile" xml:space="preserve">
+    <value>已成功由檔案 {0} 新增字幕</value>
+  </data>
+  <data name="OpenFormat" xml:space="preserve">
+    <value>開啟 {0}</value>
+    <comment>Format for opening a source. For example: "Open E:\ - THE_INCREDIBLES"</comment>
+  </data>
+  <data name="NoAudioDescription" xml:space="preserve">
+    <value>來源中找不到音訊。</value>
+  </data>
+  <data name="NoAudioSummary" xml:space="preserve">
+    <value>無音訊</value>
+    <comment>Summary text for when no audio tracks are found on the source</comment>
+  </data>
+  <data name="NoSubtitlesSummary" xml:space="preserve">
+    <value>無字幕</value>
+    <comment>Summary text for when no subtitle tracks are found on the source and no external subtitles have been added</comment>
+  </data>
+  <data name="DataTooOldRunVidCoderVersion" xml:space="preserve">
+    <value>您的資料太舊無法升級，請執行 VidCoder {0} 並升級至相容版本後再使用此版本。</value>
+    <comment>This is shown on app start when old data is detected.</comment>
+  </data>
+  <data name="BitrateColumn" xml:space="preserve">
+    <value>位元率</value>
+  </data>
+  <data name="SampleRateColumn" xml:space="preserve">
+    <value>取樣率</value>
+  </data>
+  <data name="ClearRecentFilesButtonToolTip" xml:space="preserve">
+    <value>清除最近使用檔案</value>
+  </data>
+  <data name="OpenSourceLabel" xml:space="preserve">
+    <value>開啟</value>
+    <comment>Label on top of the different options for opening video source on the startup screen.</comment>
+  </data>
+  <data name="ScanningSourceLabelFormat" xml:space="preserve">
+    <value>掃描 {0} 中...</value>
+    <comment>{0} is the name of the source being scanned.</comment>
+  </data>
+  <data name="RetryFailedItemsMenuItem" xml:space="preserve">
+    <value>重試所有失敗項目</value>
+  </data>
+  <data name="StartChapterAutomationName" xml:space="preserve">
+    <value>開始章節</value>
+    <comment>Narrator label for the chapter start combo box</comment>
+  </data>
+  <data name="EndChapterAutomationName" xml:space="preserve">
+    <value>結束章節</value>
+    <comment>Narrator label for the end chapter combo box</comment>
+  </data>
+  <data name="EditChaptersButtonAutomationName" xml:space="preserve">
+    <value>編輯章節</value>
+    <comment>Help text for screen readers for the Edit chapters button</comment>
+  </data>
+  <data name="ApplyCurrentEncodingSettings" xml:space="preserve">
+    <value>套用目前編碼設定</value>
+  </data>
+  <data name="OpenSourceFolderOption" xml:space="preserve">
+    <value>開啟來源資料夾</value>
+    <comment>Menu option to open the folder of the source file in the queue</comment>
+  </data>
+  <data name="WithCurrentJobsFormat" xml:space="preserve">
+    <value>目前工作: {0}</value>
+    <comment>Shown as options for the "When done" combo box for actions that trigger when currently encoding job(s) complete. This string is only used when there are multiple items queued.
+{0} is the encode complete action, ex "Shut down"</comment>
+  </data>
+  <data name="WithQueueFormat" xml:space="preserve">
+    <value>佇列 {0}</value>
+    <comment>Shown as options for the "When done" combo box for actions that trigger on queue completion. This string is only used when there are multiple items queued.
+{0} is the encode complete action, ex "Shut down"</comment>
+  </data>
+  <data name="VideoEncodingOptionsToolTip" xml:space="preserve">
+    <value>視訊編碼選項</value>
+  </data>
+  <data name="AudioEncodingOptionsToolTip" xml:space="preserve">
+    <value>音訊編碼選項</value>
+  </data>
+  <data name="RemoveFromQueueMenuItem" xml:space="preserve">
+    <value>由佇列移除</value>
+  </data>
+  <data name="ClearSucceededMenuItem" xml:space="preserve">
+    <value>清除成功項目</value>
+  </data>
+  <data name="ClearFailedMenuItem" xml:space="preserve">
+    <value>清除失敗項目</value>
+  </data>
+  <data name="ClearQueueConfirmationMessage" xml:space="preserve">
+    <value>您確定要自佇列移除所有項目嗎?</value>
+  </data>
+  <data name="RemoveAllFomQueueMenuItem" xml:space="preserve">
+    <value>自佇列移除所有項目</value>
+  </data>
+  <data name="EncodeCompleteActionAbortedDueToErrorsMessage" xml:space="preserve">
+    <value>編碼成功動作因錯誤發生而未執行，您可以在編碼結果列表中檢視。</value>
+  </data>
+  <data name="AudioPickerButtonToolTip" xml:space="preserve">
+    <value>自動選取音軌...</value>
+  </data>
+  <data name="SubtitlePickerButtonToolTip" xml:space="preserve">
+    <value>自動選取字幕軌...</value>
+  </data>
+  <data name="AudioSubtitleTrackColumnHeader" xml:space="preserve">
+    <value>軌</value>
+    <comment>Column header for the audio or subtitle track summary. This is an an auto-generated summary that includes language, format, etc.</comment>
+  </data>
+  <data name="AudioTrackNameAutomationName" xml:space="preserve">
+    <value>音軌名稱</value>
+    <comment>Narrator label for the audio track name text box.</comment>
+  </data>
+  <data name="SubtitleNameAutomationName" xml:space="preserve">
+    <value>字幕名稱</value>
+    <comment>Narrator label for the subtitle name text box.</comment>
+  </data>
+  <data name="CouldNotRecycleFile" xml:space="preserve">
+    <value>將檔案移至資源回收桶時發生錯誤。</value>
+  </data>
+  <data name="DestinationAutomaticToolTip" xml:space="preserve">
+    <value>輸出位置已自動設定，點擊以編輯設定。</value>
+  </data>
+  <data name="DestinationManualToolTip" xml:space="preserve">
+    <value>輸出位置已手動設定，點擊以回復為自動設定。</value>
+  </data>
+  <data name="CompareAgainstOriginal" xml:space="preserve">
+    <value>與原始比較</value>
+  </data>
+  <data name="CompareEncodedLabel" xml:space="preserve">
+    <value>已編碼</value>
+    <comment>Label for the encoded video when comparing original vs encoded</comment>
+  </data>
+  <data name="CompareOriginalLabel" xml:space="preserve">
+    <value>原版</value>
+    <comment>Label for the original video when comparing original vs encoded</comment>
+  </data>
+  <data name="CompareWindowHelpText" xml:space="preserve">
+    <value>點擊或按住 Ctrl 以顯示編碼版本。</value>
+  </data>
+  <data name="CompareWindowTitleFormat" xml:space="preserve">
+    <value>視訊比較: {0} - {1}</value>
+    <comment>Title for the Video compare window.
+{0} is a string indicating if it's original or encoded.
+{1} is the file name, e.g. MyFile.mkv</comment>
+  </data>
+  <data name="MuteAutomationName" xml:space="preserve">
+    <value>靜音</value>
+    <comment>Text for screen readers for the mute button on video playback</comment>
+  </data>
+  <data name="UnmuteAutomationName" xml:space="preserve">
+    <value>取消靜音</value>
+    <comment>Text for screen readers for the unmute button on video playback</comment>
+  </data>
+  <data name="AutoPauseLowBattery" xml:space="preserve">
+    <value>低電量時自動暫停。</value>
+  </data>
+  <data name="AutoPauseLowDiskSpace" xml:space="preserve">
+    <value>磁碟容量低於 {0}GB 時自動暫停</value>
+    <comment>{0} is the disk space threshold for auto-pause in GB</comment>
+  </data>
+  <data name="AutoPauseProcessDetected" xml:space="preserve">
+    <value>自動暫停若偵測到處理程序: {0}</value>
+    <comment>{0} is the name of the process we were waiting for to pause</comment>
+  </data>
+  <data name="AutoPauseResumeBattery" xml:space="preserve">
+    <value>連接電源時自動繼續作業。</value>
+  </data>
+  <data name="AutoPauseResumeDiskSpace" xml:space="preserve">
+    <value>磁碟容量有空間時自動繼續作業。</value>
+  </data>
+  <data name="AutoPauseResumeProcess" xml:space="preserve">
+    <value>若指定處理程序結束自動繼續作業。</value>
+  </data>
+  <data name="Win7DeprecationWarning" xml:space="preserve">
+    <value>VidCoder 不再支援 Windows 7 和 8。
+
+您可以繼續使用 VidCoder 但風險自負，某些功能可能無法動作或產生其他的問題，而我們不再提供任何支援服務。
+
+v5 為在 Windows 7/8 上測試過的最新版本。
+
+此警告只會顯示兩次。</value>
+  </data>
+  <data name="RemoveSourceFiles_Delete" xml:space="preserve">
+    <value>刪除</value>
+    <comment>Plugged into DeleteSourceFilesConfirmationMessage when talking about deleting or recycling files.</comment>
+  </data>
+  <data name="RemoveSourceFiles_Recycle" xml:space="preserve">
+    <value>回收</value>
+    <comment>Plugged into DeleteSourceFilesConfirmationMessage when talking about deleting or recycling files.</comment>
+  </data>
+  <data name="RequestFeatureMenuItem" xml:space="preserve">
+    <value>建議功能</value>
+  </data>
+  <data name="CopyLogAndReportMenuItem" xml:space="preserve">
+    <value>複製記錄檔並回報問題</value>
+  </data>
+  <data name="WatcherMenuItem" xml:space="preserve">
+    <value>監看</value>
+  </data>
+  <data name="QueueProgressLabel" xml:space="preserve">
+    <value>佇列 {0}/{1}:</value>
+    <comment>{0} is the current job number for scanning and adding an item to the queue
+{1} is the total number of scanned items this session</comment>
+  </data>
+  <data name="NewVersionDownloadFinishedSilentStatus" xml:space="preserve">
+    <value>版本 {0} 已下載完成，將於下次啟動時套用。</value>
+  </data>
+  
+</root>

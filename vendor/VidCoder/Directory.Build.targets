@@ -1,0 +1,6 @@
+<Project>
+  <!-- Allow local on-access scanner to release the just-produced WPF temporary assembly. -->
+  <Target Name="WorkbenchWaitForWpfAssembly" BeforeTargets="MarkupCompilePass2" Condition="'$(MSBuildProjectName)' == 'VidCoder'">
+    <Exec Command="powershell -NoProfile -Command Start-Sleep -Seconds 8" />
+  </Target>
+</Project>

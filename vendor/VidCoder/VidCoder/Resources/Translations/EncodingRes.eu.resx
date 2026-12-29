@@ -1,0 +1,804 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string"/>
+              <xsd:attribute name="type" type="xsd:string"/>
+              <xsd:attribute name="mimetype" type="xsd:string"/>
+              <xsd:attribute ref="xml:space"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string"/>
+              <xsd:attribute name="name" type="xsd:string"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
+              <xsd:attribute ref="xml:space"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required"/>
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Save" xml:space="preserve">
+    <value>Gorde</value>
+  </data>
+  <data name="SaveAs" xml:space="preserve">
+    <value>Gorde Honela...</value>
+  </data>
+  <data name="Revert" xml:space="preserve">
+    <value>Leheneratu</value>
+  </data>
+  <data name="Audio_DrcToolTip" xml:space="preserve">
+    <value>Maila Dinamiko Konpresioa. Baliozko balioak dira 0-4.
+
+Maila dinamiko zabala duen audio iturburu baterako (sekuentzia oso ozenak eta oso bigunak), GZD-k maila hau "konprimitzea" ahalbidetzen dizu zati ozenak bigunagoak eta zati bigunak ozenagoak egiteko.</value>
+  </data>
+  <data name="Audio_GainToolTip" xml:space="preserve">
+    <value>Handitu edo arindu audioa kodeatu aurretik. Baliozko balioak dira -20 eta +20 dB artean.</value>
+  </data>
+  <data name="IncludeChapterMarkersToolTip" xml:space="preserve">
+    <value>Barneratu atal markatzaileak sarrera bideotik kodeatutako bideoan.</value>
+  </data>
+  <data name="IPod5GSupportToolTip" xml:space="preserve">
+    <value>Agiriari iPod zaharrek H.264 bideoa aldiberetzeko behar duten markatzaile bat ezartzen dio.</value>
+  </data>
+  <data name="PixelAspectRatioToolTip" xml:space="preserve">
+    <value>Eskuz adierazi Pixel Ikuspegi Maila.</value>
+  </data>
+  <data name="Video_QualityTargetToolTip" xml:space="preserve">
+    <value>Ezarri desiratutako ontasun ezaugarria. Bideo kodeatzaile bakoitzak erabiltzen duen neurria ezberdina da.</value>
+  </data>
+  <data name="WebOptimizedToolTip" xml:space="preserve">
+    <value>Antolatu agiria hobeto irakurtzeko jeisketa aurrerakor bat bezala.</value>
+  </data>
+  <data name="ProfileToolTip" xml:space="preserve">
+    <value>Mugatu profila irtera jarioara. Profil bat adierazten baduzu, honek beste ezarpen guztiak ezeztatzen ditu, hortaz erabiltzen baduzu, jario bateragarri bermatu bat izango duzu..
+
+Hau ezarri beharra duzu zure irakurketa gailuak profil zehatz bat bakarrik sostengatzen duela jakinez gero.</value>
+  </data>
+  <data name="X264TuneToolTip" xml:space="preserve">
+    <value>Sintonizazio aukerak zure sarrera edukiarekin gehiago egokitzeko. Sintonizazio bat adierazten baduzu, aldaketak Aurrezarpenaren ondoren baina beste parametro guztien aurretik ezarriko dira.</value>
+  </data>
+  <data name="ContainerLabel" xml:space="preserve">
+    <value>Edukiontzia:</value>
+  </data>
+  <data name="ExtensionLabel" xml:space="preserve">
+    <value>Luzapena:</value>
+  </data>
+  <data name="WebOptimizedCheckBox" xml:space="preserve">
+    <value>Web egokitzapena</value>
+  </data>
+  <data name="Ipod5GSupportCheckBox" xml:space="preserve">
+    <value>iPod 5G sostengua</value>
+  </data>
+  <data name="IncludeChapterMarkersCheckBox" xml:space="preserve">
+    <value>Barneratu atal markatzaileak</value>
+  </data>
+  <data name="TabHeader_Sizing" xml:space="preserve">
+    <value>Neurriraketa</value>
+  </data>
+  <data name="TabHeader_VideoFilters" xml:space="preserve">
+    <value>Bideo Iragazkiak</value>
+  </data>
+  <data name="TabHeader_VideoEncoding" xml:space="preserve">
+    <value>Bideo Kodeaketa</value>
+  </data>
+  <data name="TabHeader_AudioEncoding" xml:space="preserve">
+    <value>Audio Kodeaketa</value>
+  </data>
+  <data name="Rename" xml:space="preserve">
+    <value>Berrizendatu</value>
+  </data>
+  <data name="Input" xml:space="preserve">
+    <value>Sarrera</value>
+  </data>
+  <data name="AutoCaption" xml:space="preserve">
+    <value>(berez)</value>
+  </data>
+  <data name="NoneCaption" xml:space="preserve">
+    <value>(ezer ez)</value>
+  </data>
+  <data name="StorageResolutionLabel" xml:space="preserve">
+    <value>Biltegiratze Bereizmena:</value>
+  </data>
+  <data name="PixelAspectRatioLabel" xml:space="preserve">
+    <value>Pixel Ikuspegi Maila:</value>
+  </data>
+  <data name="DisplayResolutionLabel" xml:space="preserve">
+    <value>Erakuspen Bereizmena:</value>
+  </data>
+  <data name="SizingLabel" xml:space="preserve">
+    <value>Neurriraketa</value>
+  </data>
+  <data name="WidthLabel" xml:space="preserve">
+    <value>Zabal:</value>
+  </data>
+  <data name="HeightLabel" xml:space="preserve">
+    <value>Garai:</value>
+  </data>
+  <data name="MaxWidthLabel" xml:space="preserve">
+    <value>Geh. Zabalera:</value>
+  </data>
+  <data name="MaxHeightLabel" xml:space="preserve">
+    <value>Geh. Garaiera:</value>
+  </data>
+  <data name="OutputLabel" xml:space="preserve">
+    <value>Irteera</value>
+  </data>
+  <data name="CroppingLabel" xml:space="preserve">
+    <value>Mozketa</value>
+  </data>
+  <data name="DetelecineLabel" xml:space="preserve">
+    <value>Detelecine:</value>
+  </data>
+  <data name="DeinterlaceLabel" xml:space="preserve">
+    <value>Ez-elkarlotura:</value>
+  </data>
+  <data name="DenoiseLabel" xml:space="preserve">
+    <value>Zaratakentzea:</value>
+  </data>
+  <data name="DeblockLabel" xml:space="preserve">
+    <value>Desblokeaketa:</value>
+  </data>
+  <data name="GrayscaleCheckBox" xml:space="preserve">
+    <value>Urdinabar kodeaketa</value>
+  </data>
+  <data name="TypeLabel" xml:space="preserve">
+    <value>Mota:</value>
+  </data>
+  <data name="ShortFramerateLabel" xml:space="preserve">
+    <value>Frameneurria:</value>
+  </data>
+  <data name="CodecLabel" xml:space="preserve">
+    <value>Kodeka:</value>
+  </data>
+  <data name="FramerateLabel" xml:space="preserve">
+    <value>Frameneurria (FS-ko):</value>
+  </data>
+  <data name="ConstantFramerateRadioButton" xml:space="preserve">
+    <value>Frameneurri Aldagaitza</value>
+  </data>
+  <data name="Quality" xml:space="preserve">
+    <value>Ontasuna</value>
+  </data>
+  <data name="TwoPassEncodingCheckBox" xml:space="preserve">
+    <value>2-pasaldiko Kodeaketa</value>
+  </data>
+  <data name="TurboFirstPassCheckBox" xml:space="preserve">
+    <value>1. Pasaldia Turboa</value>
+  </data>
+  <data name="TargetSizeRadioButton" xml:space="preserve">
+    <value>Xede Neurria (MB)</value>
+  </data>
+  <data name="AverageBitrateRadioButton" xml:space="preserve">
+    <value>Bb. Bitneurria (kbs)</value>
+  </data>
+  <data name="ConstantQualityRadioButton" xml:space="preserve">
+    <value>Ontasun Aldagaitza</value>
+  </data>
+  <data name="ProfileLabel" xml:space="preserve">
+    <value>Profila:</value>
+  </data>
+  <data name="PresetLabel" xml:space="preserve">
+    <value>Aurrezarpena:</value>
+  </data>
+  <data name="TuneLabel" xml:space="preserve">
+    <value>Sintonizazioa:</value>
+  </data>
+  <data name="Profile_baseline" xml:space="preserve">
+    <value>Ohinarrizkoa</value>
+  </data>
+  <data name="Profile_main" xml:space="preserve">
+    <value>Nagusia</value>
+  </data>
+  <data name="Profile_high" xml:space="preserve">
+    <value>Handia</value>
+  </data>
+  <data name="Preset_UltraFast" xml:space="preserve">
+    <value>Ultra Azkarra</value>
+  </data>
+  <data name="Preset_SuperFast" xml:space="preserve">
+    <value>Super Azkarra</value>
+  </data>
+  <data name="Preset_VeryFast" xml:space="preserve">
+    <value>Oso Azkarra</value>
+  </data>
+  <data name="Preset_Faster" xml:space="preserve">
+    <value>Azkarragoa</value>
+  </data>
+  <data name="Preset_Fast" xml:space="preserve">
+    <value>Azkarra</value>
+  </data>
+  <data name="Preset_Medium" xml:space="preserve">
+    <value>Ertaina</value>
+  </data>
+  <data name="Preset_Slow" xml:space="preserve">
+    <value>Astiroa</value>
+  </data>
+  <data name="Preset_Slower" xml:space="preserve">
+    <value>Astiroagoa</value>
+  </data>
+  <data name="Preset_VerySlow" xml:space="preserve">
+    <value>Oso Astiroa</value>
+  </data>
+  <data name="Preset_Placebo" xml:space="preserve">
+    <value>Plazeboa</value>
+  </data>
+  <data name="Tune_film" xml:space="preserve">
+    <value>Filma</value>
+  </data>
+  <data name="Tune_animation" xml:space="preserve">
+    <value>Animazioa</value>
+  </data>
+  <data name="Tune_grain" xml:space="preserve">
+    <value>Garaua</value>
+  </data>
+  <data name="Tune_stillimage" xml:space="preserve">
+    <value>Irudi Finkoa</value>
+  </data>
+  <data name="Tune_psnr" xml:space="preserve">
+    <value>PSNR</value>
+  </data>
+  <data name="Tune_ssim" xml:space="preserve">
+    <value>SSIM</value>
+  </data>
+  <data name="Tune_fastdecode" xml:space="preserve">
+    <value>Dekodeaketa Azkarra</value>
+  </data>
+  <data name="Tune_zerolatency" xml:space="preserve">
+    <value>Zero Latentzia</value>
+  </data>
+  <data name="FpsFormat" xml:space="preserve">
+    <value>{0:0.###} FS-ko</value>
+  </data>
+  <data name="CfrSameAsSourceToolTip" xml:space="preserve">
+    <value>Zerrendatutako frameneurria erabiltzen du iturburu izenburutik frameneurri aldagaitz baterako.</value>
+  </data>
+  <data name="CfrToolTip" xml:space="preserve">
+    <value>Erabili frame neurri aldagaitza.</value>
+  </data>
+  <data name="VfrSameAsSourceToolTip" xml:space="preserve">
+    <value>Frameneurri aldakorra ahalbidetzen du. Iturburuak frame neurri aldakorra badu, ezarpen honek horri heutsiko dio. Ohartu zenbait irakurgailuk ez dutela frame neurri aldakorrik sostengatzen.</value>
+  </data>
+  <data name="VfrPeakFramerateToolTip" xml:space="preserve">
+    <value>Frameneurri aldakorra ahalbidetzen du eta adierazitako neurria erabiltzen du gailur bezala. Iturburuak frame neurri aldakorra badu, ezarpen honek horri heutsiko dio. Ohartu zenbait irakurgailuk ez dutela frame neurri aldakorrik sostengatzen.</value>
+  </data>
+  <data name="VfrChoice" xml:space="preserve">
+    <value>Frameneurri Aldakorra</value>
+  </data>
+  <data name="VfrPeakChoice" xml:space="preserve">
+    <value>Gailur Frameneurria (FMA)</value>
+  </data>
+  <data name="HighQuality" xml:space="preserve">
+    <value>Ontasun handia</value>
+  </data>
+  <data name="LowQuality" xml:space="preserve">
+    <value>Ontasun apala</value>
+  </data>
+  <data name="SameAsSource" xml:space="preserve">
+    <value>Iturburua bezala</value>
+  </data>
+  <data name="AddAudioEncodingButton" xml:space="preserve">
+    <value>Gehitu audio kodeaketa</value>
+  </data>
+  <data name="NoTracksPlaceholder" xml:space="preserve">
+    <value>(Biderik ez)</value>
+  </data>
+  <data name="TargetStream" xml:space="preserve">
+    <value>Xede Jarioa</value>
+  </data>
+  <data name="MixdownLabel" xml:space="preserve">
+    <value>Behera-nahask:</value>
+  </data>
+  <data name="SampleRateLabel" xml:space="preserve">
+    <value>Lagin Neurria:</value>
+  </data>
+  <data name="BitrateLabel" xml:space="preserve">
+    <value>Bitneurria:</value>
+  </data>
+  <data name="CompressionLabel" xml:space="preserve">
+    <value>Konpresioa:</value>
+  </data>
+  <data name="GainLabel" xml:space="preserve">
+    <value>Irabazia (dB):</value>
+  </data>
+  <data name="DrcLabel" xml:space="preserve">
+    <value>GZD:</value>
+  </data>
+  <data name="NameLabel" xml:space="preserve">
+    <value>Izena:</value>
+  </data>
+  <data name="AscendingQualityToolTip" xml:space="preserve">
+    <value>Balio handiek ontasun handia esanahi dute.</value>
+  </data>
+  <data name="DescendingQualityToolTip" xml:space="preserve">
+    <value>Balio apalek ontasun apala esanahi dute.</value>
+  </data>
+  <data name="AudioQualityToolTip" xml:space="preserve">
+    <value>Xede audio ontasuna. {0} Baliozko balioak dira {1} eta {2} artean.</value>
+  </data>
+  <data name="AscendingCompressionToolTip" xml:space="preserve">
+    <value>Balio handiek konpresio handia esanahi dute: ontasun hobea/neurri txikiagoa baina kodeaketa denbora luzeak.</value>
+  </data>
+  <data name="DescendingCompressionToolTip" xml:space="preserve">
+    <value>Balio apalek konpresio handia esanahi dute: ontasun hobea/neurri txikiagoa baina kodeaketa denbora luzeak.</value>
+  </data>
+  <data name="AudioCompressionToolTip" xml:space="preserve">
+    <value>Ezartzeko konpresio kopurua. {0} Baliozko balioak dira {1} eta {2} artean.</value>
+  </data>
+  <data name="AudioEncoder_vorbis" xml:space="preserve">
+    <value>Vorbis</value>
+  </data>
+  <data name="Mixdown_5point1" xml:space="preserve">
+    <value>5.1 Bide</value>
+  </data>
+  <data name="Mixdown_5_2_lfe" xml:space="preserve">
+    <value>7.1 (5AU/2AT/BME)</value>
+  </data>
+  <data name="Mixdown_dpl1" xml:space="preserve">
+    <value>Dolby Surround</value>
+  </data>
+  <data name="Mixdown_dpl2" xml:space="preserve">
+    <value>Dolby Pro Logic II</value>
+  </data>
+  <data name="Mixdown_left_only" xml:space="preserve">
+    <value>Monoa (Ezkerra Bakarrik)</value>
+  </data>
+  <data name="Mixdown_mono" xml:space="preserve">
+    <value>Monoa</value>
+  </data>
+  <data name="Mixdown_right_only" xml:space="preserve">
+    <value>Monoa (Eskuina Bakarrik)</value>
+  </data>
+  <data name="Mixdown_stereo" xml:space="preserve">
+    <value>Estereoa</value>
+  </data>
+  <data name="Bitrate" xml:space="preserve">
+    <value>Bitneurria</value>
+  </data>
+  <data name="DefaultFormat" xml:space="preserve">
+    <value>{0} (Berezkoa)</value>
+  </data>
+  <data name="LevelToolTip" xml:space="preserve">
+    <value>Adierazitako H.264 maila ezarri eta betetzea zihurtatzen du.
+
+Beste ezarpen guztiak ezeztatzen ditu.</value>
+  </data>
+  <data name="Profile_high444" xml:space="preserve">
+    <value>Handia 4:4:4 Iragarlea</value>
+  </data>
+  <data name="VideoCodecLabel" xml:space="preserve">
+    <value>Bideo Kodeka:</value>
+  </data>
+  <data name="Video" xml:space="preserve">
+    <value>Bideoa</value>
+  </data>
+  <data name="LevelLabel" xml:space="preserve">
+    <value>Maila:</value>
+  </data>
+  <data name="MoreSettingsLabel" xml:space="preserve">
+    <value>Ezarpen Gehiago:</value>
+  </data>
+  <data name="Track" xml:space="preserve">
+    <value>Bidea</value>
+  </data>
+  <data name="Source" xml:space="preserve">
+    <value>Iturburua</value>
+  </data>
+  <data name="Encoder" xml:space="preserve">
+    <value>Kodeatzailea</value>
+  </data>
+  <data name="ChannelLayout" xml:space="preserve">
+    <value>Bide Antolakuntza</value>
+  </data>
+  <data name="SampleRate" xml:space="preserve">
+    <value>Lagin Neurria</value>
+  </data>
+  <data name="Modifiers" xml:space="preserve">
+    <value>Aldatzaileak</value>
+  </data>
+  <data name="RemoveAudioEncodingToolTip" xml:space="preserve">
+    <value>Kendu audio kodeaketa</value>
+  </data>
+  <data name="AutoPassthroughFallbackLabel" xml:space="preserve">
+    <value>Atzerabidea:</value>
+  </data>
+  <data name="AutoPassthroughFallbackToolTip" xml:space="preserve">
+    <value>Igaropenak ez du lan egiten audio kodek guztiekin. Honek kodeatzaileari atzera egiteko adierazten dio bidea ezin bada igaropenez egin.</value>
+  </data>
+  <data name="EncoderSettings" xml:space="preserve">
+    <value>Kodeatzaile Ezarpenak</value>
+  </data>
+  <data name="ScaleMethod_Lanczos" xml:space="preserve">
+    <value>Lanczos</value>
+  </data>
+  <data name="ScaleMethod_BicubicOpenCL" xml:space="preserve">
+    <value>Bikubikoa (OpenCL)</value>
+  </data>
+  <data name="QsvPreset_Speed" xml:space="preserve">
+    <value>Abiadura</value>
+  </data>
+  <data name="QsvPreset_Balanced" xml:space="preserve">
+    <value>Orekatua</value>
+  </data>
+  <data name="QsvPreset_Quality" xml:space="preserve">
+    <value>Ontasuna</value>
+  </data>
+  <data name="PresetToolTip" xml:space="preserve">
+    <value>Aldatu konpresio eraginkortasuna kodeaketa abiaduraren aurka ezeztatzeko.</value>
+  </data>
+  <data name="AudioEncoder_Passthrough" xml:space="preserve">
+    <value>Igaropena</value>
+  </data>
+  <data name="Passthrough_auto" xml:space="preserve">
+    <value>Berez</value>
+  </data>
+  <data name="PassthroughScopeToolTip" xml:space="preserve">
+    <value>Igaropenean zein sarrera kodek ezarriko diren adierazten du.</value>
+  </data>
+  <data name="FlipHorizontalCheckBox" xml:space="preserve">
+    <value>Itzulikatu etzanka</value>
+  </data>
+  <data name="FlipVerticalCheckBox" xml:space="preserve">
+    <value>Itzulikatu zutika</value>
+  </data>
+  <data name="Rotation_Clockwise90" xml:space="preserve">
+    <value>Ordulari-norantza 90°</value>
+  </data>
+  <data name="Rotation_Counterclockwise90" xml:space="preserve">
+    <value>Ordulari-aurkako norantza 90°</value>
+  </data>
+  <data name="Rotation_180" xml:space="preserve">
+    <value>180°</value>
+  </data>
+  <data name="RotationToolTip" xml:space="preserve">
+    <value>Itzulikatu irudia. Neurriratze eta mozketa guztien ondoren ezartzen da.</value>
+  </data>
+  <data name="FlipHorizontalToolTip" xml:space="preserve">
+    <value>Itzulikatu argazkia etzanka. Hau edozein itzulikapenen aurretik ezartzen da.</value>
+  </data>
+  <data name="FlipVerticalToolTip" xml:space="preserve">
+    <value>Itzulikatu argazkia zutika. Hau edozein itzulikapenen aurretik ezartzen da.</value>
+  </data>
+  <data name="PassthroughIfPossibleCheckBox" xml:space="preserve">
+    <value>Igaropena ahal bada</value>
+  </data>
+  <data name="PassthroughIfPossibleToolTip" xml:space="preserve">
+    <value>Sarrera bidea bat badator kodekarekin igaro egingo da kodeatu ordez.</value>
+  </data>
+  <data name="RotationLabel" xml:space="preserve">
+    <value>Itzulikapena:</value>
+  </data>
+  <data name="ClosePresetsListToolTip" xml:space="preserve">
+    <value>Itxi aurrezarpen zerrenda</value>
+  </data>
+  <data name="OpenPresetsListToolTip" xml:space="preserve">
+    <value>Ireki aurrezarpen zerrenda</value>
+  </data>
+  <data name="DefaultChapterName" xml:space="preserve">
+    <value>Atala {0}</value>
+    <comment>What a chapter will be named when not given a custom name. {0} is the chapter number.</comment>
+  </data>
+  <data name="PassthroughSettingsLabel" xml:space="preserve">
+    <value>Igaropen Ezarpenak</value>
+  </data>
+  <data name="PassthroughMaskLabel" xml:space="preserve">
+    <value>Ahalbidetu igaropena honentzat:</value>
+  </data>
+  <data name="InterlaceDetectionLabel" xml:space="preserve">
+    <value>Elkarlotura Atzematea:</value>
+  </data>
+  <data name="ModeLabel" xml:space="preserve">
+    <value>Modua:</value>
+    <comment>Label for the sizing or padding mode.</comment>
+  </data>
+  <data name="AnamorphicCheckbox" xml:space="preserve">
+    <value>Erabili Anamorfikoa</value>
+  </data>
+  <data name="SizingModeManual" xml:space="preserve">
+    <value>Eskuz</value>
+    <comment>Choice for the user to enter all sizing information manually.</comment>
+  </data>
+  <data name="UpscaleMaxFormat" xml:space="preserve">
+    <value>Gora-eskalatzea {0}x geh</value>
+    <comment>Label for scaling option to allow upscaling, but only to a particular multiple of the source resolution. {0} is the multiple, e.g. 2, 3 or 4</comment>
+  </data>
+  <data name="ScalingMode_DownscaleOnly" xml:space="preserve">
+    <value>Behera-eskalatzea bakarrik</value>
+  </data>
+  <data name="ScalingMode_Fill" xml:space="preserve">
+    <value>Eskalatu gora/behera xedera</value>
+  </data>
+  <data name="ScalingModeLabel" xml:space="preserve">
+    <value>Eskalatze modua:</value>
+  </data>
+  <data name="PaddingMode_Fill" xml:space="preserve">
+    <value>Bete</value>
+  </data>
+  <data name="PaddingMode_Width" xml:space="preserve">
+    <value>Zabalera</value>
+  </data>
+  <data name="PaddingMode_Height" xml:space="preserve">
+    <value>Garaiera</value>
+  </data>
+  <data name="TargetWidthLabel" xml:space="preserve">
+    <value>Xede Zabalera:</value>
+  </data>
+  <data name="TargetHeightLabel" xml:space="preserve">
+    <value>Xede Garaiera:</value>
+  </data>
+  <data name="PadColorLabel" xml:space="preserve">
+    <value>Margoa:</value>
+  </data>
+  <data name="AnamorphicToolTip" xml:space="preserve">
+    <value>Anamorfikoa gaituta dagoela, pixel ez-laukituak ahalbidetzen dira. Honek biltegiratze emaitza eraginkorragoak eman ditzake, baina ez dute irakurgailu guztiek sostengatzen.</value>
+  </data>
+  <data name="ResolutionLabel" xml:space="preserve">
+    <value>Bereizmena:</value>
+    <comment>Label for a video resolution in pixels.</comment>
+  </data>
+  <data name="CustomFilterToolTipFormatPart" xml:space="preserve">
+    <value>Heuskarria: key1=value1:key2=value2:...</value>
+    <comment>The "format" portion of the custom filter tooltip. When translating, keep the = and : the same and only replace "key1", "value2", etc.</comment>
+  </data>
+  <data name="CustomFilterToolTipKeysLabel" xml:space="preserve">
+    <value>Gakoak:</value>
+    <comment>The label for the "keys" portion of the custom filter tooltip.</comment>
+  </data>
+  <data name="PaddingLabel" xml:space="preserve">
+    <value>Tartea</value>
+  </data>
+  <data name="AlignAVStartCheckBox" xml:space="preserve">
+    <value>Lerrokatu A/B Hasiera</value>
+  </data>
+  <data name="AlignAVStartCheckBoxToolTip" xml:space="preserve">
+    <value>Audio eta bideo jario guztien denbora-irarketak lerrokatzen ditu frame hutsak txertatuz edo frameak erorraraziz. Audio/bideo aldiberetzea hobetu dezake MP4 edizio zerrendarik ez dute irakurgailu hautsietan.</value>
+  </data>
+  <data name="TabHeader_Container" xml:space="preserve">
+    <value>Edukiontzia</value>
+  </data>
+  <data name="WindowTitle" xml:space="preserve">
+    <value>Kodeaketa aurrezarpena: {0}</value>
+    <comment>Label for the encoding settings window.</comment>
+  </data>
+  <data name="AudioEncoder_none" xml:space="preserve">
+    <value>Ezer ez</value>
+    <comment>Label for the choice to use no audio encoder. Used in fallback selection.</comment>
+  </data>
+  <data name="SizingModeToolTip" xml:space="preserve">
+    <value>Berezgaitasunez neurria zure ordez hautatuko du emaniko murrizketetan ohinarrituz. Eskuz-ek neurri bereizi bat eta pixel ikuspegi maila sartzea eskatuko dizu.</value>
+  </data>
+  <data name="SharpenLabel" xml:space="preserve">
+    <value>Zorrotza</value>
+  </data>
+  <data name="DeblockToolTip" xml:space="preserve">
+    <value>Deblokeatzeak kalitate gutxiko bideo konpresioak eragindako blokeatzeak gutxitzen ditu.</value>
+  </data>
+  
+  <data name="DenoiseToolTip" xml:space="preserve">
+    <value>Zarata-kentzeak zarataren eta bikorraren agerpenak gutxitzen edo kentzen ditu. Hau konpresio eraginkortasunez hobetu daiteke eta kalitate handiagoko bideo sortu agiri neurri txikiagoarekin.
+Zarata-kentze ezarpen gogorregiak irudiaren kalitatea kaltetu dezake xehetasunak baztertuz.
+         
+NLMeans kalitate handiko eta abiadura kostu txikia  duen zarata-kentze iragazki bat da. Erabilai hau kalitatea abiadura baino garrantzitsuagoa denean.
+         
+HQDN3D behe-igaropen iragazki egokigarri bat da, NLMeans baino azkarragoa baina eraginkortasun gutxiagokoa xehetasun finak mantentzerakoan.</value>
+  </data>
+  <data name="DetelecineToolTip" xml:space="preserve">
+    <value>Iragazki honek telecinek eragindako 'combing' artifaktoak kenzen ditu.
+
+Telecine 24fs-ko frameneurria duten filmak NTSC bideo frame neurrira, 30fs-koa denera zehazeko prozesu bat da.</value>
+  </data>
+  <data name="SharpenToolTip" xml:space="preserve">
+    <value>Zorrozteak xehetasunen itxura hobetzen du, hertzetan bereziki. Zorrotz ezarpen gogorregiak irudiaren kalitaea kaltetu dezake burrunba artifaktoak sortuz eta zarata handituz, zeinak konpresioaren eraginkortasuna gutxitzen duen.
+
+Unsharp erabilpen orokorrenko mozorro iragazki bat da. Arretuz zorrozten du, orduan arretutako irudiaren eta jatorrizkoaren arteko aldea kalkulatzen du.
+
+Lapsharp konboluzio kernelak erabiliz zorrozten du Laplacian herz iragazkien antzera, batzuetan unsharp mozorrotzeak baino kalitate handiagoko emaitzak lortuz.</value>
+  </data>
+  <data name="PresetFolder_Custom" xml:space="preserve">
+    <value>Norberea</value>
+  </data>
+  <data name="PresetFolder_BuiltIn" xml:space="preserve">
+    <value>Barne-bilduta</value>
+  </data>
+  <data name="PresetFolderCreateSubfolderMenuItem" xml:space="preserve">
+    <value>Sortu azpiagiritegia</value>
+  </data>
+  <data name="PrestFolderRenameFolderMenuItem" xml:space="preserve">
+    <value>Berrizendau agiritegia</value>
+  </data>
+  <data name="PresetFolderRemoveFolderMenuItem" xml:space="preserve">
+    <value>Kendu agiritegia</value>
+  </data>
+  <data name="DefaultPresetFolderName" xml:space="preserve">
+    <value>Agiritegi Berria</value>
+  </data>
+  <data name="ChooseNameSubfolder" xml:space="preserve">
+    <value>Hautatu izen bat azpiagiritegiarentzat:</value>
+  </data>
+  <data name="ChooseNewFolderName" xml:space="preserve">
+    <value>Hautatu izen berri bat azpiagiritegiarentzat:</value>
+  </data>
+  <data name="NVEncPreset_ll" xml:space="preserve">
+    <value>Atzerapen Apala</value>
+  </data>
+  <data name="NVEncPreset_hq" xml:space="preserve">
+    <value>Ontasun Handia</value>
+  </data>
+  <data name="NVEncPreset_hp" xml:space="preserve">
+    <value>Egintza Hoberena</value>
+  </data>
+  <data name="Bottom" xml:space="preserve">
+    <value>Behean</value>
+  </data>
+  <data name="Left" xml:space="preserve">
+    <value>Ezkerrean</value>
+  </data>
+  <data name="Right" xml:space="preserve">
+    <value>Eskuinean</value>
+  </data>
+  <data name="Top" xml:space="preserve">
+    <value>Goian</value>
+  </data>
+  <data name="PixelAspectRatioNumeratorAutomationName" xml:space="preserve">
+    <value>Pixel ikuspegi maila zenbatzailea</value>
+    <comment>Name for the pixel aspect ratio numerator box for screen readers</comment>
+  </data>
+  <data name="PixelAspectRatioDenominatorAutomationName" xml:space="preserve">
+    <value>Pixel ikuspegi maila izendatzailea</value>
+    <comment>Name for the pixel aspect ratio denominator box for screen readers</comment>
+  </data>
+  <data name="ApplyToQueueButton" xml:space="preserve">
+    <value>Ezarri lerroari</value>
+  </data>
+  <data name="FullEncoderParameterLabel" xml:space="preserve">
+    <value>Parametroen zerrenda osoa:</value>
+  </data>
+  <data name="MoreOptionsToolTip" xml:space="preserve">
+    <value>Bideo kodeatzaileari pasatzeko argumentu aurreratu gehigarriak.</value>
+  </data>
+  <data name="CannotSwitchEncodingPresetDueToPicker" xml:space="preserve">
+    <value>Ezinezkoa kodeaketa berrezarpena aldatzea, Hautatzaile leihoan blokeatu da.</value>
+    <comment>Message to show when the user is blocked from switching an encoding preset due to a Picker setting.</comment>
+  </data>
+  <data name="PadColorTextToolTip" xml:space="preserve">
+    <value>Heuskarria: FFFFFF</value>
+  </data>
+  <data name="ChromaSmoothLabel" xml:space="preserve">
+    <value>Margo lehunketa:</value>
+  </data>
+  <data name="ColorspaceLabel" xml:space="preserve">
+    <value>Margo-tartea:</value>
+  </data>
+  
+  
+  
+  
+  
+  
+  
+  <data name="Passthrough_aac" xml:space="preserve">
+    <value>AAC</value>
+  </data>
+  <data name="Passthrough_ac3" xml:space="preserve">
+    <value>AC3</value>
+  </data>
+  <data name="Passthrough_dts" xml:space="preserve">
+    <value>DTS</value>
+  </data>
+  <data name="Passthrough_dtshd" xml:space="preserve">
+    <value>DTS-HD</value>
+  </data>
+  <data name="Passthrough_eac3" xml:space="preserve">
+    <value>E-AC3</value>
+  </data>
+  <data name="Passthrough_flac" xml:space="preserve">
+    <value>FLAC</value>
+  </data>
+  <data name="Passthrough_mp3" xml:space="preserve">
+    <value>MP3</value>
+  </data>
+  <data name="Passthrough_truehd" xml:space="preserve">
+    <value>TrueHD</value>
+  </data>
+  
+  
+</root>

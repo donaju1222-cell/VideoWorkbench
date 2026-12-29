@@ -1,0 +1,736 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string"/>
+              <xsd:attribute name="type" type="xsd:string"/>
+              <xsd:attribute name="mimetype" type="xsd:string"/>
+              <xsd:attribute ref="xml:space"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string"/>
+              <xsd:attribute name="name" type="xsd:string"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
+              <xsd:attribute ref="xml:space"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required"/>
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="TitleLabel" xml:space="preserve">
+    <value>Izenburua:</value>
+  </data>
+  <data name="AddToQueueLabel" xml:space="preserve">
+    <value>Gehitu Lerrora</value>
+  </data>
+  <data name="AddMultipleTitlesToQueueLabel" xml:space="preserve">
+    <value>Gehitu Izenburu Anitz Lerrora...</value>
+  </data>
+  <data name="OpenVideoFile" xml:space="preserve">
+    <value>Ireki Bideo Agiria...</value>
+  </data>
+  <data name="OpenDiscFolder" xml:space="preserve">
+    <value>Ireki DVD/Blu-ray Agiritegia...</value>
+  </data>
+  <data name="EnqueueMultipleFiles" xml:space="preserve">
+    <value>Lerrokatu Agiri Anitz...</value>
+  </data>
+  <data name="ToolsMenu" xml:space="preserve">
+    <value>Tresnak</value>
+  </data>
+  <data name="ImportPreset" xml:space="preserve">
+    <value>Inportatu Aurrezarpena...</value>
+  </data>
+  <data name="ExportPreset" xml:space="preserve">
+    <value>Esportatu Aurrezarpena...</value>
+  </data>
+  <data name="Play" xml:space="preserve">
+    <value>Irakurri</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Editatu</value>
+  </data>
+  <data name="OpenContainingFolder" xml:space="preserve">
+    <value>Ireki Edukiaren Agiritegia</value>
+  </data>
+  <data name="ClearCompleted" xml:space="preserve">
+    <value>Garbitu Osatutakoa</value>
+  </data>
+  <data name="WindowsMenu" xml:space="preserve">
+    <value>Leihoak</value>
+    <comment>The label for the "Windows" menu that lists all the windows that can be opened (encoding, preview, log, etc)</comment>
+  </data>
+  <data name="EncodingSettingsMenuItem" xml:space="preserve">
+    <value>Kodeaketa Ezarpenak</value>
+  </data>
+  <data name="PreviewMenuItem" xml:space="preserve">
+    <value>Aurreikuspena</value>
+  </data>
+  <data name="LogMenuItem" xml:space="preserve">
+    <value>Oharra</value>
+  </data>
+  <data name="HelpMenu" xml:space="preserve">
+    <value>Laguntza</value>
+  </data>
+  <data name="VidCoderHomepageMenuItem" xml:space="preserve">
+    <value>VidCoder Webgunea</value>
+  </data>
+  <data name="ReportABugMenuItem" xml:space="preserve">
+    <value>Jakinarazi Akats bat</value>
+  </data>
+  <data name="AboutVidCoderMenuItem" xml:space="preserve">
+    <value>VidCoder Buruz...</value>
+  </data>
+  <data name="Recent" xml:space="preserve">
+    <value>Berrikikoak</value>
+  </data>
+  <data name="DragFilesHereLabel" xml:space="preserve">
+    <value>(Edo arrastatu bideo agiriak edo agiritegiak hona)</value>
+  </data>
+  <data name="ScanErrorLabel" xml:space="preserve">
+    <value>Akats bat gertatu da mihaketan.</value>
+  </data>
+  <data name="ChapterMarkersLabel" xml:space="preserve">
+    <value>Atal Markatzaileak:</value>
+  </data>
+  <data name="EditButton" xml:space="preserve">
+    <value>Editatu...</value>
+  </data>
+  <data name="DestinationLabel" xml:space="preserve">
+    <value>Helmuga:</value>
+  </data>
+  <data name="DestinationToolTip" xml:space="preserve">
+    <value>Klikatu kodeaketa helmuga editatzeko.</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>Gelditu</value>
+  </data>
+  <data name="Pause" xml:space="preserve">
+    <value>Pausatu</value>
+  </data>
+  <data name="MoveToTopMenuItem" xml:space="preserve">
+    <value>Mugitu Goren</value>
+  </data>
+  <data name="MoveToBottomMenuItem" xml:space="preserve">
+    <value>Mugitu Beheren</value>
+  </data>
+  <data name="CustomizeColumnsMenuItem" xml:space="preserve">
+    <value>Norbereratu zutabeak...</value>
+  </data>
+  <data name="CurrentFpsLabel" xml:space="preserve">
+    <value>Oraingo FS-ko:</value>
+  </data>
+  <data name="AverageFpsLabel" xml:space="preserve">
+    <value>Bataz-best. FS-ko:</value>
+  </data>
+  <data name="PickDiscFolderHelpText" xml:space="preserve">
+    <value>Hautatu DVD edo Blu-ray agiritegi bat.</value>
+  </data>
+  <data name="EncodesInProgressExitWarning" xml:space="preserve">
+    <value>Kodeaketak daude garatzen. Zihur zaude uztea nahi duzula?</value>
+  </data>
+  <data name="EncodesInProgressExitWarningTitle" xml:space="preserve">
+    <value>Kodeaketak garatzen</value>
+  </data>
+  <data name="NoneParen" xml:space="preserve">
+    <value>(Ezer ez)</value>
+  </data>
+  <data name="SaveChangesPresetMessage" xml:space="preserve">
+    <value>Aldaketak zure oraingo aurrezarpenean gordetzea nahi dituzu?</value>
+  </data>
+  <data name="SaveChangesPresetTitle" xml:space="preserve">
+    <value>Gorde oraingo aurrezarpena?</value>
+  </data>
+  <data name="DiscNotInDriveError" xml:space="preserve">
+    <value>Ezin da editatzeko gertatu. Diska ez dago gidagailuan.</value>
+  </data>
+  <data name="PresetNameRestoredFromQueue" xml:space="preserve">
+    <value>Lerrotik Leheneratuta</value>
+  </data>
+  <data name="PresetNameRestoredFromCompleted" xml:space="preserve">
+    <value>Osatutatik Leheneratuta</value>
+  </data>
+  <data name="DestinationColumnHeader" xml:space="preserve">
+    <value>Helmuga</value>
+  </data>
+  <data name="StatusColumnHeader" xml:space="preserve">
+    <value>Egoera</value>
+  </data>
+  <data name="ElapsedTimeColumnHeader" xml:space="preserve">
+    <value>Igarotako Denbora</value>
+  </data>
+  <data name="PlayingVideoMessage" xml:space="preserve">
+    <value>Bideoa irakurtzen...</value>
+  </data>
+  <data name="FileDoesNotExist" xml:space="preserve">
+    <value>{0} ez dago.</value>
+  </data>
+  <data name="AngleLabel" xml:space="preserve">
+    <value>Angelua:</value>
+  </data>
+  <data name="ChaptersSummary" xml:space="preserve">
+    <value>{0}-tik</value>
+  </data>
+  <data name="Queued" xml:space="preserve">
+    <value>Lerrokatuta</value>
+  </data>
+  <data name="QueuedWithTotal" xml:space="preserve">
+    <value>Lerrokatuta ({0})</value>
+  </data>
+  <data name="CompletedWithTotal" xml:space="preserve">
+    <value>Osatuta ({0})</value>
+  </data>
+  <data name="StoppedEncoding" xml:space="preserve">
+    <value>Kodeaketa geldituta.</value>
+  </data>
+  
+  <data name="DeleteSourceFilesConfirmationTitle" xml:space="preserve">
+    <value>Baieztatu ezabapena</value>
+  </data>
+  <data name="QueueMultipleScanErrorTitle" xml:space="preserve">
+    <value>Akatsa bideo agiria(k) mihatzerakoan</value>
+  </data>
+  <data name="StartedEncoding" xml:space="preserve">
+    <value>Kodeaketa hasita.</value>
+  </data>
+  <data name="DirectoryCreateErrorMessage" xml:space="preserve">
+    <value>Ezinezkoa irteera zuzenbidea sortzea. Akats xehetasunak:
+
+{0}</value>
+  </data>
+  <data name="EncodeCompleted" xml:space="preserve">
+    <value>Kodeaketa osatuta.</value>
+  </data>
+  <data name="EncodeCompleteBalloonTitle" xml:space="preserve">
+    <value>Kodeaketa osatuta</value>
+  </data>
+  <data name="EncodeCompleteBalloonMessage" xml:space="preserve">
+    <value>VidCoder-ek amaitu du lerroko lan guztiak kodeatzeaz.</value>
+  </data>
+  <data name="OutputPathNotValidMessage" xml:space="preserve">
+    <value>Irteera helburua ez da baliozkoa.</value>
+  </data>
+  <data name="OutputPathNotValidTitle" xml:space="preserve">
+    <value>Helburua ez da baliozkoa</value>
+  </data>
+  <data name="Encode" xml:space="preserve">
+    <value>Kodeatu</value>
+  </data>
+  <data name="Resume" xml:space="preserve">
+    <value>Berrekin</value>
+  </data>
+  <data name="EtaLabel" xml:space="preserve">
+    <value>UED:</value>
+  </data>
+  <data name="WhenDoneLabel" xml:space="preserve">
+    <value>Egindakoan</value>
+  </data>
+  <data name="SourceOption_VideoFile" xml:space="preserve">
+    <value>Bideo Agiria...</value>
+  </data>
+  <data name="SourceOption_DiscFolder" xml:space="preserve">
+    <value>DVD/Blu-ray Agiritegia...</value>
+  </data>
+  <data name="NewVersionDownloadStartedStatus" xml:space="preserve">
+    <value>{0} bertsioa eskuragarri dago. Eguneraketa jeisketa hasi da.</value>
+  </data>
+  <data name="UpdateNotAppliedError" xml:space="preserve">
+    <value>Eguneraketa ez da ezarri. Ez baduzu zeuk ezeztatu, saiatu eskuz ezartzen.</value>
+  </data>
+  <data name="CouldNotLoadPresetMessage" xml:space="preserve">
+    <value>Ezinezkoa aurrezarpena gertatzea: </value>
+  </data>
+  <data name="CouldNotSavePresetMessage" xml:space="preserve">
+    <value>Ezinezkoa aurrezarpena gordetzea '{0}':{1}{2}</value>
+  </data>
+  <data name="CouldNotCopyTextError" xml:space="preserve">
+    <value>Ezinezkoa idazkia kopiatzea.</value>
+  </data>
+  <data name="LaunchUrlError" xml:space="preserve">
+    <value>Akatsa URL-a abiarazterakoan: {0}</value>
+  </data>
+  <data name="PresetImportErrorMessage" xml:space="preserve">
+    <value>Hutsegitea aurrezarpena inportatzerakoan. Ikusi oharra xehetasunetarako.</value>
+  </data>
+  <data name="ImportErrorTitle" xml:space="preserve">
+    <value>Inportazio Akatsa</value>
+  </data>
+  <data name="PresetImportSuccessMessage" xml:space="preserve">
+    <value>{0} aurrezarpena ongi inportatu da.</value>
+  </data>
+  <data name="PresetExportSuccessMessage" xml:space="preserve">
+    <value>Aurrezarpena ongi esportatu da {0}-ra</value>
+  </data>
+  <data name="ExportPresetFilePickerText" xml:space="preserve">
+    <value>Esportatu Aurrezarpena</value>
+  </data>
+  <data name="SaveChangesPickerMessage" xml:space="preserve">
+    <value>Aldaketak zure oraingo hautatzailean gordetzea nahi dituzu?</value>
+  </data>
+  <data name="SaveChangesPickerTitle" xml:space="preserve">
+    <value>Gorde oraingo hautatzailea?</value>
+  </data>
+  <data name="RevertConfirmMessage" xml:space="preserve">
+    <value>Zihur zaude gorde gabeko aldaketa guztiak leheneratzea nahi dituzula?</value>
+  </data>
+  <data name="RevertConfirmTitle" xml:space="preserve">
+    <value>Leheneratu</value>
+  </data>
+  <data name="RemoveConfirmMessage" xml:space="preserve">
+    <value>Ziur zaude hau kendu nahi duzula?</value>
+  </data>
+  <data name="RemoveConfirmTitle" xml:space="preserve">
+    <value>Kendu</value>
+  </data>
+  <data name="OutputDirectoryPickerText" xml:space="preserve">
+    <value>Hautatu kodeatutako bideo agirientzako irteera zuzenbidea.</value>
+  </data>
+  <data name="LengthPreviewLabel" xml:space="preserve">
+    <value>({0})</value>
+  </data>
+  <data name="ModifiedAffix" xml:space="preserve">
+    <value>(Aldatuta)</value>
+  </data>
+  <data name="PlayingVideoStatus" xml:space="preserve">
+    <value>Bideoa irakurtzen...</value>
+  </data>
+  <data name="OpeningFolderStatus" xml:space="preserve">
+    <value>Agiritegia irekitzen...</value>
+  </data>
+  <data name="CloseVideoSourceToolTip" xml:space="preserve">
+    <value>Itxi bideo iturburua</value>
+  </data>
+  <data name="UpdatesMenuItem" xml:space="preserve">
+    <value>Eguneraketak...</value>
+  </data>
+  <data name="CbrAuto" xml:space="preserve">
+    <value>BNG Berez</value>
+  </data>
+  <data name="RangeBarToolTip" xml:space="preserve">
+    <value>Ezker-klikatu hasiera denbora ezartzeko eta eskuin-klikatu amaiera denbora ezartzeko.</value>
+  </data>
+  <data name="QueueFormat_Chapters" xml:space="preserve">
+    <value>Bd {0}</value>
+  </data>
+  <data name="QueueFormat_Frames" xml:space="preserve">
+    <value>Fr {0}-{1}</value>
+  </data>
+  <data name="QueueRangeAll" xml:space="preserve">
+    <value>Denak</value>
+  </data>
+  <data name="CouldNotCopyLogError" xml:space="preserve">
+    <value>Ezinezko oharra kopiatzea:{0}{0}{1}</value>
+  </data>
+  <data name="OpenLog" xml:space="preserve">
+    <value>Ireki Oharra</value>
+  </data>
+  <data name="CopyLog" xml:space="preserve">
+    <value>Kopiatu Oharra</value>
+  </data>
+  <data name="PresetDiscardConfirmMessage" xml:space="preserve">
+    <value>Gorde gabeko aldaketak dituzu. Zihur zaude aldaketa hauek baztertzea nahi dituzula beste aurrezarp. batera aldatuz?</value>
+  </data>
+  <data name="PresetDiscardConfirmTitle" xml:space="preserve">
+    <value>Baztertu Aldaketak?</value>
+  </data>
+  <data name="RemoveFromQueueToolTip" xml:space="preserve">
+    <value>Kendu lerrotik</value>
+  </data>
+  <data name="CouldNotSaveQueueMessage" xml:space="preserve">
+    <value>Ezin da lerroa gorde: {0}{1}</value>
+  </data>
+  <data name="ExportQueue" xml:space="preserve">
+    <value>Esportatu Lerroa...</value>
+  </data>
+  <data name="ExportQueueFilePickerText" xml:space="preserve">
+    <value>Esportatu lerroa</value>
+  </data>
+  <data name="QueueImportErrorMessage" xml:space="preserve">
+    <value>Hutsegitea lerroa inportatzerakoan. Ikusi oharra xehetasunetarako.</value>
+  </data>
+  <data name="ImportPresetFilePickerTitle" xml:space="preserve">
+    <value>Inportatu aurrezarpen agiria</value>
+  </data>
+  <data name="ImportQueueFilePickerTitle" xml:space="preserve">
+    <value>Inportatu lerro agiria</value>
+  </data>
+  <data name="ImportQueue" xml:space="preserve">
+    <value>Inportatu Lerroa...</value>
+  </data>
+  <data name="QueueExportSuccessMessage" xml:space="preserve">
+    <value>Lerroa ongi inportatu da {0}-ra</value>
+  </data>
+  <data name="QueueImportSuccessMessage" xml:space="preserve">
+    <value>Lerroa ongi inportatu da.</value>
+  </data>
+  <data name="StopEncodeConfirmationTitle" xml:space="preserve">
+    <value>Gelditu kodaketa?</value>
+  </data>
+  <data name="StopEncodeConfirmationMessage" xml:space="preserve">
+    <value>Zihur zaude kodeaketa gelditzea nahi duzula?</value>
+  </data>
+  <data name="AutoplayDiscConfirmationMessage" xml:space="preserve">
+    <value>Itxi oraingo agiria eta ireki diska?</value>
+  </data>
+  <data name="EncodeDetailsMenuItem" xml:space="preserve">
+    <value>Kodeaketa Xehetasunak</value>
+  </data>
+  <data name="RenameDatabaseFileLine2" xml:space="preserve">
+    <value>Dagoen agiria berrizendatzea eta berri batekin nahi duzu?</value>
+  </data>
+  <data name="RenameDatabaseFileLine1" xml:space="preserve">
+    <value>Ezin da datubase agiria {0} bertsioa irakurri. VidCoder {1}-ek ezagutzen duen bertsio handiena {2} da</value>
+    <comment>{0} is the version of the incompatible database file. {1} is the current version of VidCoder. {2} is the highest database version that is supported.</comment>
+  </data>
+  <data name="IncompatibleDatabaseFileTitle" xml:space="preserve">
+    <value>Datubase agiri bateraezina</value>
+    <comment>Dialog title for a message explaining that the current database file is unsupported.</comment>
+  </data>
+  <data name="PickerMenuItem" xml:space="preserve">
+    <value>Hautatzailea</value>
+  </data>
+  <data name="CouldNotLoadPickerMessage" xml:space="preserve">
+    <value>Ezinezkoa hautatzailea gertatzea: </value>
+  </data>
+  <data name="SimilarTitlesToolTip" xml:space="preserve">
+    <value>beste {0} izenburuk honen antzeko iraupena dute.</value>
+    <comment>{0} is the number of titles that have a similar duration.</comment>
+  </data>
+  <data name="UseBackupDatabaseLine" xml:space="preserve">
+    <value>{0} babeskopia agiri bat duzu. Erabiltzea nahi duzu?</value>
+    <comment>{0} is the version of the database file you have a backup for.</comment>
+  </data>
+  <data name="VideoPlayError" xml:space="preserve">
+    <value>Akatsa bideoa irakurtzerakoan.</value>
+  </data>
+  <data name="CustomVideoPlayerError" xml:space="preserve">
+    <value>Norbere bideo irakurgailua ezin da aurkitu hemen: {0}.</value>
+    <comment>{0} is the path to the custom video player.</comment>
+  </data>
+  <data name="EnqueueFolderOfVideoFiles" xml:space="preserve">
+    <value>Lerrokatu Bideo Agirien Agiritegia...</value>
+  </data>
+  <data name="QueueMultipleScanErrorMessage" xml:space="preserve">
+    <value>Akatsak egon dira zenbait agiri eskaneatzerakoan eta ezin dira lerrora gehitu:
+
+{0}</value>
+  </data>
+  <data name="FileSizeColumnHeader" xml:space="preserve">
+    <value>Neurria</value>
+    <comment>Used on the "completed encodes" tab, to label the column that shows the final output file size.</comment>
+  </data>
+  <data name="OpenAppDataFolder" xml:space="preserve">
+    <value>Ireki Aplikazioaren Datu Agiritegia</value>
+    <comment>Menu choice for opening the application data folder (that holds the VidCoder database file, logs, etc)</comment>
+  </data>
+  <data name="RibbonEncodingGroupLabel" xml:space="preserve">
+    <value>Kodeaketa</value>
+  </data>
+  <data name="RibbonSettingsGroupLabel" xml:space="preserve">
+    <value>Ezarpenak</value>
+  </data>
+  <data name="GlobalOptionsLabel" xml:space="preserve">
+    <value>Aukera orokorrak</value>
+  </data>
+  <data name="EncodingSettingsButton" xml:space="preserve">
+    <value>Kodeaketa ezarpenak: {0}</value>
+    <comment>{0} is a placeholder for the name of the encoding preset currently selected.</comment>
+  </data>
+  <data name="EncodingSettingsButtonToolTip" xml:space="preserve">
+    <value>Bideo eta audiko kodekak, neurriratzea, iragazkiak, edukiontzia</value>
+  </data>
+  <data name="OpenSourceRibbonButton" xml:space="preserve">
+    <value>Ireki iturburua</value>
+  </data>
+  <data name="ImportExportRibbonButton" xml:space="preserve">
+    <value>Inportatu/Esportatu</value>
+    <comment>Label for ribbon button to import or export presets or queues</comment>
+  </data>
+  <data name="AddedSubtitleFromFile" xml:space="preserve">
+    <value>Azpidatzia ongi gehitu da {0} agiritik</value>
+  </data>
+  <data name="OpenFormat" xml:space="preserve">
+    <value>Ireki {0}</value>
+    <comment>Format for opening a source. For example: "Open E:\ - THE_INCREDIBLES"</comment>
+  </data>
+  <data name="NoAudioDescription" xml:space="preserve">
+    <value>Ez da audiorik aurkitu iturburuan.</value>
+  </data>
+  <data name="NoAudioSummary" xml:space="preserve">
+    <value>Audiorik ez</value>
+    <comment>Summary text for when no audio tracks are found on the source</comment>
+  </data>
+  <data name="NoSubtitlesSummary" xml:space="preserve">
+    <value>Azpidatzirik ez</value>
+    <comment>Summary text for when no subtitle tracks are found on the source and no external subtitles have been added</comment>
+  </data>
+  <data name="DataTooOldRunVidCoderVersion" xml:space="preserve">
+    <value>Zure datuak oso zaharrak dira eguneratzeko. Ekin VidCoder {0} behin eguneratzeko bertsio bateragarri batera, orduan saiatu bertsio honekin berriro.</value>
+    <comment>This is shown on app start when old data is detected.</comment>
+  </data>
+  <data name="BitrateColumn" xml:space="preserve">
+    <value>Bitneurria</value>
+  </data>
+  <data name="SampleRateColumn" xml:space="preserve">
+    <value>Laginketa Neurria</value>
+  </data>
+  <data name="ClearRecentFilesButtonToolTip" xml:space="preserve">
+    <value>Garbitu azken agiriak</value>
+  </data>
+  <data name="OpenSourceLabel" xml:space="preserve">
+    <value>Ireki</value>
+    <comment>Label on top of the different options for opening video source on the startup screen.</comment>
+  </data>
+  <data name="ScanningSourceLabelFormat" xml:space="preserve">
+    <value>Mihatzen {0}...</value>
+    <comment>{0} is the name of the source being scanned.</comment>
+  </data>
+  <data name="RetryFailedItemsMenuItem" xml:space="preserve">
+    <value>Saiatu berriro huts egindako gai guztiekin</value>
+  </data>
+  <data name="StartChapterAutomationName" xml:space="preserve">
+    <value>Atal hasiera</value>
+    <comment>Narrator label for the chapter start combo box</comment>
+  </data>
+  <data name="EndChapterAutomationName" xml:space="preserve">
+    <value>Atal amaiera</value>
+    <comment>Narrator label for the end chapter combo box</comment>
+  </data>
+  <data name="EditChaptersButtonAutomationName" xml:space="preserve">
+    <value>Ediatatu atalak</value>
+    <comment>Help text for screen readers for the Edit chapters button</comment>
+  </data>
+  <data name="ApplyCurrentEncodingSettings" xml:space="preserve">
+    <value>Ezarri uneko kodeaketa ezarpenak</value>
+  </data>
+  <data name="OpenSourceFolderOption" xml:space="preserve">
+    <value>Ireki iturburu agiritegia</value>
+    <comment>Menu option to open the folder of the source file in the queue</comment>
+  </data>
+  <data name="WithCurrentJobsFormat" xml:space="preserve">
+    <value>uneko lan(ar)ekin: {0}</value>
+    <comment>Shown as options for the "When done" combo box for actions that trigger when currently encoding job(s) complete. This string is only used when there are multiple items queued.
+{0} is the encode complete action, ex "Shut down"</comment>
+  </data>
+  <data name="WithQueueFormat" xml:space="preserve">
+    <value>lerroarekin: {0}</value>
+    <comment>Shown as options for the "When done" combo box for actions that trigger on queue completion. This string is only used when there are multiple items queued.
+{0} is the encode complete action, ex "Shut down"</comment>
+  </data>
+  <data name="VideoEncodingOptionsToolTip" xml:space="preserve">
+    <value>Bideo kodeaketa aukerak</value>
+  </data>
+  <data name="AudioEncodingOptionsToolTip" xml:space="preserve">
+    <value>Audio kodeaketa aukerak</value>
+  </data>
+  <data name="RemoveFromQueueMenuItem" xml:space="preserve">
+    <value>Kendu lerrotik</value>
+  </data>
+  <data name="ClearSucceededMenuItem" xml:space="preserve">
+    <value>Garbitu arrakastatsuak</value>
+  </data>
+  <data name="ClearFailedMenuItem" xml:space="preserve">
+    <value>Garbitu huts eginak</value>
+  </data>
+  <data name="ClearQueueConfirmationMessage" xml:space="preserve">
+    <value>Zihur zaude gai guztiak kentzea nahi dituzula lerrotik?</value>
+  </data>
+  <data name="RemoveAllFomQueueMenuItem" xml:space="preserve">
+    <value>Kendu guztiak lerrotik</value>
+  </data>
+  <data name="EncodeCompleteActionAbortedDueToErrorsMessage" xml:space="preserve">
+    <value>Kodeaketa osatze ekintza ez da ekin akatsak daudelako kodeaketa emaitza zerrendan.</value>
+  </data>
+  <data name="AudioPickerButtonToolTip" xml:space="preserve">
+    <value>Berezgaitasunez hautatu audio bideak...</value>
+  </data>
+  <data name="SubtitlePickerButtonToolTip" xml:space="preserve">
+    <value>Berezgaitasunez hautatu azpidatzi bideak...</value>
+  </data>
+  <data name="AudioSubtitleTrackColumnHeader" xml:space="preserve">
+    <value>Bidea</value>
+    <comment>Column header for the audio or subtitle track summary. This is an an auto-generated summary that includes language, format, etc.</comment>
+  </data>
+  <data name="AudioTrackNameAutomationName" xml:space="preserve">
+    <value>Audio bidearen izena</value>
+    <comment>Narrator label for the audio track name text box.</comment>
+  </data>
+  <data name="SubtitleNameAutomationName" xml:space="preserve">
+    <value>Azpidatziaren izena</value>
+    <comment>Narrator label for the subtitle name text box.</comment>
+  </data>
+  <data name="CouldNotRecycleFile" xml:space="preserve">
+    <value>Akatsa agiriak Birziklapen-ontzira bidaltzean.</value>
+  </data>
+  <data name="DestinationAutomaticToolTip" xml:space="preserve">
+    <value>Helmuga berezgaitasunez ezartzen da. Klikatu ezarpenak editatzeko.</value>
+  </data>
+  <data name="DestinationManualToolTip" xml:space="preserve">
+    <value>Helmuga eskuz ezartzen da. Klikatu ezarpenak editatzeko.</value>
+  </data>
+  <data name="CompareAgainstOriginal" xml:space="preserve">
+    <value>Alderatu jatorrizkoarekin</value>
+  </data>
+  <data name="CompareEncodedLabel" xml:space="preserve">
+    <value>Kodeatua</value>
+    <comment>Label for the encoded video when comparing original vs encoded</comment>
+  </data>
+  <data name="CompareOriginalLabel" xml:space="preserve">
+    <value>Jatorrizkoa</value>
+    <comment>Label for the original video when comparing original vs encoded</comment>
+  </data>
+  <data name="CompareWindowHelpText" xml:space="preserve">
+    <value>Klikatu edo sakatu Ktrl kodeaketa bertsioa erakusteko.</value>
+  </data>
+  <data name="CompareWindowTitleFormat" xml:space="preserve">
+    <value>Bideo alderaketa: {0} - {1}</value>
+    <comment>Title for the Video compare window.
+{0} is a string indicating if it's original or encoded.
+{1} is the file name, e.g. MyFile.mkv</comment>
+  </data>
+  <data name="MuteAutomationName" xml:space="preserve">
+    <value>Mututu</value>
+    <comment>Text for screen readers for the mute button on video playback</comment>
+  </data>
+  <data name="UnmuteAutomationName" xml:space="preserve">
+    <value>Desmututu</value>
+    <comment>Text for screen readers for the unmute button on video playback</comment>
+  </data>
+  <data name="AutoPauseLowBattery" xml:space="preserve">
+    <value>Beresgaitasunez pausatzen bateria agortzen ari delako. </value>
+  </data>
+  <data name="AutoPauseLowDiskSpace" xml:space="preserve">
+    <value>Beresgaitasunez pausatzen diskako toki askea {0} GB-tik behera dagoelako.</value>
+    <comment>{0} is the disk space threshold for auto-pause in GB</comment>
+  </data>
+  <data name="AutoPauseProcessDetected" xml:space="preserve">
+    <value>Beresgaitasunez pausatzen, prozesua atzemanda: {0}</value>
+    <comment>{0} is the name of the process we were waiting for to pause</comment>
+  </data>
+  <data name="AutoPauseResumeBattery" xml:space="preserve">
+    <value>Beresgaitasunez berrekiten, AC argindarrera konektatuta.</value>
+  </data>
+  <data name="AutoPauseResumeDiskSpace" xml:space="preserve">
+    <value>Beresgaitasunez berrekiten, tokia askea dago diska gogorrean.</value>
+  </data>
+  <data name="AutoPauseResumeProcess" xml:space="preserve">
+    <value>Berezgaitasunez berrekiten, prozesua amaitu da.</value>
+  </data>
+  <data name="Win7DeprecationWarning" xml:space="preserve">
+    <value>VidCoder-ek ez du sostengurik jadanik Windows 7 edo 8-an.
+
+VidCoder zeure arriskupena erabiltzen jarrai dezakezu. Zenbait ezaugarrik ez dute jardungo eta beste arazo ezezgun batzuk egon daitezke.  Ez dago sostengu eskuragarririk arazo horiek gertatzean.
+
+v5 da Windows 7/8-rako dagoen azken bertsioa.
+
+Kontuz-ohar hau bi aldiz bakarrik erakutsiko da.</value>
+  </data>
+  
+  
+  
+  
+  
+  
+  
+  
+</root>

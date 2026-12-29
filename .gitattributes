@@ -1,0 +1,13 @@
+# R0 preserves current source bytes, including existing mixed line endings.
+# -text disables EOL conversion, not ordinary text diffing.
+* -text
+*.dll binary
+*.exe binary
+*.ico binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.wav binary
+*.zip binary
+*.7z binary

@@ -1,0 +1,825 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string"/>
+              <xsd:attribute name="type" type="xsd:string"/>
+              <xsd:attribute name="mimetype" type="xsd:string"/>
+              <xsd:attribute ref="xml:space"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string"/>
+              <xsd:attribute name="name" type="xsd:string"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
+              <xsd:attribute ref="xml:space"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required"/>
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Save" xml:space="preserve">
+    <value>Kaydet</value>
+  </data>
+  <data name="SaveAs" xml:space="preserve">
+    <value>Farklı Kaydet...</value>
+  </data>
+  <data name="Revert" xml:space="preserve">
+    <value>Geri Al</value>
+  </data>
+  <data name="Audio_DrcToolTip" xml:space="preserve">
+    <value>Dinamik Aralık Sıkıştırma. Geçerli değerler 0-4.
+
+Geniş bir dinamik aralığa (çok yüksek ve çok yumuşak dizilişlere) sahip kaynak sesi için DAS, daha yüksek ve daha yumuşak bölümleri daha yüksek sesle açarak alanı "sıkıştırmanızı" sağlar.
+
+Bu sadece AC3 kaynaklarıyla çalışır.</value>
+  </data>
+  <data name="Audio_GainToolTip" xml:space="preserve">
+    <value>Kodlama önce sesi yükseltin veya azalatın. Geçerli değerler -20 ila +20 dB'dir.</value>
+  </data>
+  <data name="IncludeChapterMarkersToolTip" xml:space="preserve">
+    <value>Giriş videosundaki bölüm işaretleyicilerini kodlanmış videoya ekleyin.</value>
+  </data>
+  <data name="IPod5GSupportToolTip" xml:space="preserve">
+    <value>H.264 videonun senkronize edilmesine izin vermeden önce dosyaya eski iPod'ların gerektirdiği işaretleyiciyi uygular.</value>
+  </data>
+  <data name="PixelAspectRatioToolTip" xml:space="preserve">
+    <value>Piksel En-Boy oranını elle belirleyin.</value>
+  </data>
+  <data name="Video_QualityTargetToolTip" xml:space="preserve">
+    <value>İstediğiniz kalite faktörünü ayarlayın. Her video kodlayıcı tarafından kullanılan ölçek farklıdır.</value>
+  </data>
+  <data name="WebOptimizedToolTip" xml:space="preserve">
+    <value>Daha iyi oynatım için aşamalı azaltarak dosyayı düzenle.</value>
+  </data>
+  <data name="ProfileToolTip" xml:space="preserve">
+    <value>Çıkış akışı profilini sınırlandırın. Bir profil belirtirseniz, diğer tüm ayarları geçersiz kılar, böylece uyumlu bir akış garanti edilir.
+
+Oynatıcı cihazınızın yalnızca belirli bir profili desteklediğini biliyorsanız, bunu ayarlamalısınız.</value>
+  </data>
+  <data name="X264TuneToolTip" xml:space="preserve">
+    <value>Ayar Seçenekleri girdi içeriğinizi daha da optimize etmenizi sağlar. Eğer bir ayar yaptıysanız değişiklikler Önayar'dan sonra ancak diğer tüm parametrelerden önce uygulanır.</value>
+  </data>
+  <data name="ContainerLabel" xml:space="preserve">
+    <value>Konteyner Formatı:</value>
+  </data>
+  <data name="ExtensionLabel" xml:space="preserve">
+    <value>Eklenti:</value>
+  </data>
+  <data name="WebOptimizedCheckBox" xml:space="preserve">
+    <value>Web Uyumlu</value>
+  </data>
+  <data name="Ipod5GSupportCheckBox" xml:space="preserve">
+    <value>iPod 5G Desteği</value>
+  </data>
+  <data name="IncludeChapterMarkersCheckBox" xml:space="preserve">
+    <value>Bölüm İşaretçilerini Dahil Et</value>
+  </data>
+  <data name="TabHeader_Sizing" xml:space="preserve">
+    <value>Boyutlandırma</value>
+  </data>
+  <data name="TabHeader_VideoFilters" xml:space="preserve">
+    <value>Video Filtreleri</value>
+  </data>
+  <data name="TabHeader_VideoEncoding" xml:space="preserve">
+    <value>Video Kodlama</value>
+  </data>
+  <data name="TabHeader_AudioEncoding" xml:space="preserve">
+    <value>Ses Kodlama</value>
+  </data>
+  <data name="Rename" xml:space="preserve">
+    <value>Yeniden Adlandır</value>
+  </data>
+  <data name="Input" xml:space="preserve">
+    <value>Girdi</value>
+  </data>
+  <data name="AutoCaption" xml:space="preserve">
+    <value>(otomatik)</value>
+  </data>
+  <data name="NoneCaption" xml:space="preserve">
+    <value>(hiçbiri)</value>
+  </data>
+  <data name="StorageResolutionLabel" xml:space="preserve">
+    <value>Depolama Çözünürlüğü:</value>
+  </data>
+  <data name="PixelAspectRatioLabel" xml:space="preserve">
+    <value>Piksel En-Boy Oranı:</value>
+  </data>
+  <data name="DisplayResolutionLabel" xml:space="preserve">
+    <value>Görüntüleme Çözünürlüğü:</value>
+  </data>
+  <data name="SizingLabel" xml:space="preserve">
+    <value>Boyutlandırma</value>
+  </data>
+  <data name="WidthLabel" xml:space="preserve">
+    <value>Genişlik:</value>
+  </data>
+  <data name="HeightLabel" xml:space="preserve">
+    <value>Yükseklik:</value>
+  </data>
+  <data name="MaxWidthLabel" xml:space="preserve">
+    <value>Maks. Genişlik:</value>
+  </data>
+  <data name="MaxHeightLabel" xml:space="preserve">
+    <value>Maks. Yükseklik:</value>
+  </data>
+  <data name="OutputLabel" xml:space="preserve">
+    <value>Çıktı</value>
+  </data>
+  <data name="CroppingLabel" xml:space="preserve">
+    <value>Kırpma</value>
+  </data>
+  <data name="DetelecineLabel" xml:space="preserve">
+    <value>Detelecine:</value>
+  </data>
+  <data name="DeinterlaceLabel" xml:space="preserve">
+    <value>Taraklanma Giderme:</value>
+  </data>
+  <data name="DenoiseLabel" xml:space="preserve">
+    <value>Gürültü Giderme:</value>
+  </data>
+  <data name="DeblockLabel" xml:space="preserve">
+    <value>Blok Giderme:</value>
+  </data>
+  <data name="GrayscaleCheckBox" xml:space="preserve">
+    <value>Gri Tonlu Kodlama</value>
+  </data>
+  <data name="TypeLabel" xml:space="preserve">
+    <value>Türü:</value>
+  </data>
+  <data name="ShortFramerateLabel" xml:space="preserve">
+    <value>Kare Hızı:</value>
+  </data>
+  <data name="CodecLabel" xml:space="preserve">
+    <value>Codec:</value>
+  </data>
+  <data name="FramerateLabel" xml:space="preserve">
+    <value>Kare Hızı (FPS):</value>
+  </data>
+  <data name="ConstantFramerateRadioButton" xml:space="preserve">
+    <value>Sabit Kare Hızı</value>
+  </data>
+  <data name="Quality" xml:space="preserve">
+    <value>Kalite</value>
+  </data>
+  <data name="TwoPassEncodingCheckBox" xml:space="preserve">
+    <value>2-Geçişli Kodlama</value>
+  </data>
+  <data name="TurboFirstPassCheckBox" xml:space="preserve">
+    <value>Turbo İlk Geçiş</value>
+  </data>
+  <data name="TargetSizeRadioButton" xml:space="preserve">
+    <value>Hedef Boyutu (MB)</value>
+  </data>
+  <data name="AverageBitrateRadioButton" xml:space="preserve">
+    <value>Ortalama Bit Hızı (Kbps)</value>
+  </data>
+  <data name="ConstantQualityRadioButton" xml:space="preserve">
+    <value>Sabit Kalite</value>
+  </data>
+  <data name="ProfileLabel" xml:space="preserve">
+    <value>Profil:</value>
+  </data>
+  <data name="PresetLabel" xml:space="preserve">
+    <value>Önayar:</value>
+  </data>
+  <data name="TuneLabel" xml:space="preserve">
+    <value>Ayar:</value>
+  </data>
+  <data name="Profile_baseline" xml:space="preserve">
+    <value>Temel</value>
+  </data>
+  <data name="Profile_main" xml:space="preserve">
+    <value>Ana</value>
+  </data>
+  <data name="Profile_high" xml:space="preserve">
+    <value>Yüksek</value>
+  </data>
+  <data name="Preset_UltraFast" xml:space="preserve">
+    <value>Ultra Hızlı</value>
+  </data>
+  <data name="Preset_SuperFast" xml:space="preserve">
+    <value>Süper Hızlı</value>
+  </data>
+  <data name="Preset_VeryFast" xml:space="preserve">
+    <value>Çok Hızlı</value>
+  </data>
+  <data name="Preset_Faster" xml:space="preserve">
+    <value>Daha Hızlı</value>
+  </data>
+  <data name="Preset_Fast" xml:space="preserve">
+    <value>Hızlı</value>
+  </data>
+  <data name="Preset_Medium" xml:space="preserve">
+    <value>Orta</value>
+  </data>
+  <data name="Preset_Slow" xml:space="preserve">
+    <value>Yavaş</value>
+  </data>
+  <data name="Preset_Slower" xml:space="preserve">
+    <value>Daha Yavaş</value>
+  </data>
+  <data name="Preset_VerySlow" xml:space="preserve">
+    <value>Çok Yavaş</value>
+  </data>
+  <data name="Preset_Placebo" xml:space="preserve">
+    <value>Plasebo</value>
+  </data>
+  <data name="Tune_film" xml:space="preserve">
+    <value>Film</value>
+  </data>
+  <data name="Tune_animation" xml:space="preserve">
+    <value>Animasyon</value>
+  </data>
+  <data name="Tune_grain" xml:space="preserve">
+    <value>Granül</value>
+  </data>
+  <data name="Tune_stillimage" xml:space="preserve">
+    <value>Hareketsiz Görüntü</value>
+  </data>
+  <data name="Tune_psnr" xml:space="preserve">
+    <value>PSNR</value>
+  </data>
+  <data name="Tune_ssim" xml:space="preserve">
+    <value>SSIM</value>
+  </data>
+  <data name="Tune_fastdecode" xml:space="preserve">
+    <value>Hızlı Kod Çözme</value>
+  </data>
+  <data name="Tune_zerolatency" xml:space="preserve">
+    <value>Sıfır Gecikme</value>
+  </data>
+  <data name="FpsFormat" xml:space="preserve">
+    <value>{0:0. ###} FPS</value>
+  </data>
+  <data name="CfrSameAsSourceToolTip" xml:space="preserve">
+    <value>Sabit kare hızı için kaynak başlığında listelenen bir kare hızını kullanır.</value>
+  </data>
+  <data name="CfrToolTip" xml:space="preserve">
+    <value>Sabit kare hızı kullan.</value>
+  </data>
+  <data name="VfrSameAsSourceToolTip" xml:space="preserve">
+    <value>Değişken kare hızına izin ver. Kaynağın değişken kare hızı varsa, bu ayar onu koruyacaktır. Bazı oynatıcıların değişken kare hızlarını desteklemediğini unutmayın.</value>
+  </data>
+  <data name="VfrPeakFramerateToolTip" xml:space="preserve">
+    <value>Değişken kare hızına izin verin ve belirtilen hızı bir tepe noktası olarak kullanın. Kaynağın değişken kare hızı varsa, bu ayar onu koruyacaktır. Bazı oynatıcıların değişken kare hızlarını desteklemediğini unutmayın.</value>
+  </data>
+  <data name="VfrChoice" xml:space="preserve">
+    <value>Değişken Kare Hızı</value>
+  </data>
+  <data name="VfrPeakChoice" xml:space="preserve">
+    <value>Tepe Kare Hızı (VFR)</value>
+  </data>
+  <data name="HighQuality" xml:space="preserve">
+    <value>Yüksek Kalite</value>
+  </data>
+  <data name="LowQuality" xml:space="preserve">
+    <value>Düşük Kalite</value>
+  </data>
+  <data name="SameAsSource" xml:space="preserve">
+    <value>Kaynakla Aynı</value>
+  </data>
+  <data name="AddAudioEncodingButton" xml:space="preserve">
+    <value>Ses Kodlaması Ekle</value>
+  </data>
+  <data name="NoTracksPlaceholder" xml:space="preserve">
+    <value>(Parça yok)</value>
+  </data>
+  <data name="TargetStream" xml:space="preserve">
+    <value>Hedef Akışı</value>
+  </data>
+  <data name="MixdownLabel" xml:space="preserve">
+    <value>Kanalı Düşür:</value>
+  </data>
+  <data name="SampleRateLabel" xml:space="preserve">
+    <value>Örnek Oranı:</value>
+  </data>
+  <data name="BitrateLabel" xml:space="preserve">
+    <value>Bit Hızı:</value>
+  </data>
+  <data name="CompressionLabel" xml:space="preserve">
+    <value>Sıkıştırma:</value>
+  </data>
+  <data name="GainLabel" xml:space="preserve">
+    <value>Kazanç (dB):</value>
+  </data>
+  <data name="DrcLabel" xml:space="preserve">
+    <value>DAS:</value>
+  </data>
+  <data name="NameLabel" xml:space="preserve">
+    <value>Adı:</value>
+  </data>
+  <data name="AscendingQualityToolTip" xml:space="preserve">
+    <value>Yüksek değerler yüksek kalite demek.</value>
+  </data>
+  <data name="DescendingQualityToolTip" xml:space="preserve">
+    <value>Düşük değerler yüksek kalite demek.</value>
+  </data>
+  <data name="AudioQualityToolTip" xml:space="preserve">
+    <value>Ses kalite hedefi. {0} Geçerli değerler {1} ila {2} arasındadır.</value>
+  </data>
+  <data name="AscendingCompressionToolTip" xml:space="preserve">
+    <value>Yüksek değerler yüksek sıkıştırma anlamına gelir: daha iyi kalite / daha düşük boyut ancak daha uzun kodlama süresi.</value>
+  </data>
+  <data name="DescendingCompressionToolTip" xml:space="preserve">
+    <value>Düşük değerler yüksek sıkıştırma anlamına gelir: daha iyi kalite / daha küçük boyut ancak daha uzun kodlama süresi.</value>
+  </data>
+  <data name="AudioCompressionToolTip" xml:space="preserve">
+    <value>Uygulanacak sıkıştırma miktarı. {0} Geçerli değerler {1} ila {2} arasındadır.</value>
+  </data>
+  <data name="AudioEncoder_vorbis" xml:space="preserve">
+    <value>Vorbis</value>
+  </data>
+  <data name="Mixdown_5point1" xml:space="preserve">
+    <value>5.1 Kanal</value>
+  </data>
+  <data name="Mixdown_5_2_lfe" xml:space="preserve">
+    <value>7.1 (5F/2R/LFE)</value>
+  </data>
+  <data name="Mixdown_dpl1" xml:space="preserve">
+    <value>Dolby Surround</value>
+  </data>
+  <data name="Mixdown_dpl2" xml:space="preserve">
+    <value>Dolby Pro Logic II</value>
+  </data>
+  <data name="Mixdown_left_only" xml:space="preserve">
+    <value>Mono (Yalnızca Sol)</value>
+  </data>
+  <data name="Mixdown_mono" xml:space="preserve">
+    <value>Mono</value>
+  </data>
+  <data name="Mixdown_right_only" xml:space="preserve">
+    <value>Mono (Yalnızca Sağ)</value>
+  </data>
+  <data name="Mixdown_stereo" xml:space="preserve">
+    <value>Stereo</value>
+  </data>
+  <data name="Bitrate" xml:space="preserve">
+    <value>Bit Hızı</value>
+  </data>
+  <data name="DefaultFormat" xml:space="preserve">
+    <value>{0} (Varsayılan)</value>
+  </data>
+  <data name="LevelToolTip" xml:space="preserve">
+    <value>Belirtilen kodlayıcı düzeyi ile uyumluluğu sağlar ve ayarlar. 
+
+Diğer tüm ayarları geçersiz kılar.</value>
+  </data>
+  <data name="Profile_high444" xml:space="preserve">
+    <value>Yüksek 4:4:4 Tahmini</value>
+  </data>
+  <data name="VideoCodecLabel" xml:space="preserve">
+    <value>Video Codec:</value>
+  </data>
+  <data name="Video" xml:space="preserve">
+    <value>Video</value>
+  </data>
+  <data name="LevelLabel" xml:space="preserve">
+    <value>Seviye:</value>
+  </data>
+  <data name="MoreSettingsLabel" xml:space="preserve">
+    <value>Daha Fazla Ayar:</value>
+  </data>
+  <data name="Track" xml:space="preserve">
+    <value>Parça</value>
+  </data>
+  <data name="Source" xml:space="preserve">
+    <value>Kaynak</value>
+  </data>
+  <data name="Encoder" xml:space="preserve">
+    <value>Kodlayıcı</value>
+  </data>
+  <data name="ChannelLayout" xml:space="preserve">
+    <value>Kanal Düzeni</value>
+  </data>
+  <data name="SampleRate" xml:space="preserve">
+    <value>Örnek Oranı</value>
+  </data>
+  <data name="Modifiers" xml:space="preserve">
+    <value>Değiştiriciler</value>
+  </data>
+  <data name="RemoveAudioEncodingToolTip" xml:space="preserve">
+    <value>Ses kodlamayı kaldır</value>
+  </data>
+  <data name="AutoPassthroughFallbackLabel" xml:space="preserve">
+    <value>Gerileme:</value>
+  </data>
+  <data name="AutoPassthroughFallbackToolTip" xml:space="preserve">
+    <value>Direkt Geçiş, tüm ses kodeklerinde çalışmaz. Parça direkt geçilemiyorsa kodalayıcı geri dönüleceğini belirtir.</value>
+  </data>
+  <data name="EncoderSettings" xml:space="preserve">
+    <value>Kodlayıcı Ayarları</value>
+  </data>
+  <data name="ScaleMethod_Lanczos" xml:space="preserve">
+    <value>Lanczos</value>
+  </data>
+  <data name="ScaleMethod_BicubicOpenCL" xml:space="preserve">
+    <value>Bikübik (OpenCL)</value>
+  </data>
+  <data name="QsvPreset_Speed" xml:space="preserve">
+    <value>Hız</value>
+  </data>
+  <data name="QsvPreset_Balanced" xml:space="preserve">
+    <value>Dengeli</value>
+  </data>
+  <data name="QsvPreset_Quality" xml:space="preserve">
+    <value>Kalite</value>
+  </data>
+  <data name="PresetToolTip" xml:space="preserve">
+    <value>Kodlama hızına karşı sıkıştırma verimliliğini dengelemek için seçenekleri değiştirin.</value>
+  </data>
+  <data name="AudioEncoder_Passthrough" xml:space="preserve">
+    <value>Direkt Geçiş</value>
+  </data>
+  <data name="Passthrough_auto" xml:space="preserve">
+    <value>Otomatik</value>
+  </data>
+  <data name="PassthroughScopeToolTip" xml:space="preserve">
+    <value>Direkt Geçişte hangi giriş codec bileşenlerini uygulacağını belirtir.</value>
+  </data>
+  <data name="FlipHorizontalCheckBox" xml:space="preserve">
+    <value>Yatay Çevir</value>
+  </data>
+  <data name="FlipVerticalCheckBox" xml:space="preserve">
+    <value>Dikey Çevir</value>
+  </data>
+  <data name="Rotation_Clockwise90" xml:space="preserve">
+    <value>Saat Yönünde 90°</value>
+  </data>
+  <data name="Rotation_Counterclockwise90" xml:space="preserve">
+    <value>Saat Yönünün Tersine 90 °</value>
+  </data>
+  <data name="Rotation_180" xml:space="preserve">
+    <value>180°</value>
+  </data>
+  <data name="RotationToolTip" xml:space="preserve">
+    <value>Görüntüyü çevirin. Tüm boyutlandırma ve kesmelerden sonra uygulanır.</value>
+  </data>
+  <data name="FlipHorizontalToolTip" xml:space="preserve">
+    <value>Görüntüyü yatay olarak çevirin. Bu herhangi bir döndürmeden önce uygulanır.</value>
+  </data>
+  <data name="FlipVerticalToolTip" xml:space="preserve">
+    <value>Görüntüyü dikey olarak çevirin. Bu herhangi bir döndürmeden önce uygulanır.</value>
+  </data>
+  <data name="PassthroughIfPossibleCheckBox" xml:space="preserve">
+    <value>Mümkünse Direkt Geçir</value>
+  </data>
+  <data name="PassthroughIfPossibleToolTip" xml:space="preserve">
+    <value>Giriş-Çıkış codec'i aynıysa kodlanmadan direkt geçer.</value>
+  </data>
+  <data name="RotationLabel" xml:space="preserve">
+    <value>Döndürme:</value>
+  </data>
+  <data name="ClosePresetsListToolTip" xml:space="preserve">
+    <value>Önayar listesini kapat</value>
+  </data>
+  <data name="OpenPresetsListToolTip" xml:space="preserve">
+    <value>Önayar listesini aç</value>
+  </data>
+  <data name="DefaultChapterName" xml:space="preserve">
+    <value>Bölüm {0}</value>
+    <comment>What a chapter will be named when not given a custom name. {0} is the chapter number.</comment>
+  </data>
+  <data name="PassthroughSettingsLabel" xml:space="preserve">
+    <value>Direkt Geçiş Ayarları</value>
+  </data>
+  <data name="PassthroughMaskLabel" xml:space="preserve">
+    <value>Direkt Geçiş'e izin ver:</value>
+  </data>
+  <data name="InterlaceDetectionLabel" xml:space="preserve">
+    <value>Taraklanma Algılama:</value>
+  </data>
+  <data name="ModeLabel" xml:space="preserve">
+    <value>Mod:</value>
+    <comment>Label for the sizing or padding mode.</comment>
+  </data>
+  <data name="AnamorphicCheckbox" xml:space="preserve">
+    <value>Anamorfik Kullan</value>
+  </data>
+  <data name="SizingModeManual" xml:space="preserve">
+    <value>El ile</value>
+    <comment>Choice for the user to enter all sizing information manually.</comment>
+  </data>
+  <data name="UpscaleMaxFormat" xml:space="preserve">
+    <value>Maks. {0}x ölçeklendir</value>
+    <comment>Label for scaling option to allow upscaling, but only to a particular multiple of the source resolution. {0} is the multiple, e.g. 2, 3 or 4</comment>
+  </data>
+  <data name="ScalingMode_DownscaleOnly" xml:space="preserve">
+    <value>Sadece küçült</value>
+  </data>
+  <data name="ScalingMode_Fill" xml:space="preserve">
+    <value>Yukarı/Aşağı ölçeklendir</value>
+  </data>
+  <data name="ScalingModeLabel" xml:space="preserve">
+    <value>Ölçeklendirme Modu:</value>
+  </data>
+  <data name="PaddingMode_Fill" xml:space="preserve">
+    <value>Doldur</value>
+  </data>
+  <data name="PaddingMode_Width" xml:space="preserve">
+    <value>Genişlik</value>
+  </data>
+  <data name="PaddingMode_Height" xml:space="preserve">
+    <value>Yükseklik</value>
+  </data>
+  <data name="TargetWidthLabel" xml:space="preserve">
+    <value>Hedef Genişlik:</value>
+  </data>
+  <data name="TargetHeightLabel" xml:space="preserve">
+    <value>Hedef Yükseklik:</value>
+  </data>
+  <data name="PadColorLabel" xml:space="preserve">
+    <value>Renk:</value>
+  </data>
+  <data name="AnamorphicToolTip" xml:space="preserve">
+    <value>Anamorfik etkinken, kare olmayan piksellere izin verilir. Bu daha verimli bir depolama sağlar. Fakat tüm oynatıcılar bunu desteklemez.</value>
+  </data>
+  <data name="ResolutionLabel" xml:space="preserve">
+    <value>Çözünürlük:</value>
+    <comment>Label for a video resolution in pixels.</comment>
+  </data>
+  <data name="CustomFilterToolTipFormatPart" xml:space="preserve">
+    <value>Biçim: anahtar1=değer1:anahtar2=değer2:...</value>
+    <comment>The "format" portion of the custom filter tooltip. When translating, keep the = and : the same and only replace "key1", "value2", etc.</comment>
+  </data>
+  <data name="CustomFilterToolTipKeysLabel" xml:space="preserve">
+    <value>Tuşlar:</value>
+    <comment>The label for the "keys" portion of the custom filter tooltip.</comment>
+  </data>
+  <data name="PaddingLabel" xml:space="preserve">
+    <value>Doldurma</value>
+  </data>
+  <data name="AlignAVStartCheckBox" xml:space="preserve">
+    <value>A/V Başlangıcına Hizala</value>
+  </data>
+  <data name="AlignAVStartCheckBoxToolTip" xml:space="preserve">
+    <value>Boş kareler ekleyerek veya kareler bırakarak tüm ses ve video akışlarının başlangıç ​​zaman damgalarını hizalar. MP4 düzenleme listelerine uymayan bozuk oynatıcılar için ses/video senkronizasyonunu iyileştirebilir.</value>
+  </data>
+  <data name="TabHeader_Container" xml:space="preserve">
+    <value>Konteyner</value>
+  </data>
+  <data name="WindowTitle" xml:space="preserve">
+    <value>Kodlama Önayarı: {0}</value>
+    <comment>Label for the encoding settings window.</comment>
+  </data>
+  <data name="AudioEncoder_none" xml:space="preserve">
+    <value>Hiçbiri</value>
+    <comment>Label for the choice to use no audio encoder. Used in fallback selection.</comment>
+  </data>
+  <data name="SizingModeToolTip" xml:space="preserve">
+    <value>Otomatik, sağlanan kısıtlamaları temel alarak sizin için boyutu seçer. Manuel, belirli bir boyut ve piksel en boy oranını girmenizi sağlar.</value>
+  </data>
+  <data name="SharpenLabel" xml:space="preserve">
+    <value>Keskinleştirme</value>
+  </data>
+  <data name="DeblockToolTip" xml:space="preserve">
+    <value>Blok Giderme, düşük kaliteli video sıkıştırma işleminden kaynaklanan bloklu eserleri azaltır.</value>
+  </data>
+  <data name="DeinterlaceToolTip" xml:space="preserve">
+    <value>Taraklanma Giderme, taraklanmaları videodan kaldırır.
+
+Bwdif ve Yadif iki popüler ve hızlı taraklanma gidericilerdir.
+
+Taraksız, hız ve kalite için çoklu ara değer algoritmaları arasında geçiş yapar.</value>
+  </data>
+  <data name="DenoiseToolTip" xml:space="preserve">
+    <value>Gültü Giderme, gürültü ve gren görünümünü azaltır veya kaldırır. Bu, sıkıştırma verimini artırabilir ve daha küçük dosya boyutlarında daha yüksek kalitede video oluşturabilir. Aşırı güçlü Gültü Giderme ayarları, ayrıntıları kaldırarak görüntü kalitesine zarar verebilir. 
+         
+NLMeans, düşük hızlı, yüksek kaliteli bir gültü giderme filtresidir. Kalitenin hızdan daha önemli olduğu yerlerde kullanın.
+         
+HQDN3D, NLMeans'dan daha hızlı ancak ince detayların korunmasında daha az etkili olan, uyarlamalı bir düşük-geçiş filtredir.</value>
+  </data>
+  <data name="DetelecineToolTip" xml:space="preserve">
+    <value>Bu filtre, telecining işleminin sonucu olan 'tarama' çalışmalarını kaldırır.
+
+Telecining, 24fps olan film kare hızlarını 30fps olan NTSC video kare hızlarına ayarlayan bir işlemdir.</value>
+  </data>
+  <data name="SharpenToolTip" xml:space="preserve">
+    <value>Keskinleştirme, özellikle kenarların ayrıntı görünümünü artırır. Aşırı güçlü Keskinleştirme ayarları, tekrarlayan yapay dokular oluşturarak ve gürültüyü artırarak sıkıştırma verimliliğini azaltabilir, resim kalitesine zarar verebilir.
+
+Yumuşat (Unsharp), genel amaçlı bir yumuşatma maskeleme filtresidir. Bulanıklaştırma ile netleştikten sonra bulanık görüntü ile orijinal arasındaki farkı hesaplar.
+
+Keskinleştir (Lapsharp), Laplacian kenar filtrelerine yakın olan kıvrım tanelerini kullanarak keskinleştirir, bazen yumuşak maskelemeden daha yüksek kaliteli sonuçlar verir.</value>
+  </data>
+  <data name="PresetFolder_Custom" xml:space="preserve">
+    <value>Özel</value>
+  </data>
+  <data name="PresetFolder_BuiltIn" xml:space="preserve">
+    <value>Dahili</value>
+  </data>
+  <data name="PresetFolderCreateSubfolderMenuItem" xml:space="preserve">
+    <value>Alt klasör oluştur</value>
+  </data>
+  <data name="PrestFolderRenameFolderMenuItem" xml:space="preserve">
+    <value>Klasörü yeniden adlandır</value>
+  </data>
+  <data name="PresetFolderRemoveFolderMenuItem" xml:space="preserve">
+    <value>Klasörü kaldır</value>
+  </data>
+  <data name="DefaultPresetFolderName" xml:space="preserve">
+    <value>Yeni Klasör</value>
+  </data>
+  <data name="ChooseNameSubfolder" xml:space="preserve">
+    <value>Alt klasör için bir ad girin:</value>
+  </data>
+  <data name="ChooseNewFolderName" xml:space="preserve">
+    <value>Klasör için yeni bir ad girin:</value>
+  </data>
+  <data name="NVEncPreset_ll" xml:space="preserve">
+    <value>Düşük Gecikme</value>
+  </data>
+  <data name="NVEncPreset_hq" xml:space="preserve">
+    <value>Yüksek Kalite</value>
+  </data>
+  <data name="NVEncPreset_hp" xml:space="preserve">
+    <value>Yüksek Performans</value>
+  </data>
+  <data name="Bottom" xml:space="preserve">
+    <value>Alt</value>
+  </data>
+  <data name="Left" xml:space="preserve">
+    <value>Sol</value>
+  </data>
+  <data name="Right" xml:space="preserve">
+    <value>Sağ</value>
+  </data>
+  <data name="Top" xml:space="preserve">
+    <value>Üst</value>
+  </data>
+  <data name="PixelAspectRatioNumeratorAutomationName" xml:space="preserve">
+    <value>Piksel en-boy oranı pay</value>
+    <comment>Name for the pixel aspect ratio numerator box for screen readers</comment>
+  </data>
+  <data name="PixelAspectRatioDenominatorAutomationName" xml:space="preserve">
+    <value>Piksel en-boy oranı payda</value>
+    <comment>Name for the pixel aspect ratio denominator box for screen readers</comment>
+  </data>
+  <data name="ApplyToQueueButton" xml:space="preserve">
+    <value>Kuyruğa uygula</value>
+  </data>
+  <data name="FullEncoderParameterLabel" xml:space="preserve">
+    <value>Tüm parametre listesi:</value>
+  </data>
+  <data name="MoreOptionsToolTip" xml:space="preserve">
+    <value>Video kodlayıcıya geçmek için ek gelişmiş argümanlar.</value>
+  </data>
+  <data name="CannotSwitchEncodingPresetDueToPicker" xml:space="preserve">
+    <value>Kodlama hazır ayarı değiştirilemez, Seçici Penceresinde kilitlenmiştir.</value>
+    <comment>Message to show when the user is blocked from switching an encoding preset due to a Picker setting.</comment>
+  </data>
+  <data name="PadColorTextToolTip" xml:space="preserve">
+    <value>Format: FFFFFF</value>
+  </data>
+  <data name="ChromaSmoothLabel" xml:space="preserve">
+    <value>Pürüzsüz Kroma</value>
+  </data>
+  <data name="ColorspaceLabel" xml:space="preserve">
+    <value>Renk Uzayı:</value>
+  </data>
+  <data name="ChromaSmoothToolTip" xml:space="preserve">
+    <value>Kroma gürültüsünü, gökkuşağını ve diğer göze çarpan görsel artifikatları azaltır. Özellikle düşük kaliteli DVD ve VHS gibi analog kaynaklardan gelen daha düşük çözünürlüklü içeriklerde renkle ilgili çeşitli sorunları çözmek için kullanışlıdır. Bulanıklaştırma/yumuşatma algoritması, keskinleştirilmemiş filtre tarafından kullanılanla aynıdır.</value>
+  </data>
+  <data name="ConstrainToOneAxisCheckBox" xml:space="preserve">
+    <value>Bir eksenle sınırla</value>
+  </data>
+  <data name="ConstrainToOneAxisToolTip" xml:space="preserve">
+    <value>Etkinleştirilirse, sadece en fazla toplam tespit edilen kırpmaya sahip eksen kırpılacaktır. Örneğin, Üst+Alt = 32 ve Sol+Sağ = 6 ise, Sol ve Sağda kırpma 0 olarak ayarlanacaktır.</value>
+  </data>
+  <data name="MinimumCroppingLabel" xml:space="preserve">
+    <value>En Az:</value>
+  </data>
+  <data name="MinimumCroppingToolTip" xml:space="preserve">
+    <value>Otomatik kırpma bir eksen için bu miktarın altındaysa, o eksen için kırpmayı devre dışı bırakın. Küçük kırpma miktarlarında yeniden örneklemeyi önlemek için kullanışlıdır.</value>
+  </data>
+  <data name="CroppingType_Conservative" xml:space="preserve">
+    <value>Ölçülü</value>
+  </data>
+  <data name="MultiPassEncodingCheckBox" xml:space="preserve">
+    <value>Çok geçişli kodlama</value>
+  </data>
+  <data name="Passthrough_aac" xml:space="preserve">
+    <value>AAC</value>
+  </data>
+  <data name="Passthrough_ac3" xml:space="preserve">
+    <value>AC3</value>
+  </data>
+  <data name="Passthrough_dts" xml:space="preserve">
+    <value>DTS</value>
+  </data>
+  <data name="Passthrough_dtshd" xml:space="preserve">
+    <value>DTS-HD</value>
+  </data>
+  <data name="Passthrough_eac3" xml:space="preserve">
+    <value>E-AC3</value>
+  </data>
+  <data name="Passthrough_flac" xml:space="preserve">
+    <value>FLAC</value>
+  </data>
+  <data name="Passthrough_mp3" xml:space="preserve">
+    <value>MP3</value>
+  </data>
+  <data name="Passthrough_truehd" xml:space="preserve">
+    <value>TrueHD</value>
+  </data>
+  
+  
+</root>
